@@ -1,0 +1,5 @@
+on test5
+  [  0] pushcons 0 .............................. <QUOTE>
+  [  2] setlocal 0 .............................. set x to QUOTE
+  [  4] ret
+end

@@ -1,0 +1,6 @@
+variant d9-mac-dot
+guest leopard
+os Mac OS X 10.5 PowerPC
+director 9.0
+afterburner -
+file_version 1850 (850)

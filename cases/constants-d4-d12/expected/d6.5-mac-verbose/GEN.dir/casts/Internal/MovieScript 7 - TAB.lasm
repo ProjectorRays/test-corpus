@@ -1,0 +1,5 @@
+on test7
+  [  0] pushcons 0 .............................. <TAB>
+  [  2] setlocal 0 .............................. set x to TAB
+  [  4] ret
+end

@@ -1,0 +1,5 @@
+on test6
+  [  0] pushcons 0 .............................. <RETURN>
+  [  2] setlocal 0 .............................. x = RETURN
+  [  4] ret
+end

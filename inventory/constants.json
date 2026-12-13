@@ -1,0 +1,194 @@
+{
+  "area": "constants",
+  "entries": [
+    {
+      "name": "EMPTY",
+      "kind": "constant",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "put",
+          "verbose": "put EMPTY into x",
+          "dot": "put EMPTY into x",
+          "canonical_verbose": "set x to EMPTY",
+          "canonical_dot": "x = EMPTY"
+        }
+      ]
+    },
+    {
+      "name": "RETURN",
+      "kind": "constant",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "put",
+          "verbose": "put RETURN into x",
+          "dot": "put RETURN into x",
+          "canonical_verbose": "set x to RETURN",
+          "canonical_dot": "x = RETURN"
+        }
+      ]
+    },
+    {
+      "name": "QUOTE",
+      "kind": "constant",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "put",
+          "verbose": "put QUOTE into x",
+          "dot": "put QUOTE into x",
+          "canonical_verbose": "set x to QUOTE",
+          "canonical_dot": "x = QUOTE"
+        }
+      ]
+    },
+    {
+      "name": "TRUE",
+      "kind": "constant",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "put",
+          "verbose": "put TRUE into x",
+          "dot": "put TRUE into x",
+          "canonical_verbose": "set x to 1",
+          "canonical_dot": "x = 1"
+        }
+      ],
+      "note": "Compiles to the integer 1 (pushint8 1 / pushzero), so it decompiles as the literal"
+    },
+    {
+      "name": "FALSE",
+      "kind": "constant",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "put",
+          "verbose": "put FALSE into x",
+          "dot": "put FALSE into x",
+          "canonical_verbose": "set x to 0",
+          "canonical_dot": "x = 0"
+        }
+      ],
+      "note": "Compiles to the integer 0 (pushint8 1 / pushzero), so it decompiles as the literal"
+    },
+    {
+      "name": "VOID",
+      "kind": "constant",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "put",
+          "verbose": "put VOID into x",
+          "dot": "put VOID into x",
+          "canonical_verbose": "set x to VOID",
+          "canonical_dot": "x = VOID"
+        }
+      ]
+    },
+    {
+      "name": "PI",
+      "kind": "constant",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "put",
+          "verbose": "put PI into x",
+          "dot": "put PI into x",
+          "canonical_verbose": "set x to PI",
+          "canonical_dot": "x = PI"
+        }
+      ]
+    },
+    {
+      "name": "TAB",
+      "kind": "constant",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "put",
+          "verbose": "put TAB into x",
+          "dot": "put TAB into x",
+          "canonical_verbose": "set x to TAB",
+          "canonical_dot": "x = TAB"
+        }
+      ]
+    },
+    {
+      "name": "SPACE",
+      "kind": "constant",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "put",
+          "verbose": "put SPACE into x",
+          "dot": "put SPACE into x",
+          "canonical_verbose": "set x to SPACE",
+          "canonical_dot": "x = SPACE"
+        }
+      ]
+    },
+    {
+      "name": "BACKSPACE",
+      "kind": "constant",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "put",
+          "verbose": "put BACKSPACE into x",
+          "dot": "put BACKSPACE into x",
+          "canonical_verbose": "set x to BACKSPACE",
+          "canonical_dot": "x = BACKSPACE"
+        }
+      ]
+    },
+    {
+      "name": "ENTER",
+      "kind": "constant",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "put",
+          "verbose": "put ENTER into x",
+          "dot": "put ENTER into x",
+          "canonical_verbose": "set x to ENTER",
+          "canonical_dot": "x = ENTER"
+        }
+      ]
+    }
+  ]
+}

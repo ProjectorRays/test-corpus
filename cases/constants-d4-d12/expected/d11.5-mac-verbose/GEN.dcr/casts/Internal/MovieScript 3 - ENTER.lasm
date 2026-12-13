@@ -1,0 +1,5 @@
+on test3
+  [  0] pushcons 0 .............................. <ENTER>
+  [  2] setlocal 0 .............................. set x to ENTER
+  [  4] ret
+end
