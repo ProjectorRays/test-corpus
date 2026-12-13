@@ -1,0 +1,22 @@
+on startMovie
+  [  0] pushcons 0 .............................. <"counter">
+  [  2] pusharglist 1 ........................... <"counter">
+  [  4] extcall 2 ............................... <script "counter">
+  [  6] pusharglist 1 ........................... <script "counter">
+  [  8] extcall 1 ............................... <new(script "counter")>
+  [ 10] setlocal 0 .............................. set c to new(script "counter")
+  [ 12] getlocal 0 .............................. <c>
+  [ 14] pusharglist 1 ........................... <c>
+  [ 16] extcall 3 ............................... <bump(c)>
+  [ 18] pusharglistnoret 1 ...................... <bump(c)>
+  [ 20] extcall 4 ............................... put bump(c)
+  [ 22] pusharglist 0 ........................... <>
+  [ 24] extcall 5 ............................... <libGreeting()>
+  [ 26] pusharglistnoret 1 ...................... <libGreeting()>
+  [ 28] extcall 4 ............................... put libGreeting()
+  [ 30] pusharglist 0 ........................... <>
+  [ 32] extcall 6 ............................... <secondGreeting()>
+  [ 34] pusharglistnoret 1 ...................... <secondGreeting()>
+  [ 36] extcall 4 ............................... put secondGreeting()
+  [ 38] ret
+end

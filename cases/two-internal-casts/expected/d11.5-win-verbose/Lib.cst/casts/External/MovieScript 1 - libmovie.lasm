@@ -1,0 +1,6 @@
+on libGreeting
+  [  0] pushcons 0 .............................. <"hello from Lib">
+  [  2] pusharglistnoret 1 ...................... <"hello from Lib">
+  [  4] extcall 1 ............................... return "hello from Lib"
+  [  6] ret
+end

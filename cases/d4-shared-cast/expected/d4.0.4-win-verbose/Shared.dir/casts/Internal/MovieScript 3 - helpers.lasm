@@ -1,0 +1,10 @@
+on sharedGreeting who
+  [  0] pushcons 0 .............................. <"hello from the ">
+  [  2] getparam 0 .............................. <who>
+  [  4] joinstr ................................. <"hello from the " & who>
+  [  5] pushcons 6 .............................. <" cast">
+  [  7] joinstr ................................. <"hello from the " & who & " cast">
+  [  8] pusharglistnoret 1 ...................... <"hello from the " & who & " cast">
+  [ 10] extcall 1 ............................... return "hello from the " & who & " cast"
+  [ 12] ret
+end

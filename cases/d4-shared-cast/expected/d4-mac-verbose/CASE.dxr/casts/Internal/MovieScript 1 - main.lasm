@@ -1,0 +1,8 @@
+on startMovie
+  [  0] pushcons 0 .............................. <"shared">
+  [  2] pusharglist 1 ........................... <"shared">
+  [  4] extcall 2 ............................... <sharedGreeting("shared")>
+  [  6] pusharglistnoret 1 ...................... <sharedGreeting("shared")>
+  [  8] extcall 3 ............................... put sharedGreeting("shared")
+  [ 10] ret
+end

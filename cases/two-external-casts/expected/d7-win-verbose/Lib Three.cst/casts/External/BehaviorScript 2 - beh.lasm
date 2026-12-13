@@ -1,0 +1,6 @@
+on enterFrame
+  [  0] pushcons 0 .............................. <"lib three behavior">
+  [  2] pusharglistnoret 1 ...................... <"lib three behavior">
+  [  4] extcall 1 ............................... put "lib three behavior"
+  [  6] ret
+end

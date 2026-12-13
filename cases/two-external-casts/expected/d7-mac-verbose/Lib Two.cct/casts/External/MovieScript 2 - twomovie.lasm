@@ -1,0 +1,6 @@
+on libTwoReady
+  [  0] pushcons 0 .............................. <"lib two">
+  [  2] pusharglistnoret 1 ...................... <"lib two">
+  [  4] extcall 2 ............................... return "lib two"
+  [  6] ret
+end

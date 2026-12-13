@@ -1,0 +1,21 @@
+property pCount
+
+on new me
+  [  0] pushzero ................................ <0>
+  [  1] setprop 16 .............................. pCount = 0
+  [  3] getparam 0 .............................. <me>
+  [  5] pusharglistnoret 1 ...................... <me>
+  [  7] extcall 9 ............................... return me
+  [  9] ret
+end
+
+on bump me, n
+  [  0] getprop 16 .............................. <pCount>
+  [  2] getparam 1 .............................. <n>
+  [  4] add ..................................... <pCount + n>
+  [  5] setprop 16 .............................. pCount = pCount + n
+  [  7] getprop 16 .............................. <pCount>
+  [  9] pusharglistnoret 1 ...................... <pCount>
+  [ 11] extcall 9 ............................... return pCount
+  [ 13] ret
+end

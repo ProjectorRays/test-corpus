@@ -1,0 +1,12 @@
+on mouseUp
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 3 ............................... <sprite(1)>
+  [  6] pushint8 1 .............................. <1>
+  [  8] pusharglist 1 ........................... <1>
+  [ 10] extcall 3 ............................... <sprite(1)>
+  [ 12] getobjprop 4 ............................ <the visible of sprite(1)>
+  [ 14] not ..................................... <not (the visible of sprite(1))>
+  [ 15] setobjprop 4 ............................ set the visible of sprite(1) to not (the visible of sprite(1))
+  [ 17] ret
+end

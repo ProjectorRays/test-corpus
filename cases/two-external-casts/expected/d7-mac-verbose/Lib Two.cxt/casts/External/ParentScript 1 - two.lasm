@@ -1,0 +1,10 @@
+property count
+
+on new me
+  [  0] pushint8 2 .............................. <2>
+  [  3] setprop 1 ............................... set count to 2
+  [  5] getparam 0 .............................. <me>
+  [  7] pusharglistnoret 1 ...................... <me>
+  [  9] extcall 2 ............................... return me
+  [ 11] ret
+end

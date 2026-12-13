@@ -1,0 +1,21 @@
+property total
+
+on new me
+  [  0] pushzero ................................ <0>
+  [  1] setprop 2 ............................... set total to 0
+  [  3] getparam 0 .............................. <me>
+  [  5] pusharglistnoret 1 ...................... <me>
+  [  7] extcall 3 ............................... return me
+  [  9] ret
+end
+
+on bump me
+  [  0] getprop 2 ............................... <total>
+  [  2] pushint8 1 .............................. <1>
+  [  5] add ..................................... <total + 1>
+  [  6] setprop 2 ............................... set total to total + 1
+  [  8] getprop 2 ............................... <total>
+  [ 10] pusharglistnoret 1 ...................... <total>
+  [ 12] extcall 3 ............................... return total
+  [ 14] ret
+end

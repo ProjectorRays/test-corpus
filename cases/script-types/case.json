@@ -1,0 +1,17 @@
+{
+  "description": "A movie script, a parent script and a behavior, in every version",
+  "versions": {"min": "d4", "max": "d12"},
+  "syntaxes": ["verbose", "dot"],
+  "movie": "PILOT.dir",
+  "casts": [
+    {
+      "name": "Internal",
+      "external": false,
+      "members": [
+        {"number": 1, "name": "main", "type": "movie", "source": "main.ls", "covers": ["constructs/handler definition/params", "constructs/global declaration/basic", "constructs/assignment/local", "constructs/repeat with to/basic", "constructs/if then else/block", "constructs/list literal/linear", "constructs/list literal/property", "constructs/put into chunk/char"]},
+        {"number": 2, "name": "counter", "type": "parent", "source": "counter.ls", "covers": ["constructs/property declaration/basic"]},
+        {"number": 3, "name": "nudge", "type": "behavior", "source": "nudge.ls", "covers": ["constructs/sprite property/get", "constructs/sprite property/set"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "area": "constructs",
+  "entries": [
+    {
+      "name": "handler definition",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "params",
+          "verbose": "on sumRange lo, hi\n  return lo\nend",
+          "dot": "on sumRange lo, hi\n  return lo\nend"
+        }
+      ]
+    },
+    {
+      "name": "global declaration",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "global gTotal",
+          "dot": "global gTotal"
+        }
+      ]
+    },
+    {
+      "name": "property declaration",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "property pCount",
+          "dot": "property pCount",
+          "script_type": "parent"
+        }
+      ]
+    },
+    {
+      "name": "assignment",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "local",
+          "verbose": "set total to 0",
+          "dot": "total = 0"
+        }
+      ]
+    },
+    {
+      "name": "repeat with to",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "repeat with i = lo to hi\n  set total to total + i\nend repeat",
+          "dot": "repeat with i = lo to hi\n  total = total + i\nend repeat"
+        }
+      ]
+    },
+    {
+      "name": "if then else",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "block",
+          "verbose": "if gTotal > 5 then\n  set s to \"big\"\nelse\n  set s to \"small\"\nend if",
+          "dot": "if gTotal > 5 then\n  s = \"big\"\nelse\n  s = \"small\"\nend if"
+        }
+      ]
+    },
+    {
+      "name": "list literal",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "linear",
+          "verbose": "set l to [1, 2, 3]",
+          "dot": "l = [1, 2, 3]"
+        },
+        {
+          "id": "property",
+          "verbose": "set p to [#a: 1, #b: 2]",
+          "dot": "p = [#a: 1, #b: 2]"
+        }
+      ]
+    },
+    {
+      "name": "put into chunk",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "char",
+          "verbose": "put \"X\" into char 2 of s",
+          "dot": "put \"X\" into char 2 of s"
+        }
+      ]
+    },
+    {
+      "name": "sprite property",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "get",
+          "verbose": "set h to the locH of sprite 1",
+          "dot": "h = sprite(1).locH",
+          "script_type": "behavior"
+        },
+        {
+          "id": "set",
+          "verbose": "set the locH of sprite 1 to h + 10",
+          "dot": "sprite(1).locH = h + 10",
+          "script_type": "behavior"
+        }
+      ]
+    }
+  ]
+}

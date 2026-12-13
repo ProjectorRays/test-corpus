@@ -1,0 +1,6 @@
+on mouseUp
+  [  0] pushcons 0 .............................. <"lib three button">
+  [  2] pusharglistnoret 1 ...................... <"lib three button">
+  [  4] extcall 1 ............................... put "lib three button"
+  [  6] ret
+end

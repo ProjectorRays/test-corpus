@@ -1,0 +1,6 @@
+on secondGreeting
+  [  0] pushcons 0 .............................. <"hello from Second">
+  [  2] pusharglistnoret 1 ...................... <"hello from Second">
+  [  4] extcall 3 ............................... return "hello from Second"
+  [  6] ret
+end

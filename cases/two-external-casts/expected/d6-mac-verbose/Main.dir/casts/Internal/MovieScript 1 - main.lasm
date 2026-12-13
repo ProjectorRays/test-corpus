@@ -1,0 +1,6 @@
+on startMovie
+  [  0] pushcons 0 .............................. <"main movie script">
+  [  2] pusharglistnoret 1 ...................... <"main movie script">
+  [  4] extcall 1 ............................... put "main movie script"
+  [  6] ret
+end
