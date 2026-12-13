@@ -1,0 +1,9 @@
+*.dir binary
+*.dxr binary
+*.dcr binary
+*.cst binary
+*.cxt binary
+*.cct binary
+*.ls -text
+*.lasm -text
+*.txt -text
