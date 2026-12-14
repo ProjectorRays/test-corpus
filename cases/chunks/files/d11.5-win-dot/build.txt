@@ -1,0 +1,6 @@
+variant d11.5-win-dot
+guest win7
+os Windows 7
+director 11.5.9
+afterburner -
+file_version 1923 (1150)

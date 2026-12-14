@@ -1,0 +1,38 @@
+{
+  "description": "Chunks in dot syntax: reads, ranges, counts, delete, hilite and assignment, from D7",
+  "versions": {
+    "min": "d7",
+    "max": "d12"
+  },
+  "syntaxes": [
+    "verbose",
+    "dot"
+  ],
+  "movie": "CHUNKS7.dir",
+  "casts": [
+    {
+      "name": "Internal",
+      "external": false,
+      "members": [
+        {
+          "number": 1,
+          "name": "dotchunks",
+          "type": "movie",
+          "source": "dotchunks.ls",
+          "covers": [
+            "chunks/dot chunk read/word",
+            "chunks/dot chunk read/range",
+            "chunks/dot chunk read/nested",
+            "chunks/dot chunk count/words",
+            "chunks/dot delete chunk/char",
+            "chunks/dot hilite/member",
+            "chunks/dot hilite/command",
+            "chunks/dot chunk assign/member-range",
+            "chunks/dot put into chunk/char"
+          ],
+          "canonical": "dotchunks-canonical.ls"
+        }
+      ]
+    }
+  ]
+}

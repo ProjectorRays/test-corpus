@@ -1,0 +1,424 @@
+{
+  "area": "chunks",
+  "entries": [
+    {
+      "name": "chunk read",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "char",
+          "verbose": "set a to char 2 of s",
+          "dot": "a = char 2 of s"
+        },
+        {
+          "id": "word",
+          "verbose": "set b to word 2 of s",
+          "dot": "b = word 2 of s"
+        },
+        {
+          "id": "item",
+          "verbose": "set c to item 2 of s",
+          "dot": "c = item 2 of s"
+        },
+        {
+          "id": "line",
+          "verbose": "set d to line 2 of s",
+          "dot": "d = line 2 of s"
+        }
+      ]
+    },
+    {
+      "name": "chunk range",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "char",
+          "verbose": "set e to char 1 to 3 of s",
+          "dot": "e = char 1 to 3 of s"
+        },
+        {
+          "id": "word",
+          "verbose": "set f to word 2 to 4 of s",
+          "dot": "f = word 2 to 4 of s"
+        }
+      ]
+    },
+    {
+      "name": "nested chunk",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "word-of-line",
+          "verbose": "set g to word 2 of line 1 of s",
+          "dot": "g = word 2 of line 1 of s"
+        }
+      ]
+    },
+    {
+      "name": "last chunk",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "char",
+          "verbose": "set a to the last char in s",
+          "dot": "a = the last char in s"
+        },
+        {
+          "id": "word",
+          "verbose": "set b to the last word in s",
+          "dot": "b = the last word in s"
+        },
+        {
+          "id": "item",
+          "verbose": "set c to the last item in s",
+          "dot": "c = the last item in s"
+        },
+        {
+          "id": "line",
+          "verbose": "set d to the last line in s",
+          "dot": "d = the last line in s"
+        }
+      ]
+    },
+    {
+      "name": "chunk count",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "chars",
+          "verbose": "set a to the number of chars in s",
+          "dot": "a = the number of chars in s"
+        },
+        {
+          "id": "words",
+          "verbose": "set b to the number of words in s",
+          "dot": "b = the number of words in s"
+        },
+        {
+          "id": "items",
+          "verbose": "set c to the number of items in s",
+          "dot": "c = the number of items in s"
+        },
+        {
+          "id": "lines",
+          "verbose": "set d to the number of lines in s",
+          "dot": "d = the number of lines in s"
+        }
+      ]
+    },
+    {
+      "name": "put into chunk",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "word",
+          "verbose": "put \"X\" into word 2 of s",
+          "dot": "put \"X\" into word 2 of s"
+        },
+        {
+          "id": "range",
+          "verbose": "put \"X\" into char 1 to 3 of s",
+          "dot": "put \"X\" into char 1 to 3 of s"
+        },
+        {
+          "id": "global",
+          "verbose": "global gText\nput \"X\" into word 2 of gText",
+          "dot": "global gText\nput \"X\" into word 2 of gText"
+        },
+        {
+          "id": "property",
+          "verbose": "put \"X\" into word 2 of pText",
+          "dot": "put \"X\" into word 2 of pText",
+          "script_type": "parent"
+        }
+      ]
+    },
+    {
+      "name": "put after chunk",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "word",
+          "verbose": "put \"X\" after word 1 of s",
+          "dot": "put \"X\" after word 1 of s"
+        }
+      ]
+    },
+    {
+      "name": "put before chunk",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "word",
+          "verbose": "put \"X\" before word 1 of s",
+          "dot": "put \"X\" before word 1 of s"
+        }
+      ]
+    },
+    {
+      "name": "delete chunk",
+      "kind": "command",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "word",
+          "verbose": "delete word 2 of s",
+          "dot": "delete word 2 of s"
+        },
+        {
+          "id": "range",
+          "verbose": "delete char 1 to 3 of s",
+          "dot": "delete char 1 to 3 of s"
+        },
+        {
+          "id": "global",
+          "verbose": "global gText\ndelete word 1 of gText",
+          "dot": "global gText\ndelete word 1 of gText"
+        },
+        {
+          "id": "property",
+          "verbose": "delete word 1 of pText",
+          "dot": "delete word 1 of pText",
+          "script_type": "parent"
+        }
+      ]
+    },
+    {
+      "name": "field chunk",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "read",
+          "verbose": "set a to word 1 of field \"f\"",
+          "dot": "a = word 1 of field \"f\""
+        }
+      ]
+    },
+    {
+      "name": "hilite",
+      "kind": "command",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "word",
+          "verbose": "hilite word 1 of field \"f\"",
+          "dot": "hilite word 1 of field \"f\""
+        }
+      ]
+    },
+    {
+      "name": "put after variable",
+      "kind": "command",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "put \"X\" after s",
+          "dot": "put \"X\" after s"
+        }
+      ]
+    },
+    {
+      "name": "put before variable",
+      "kind": "command",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "put \"X\" before s",
+          "dot": "put \"X\" before s"
+        }
+      ]
+    },
+    {
+      "name": "put into field",
+      "kind": "command",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "put \"X\" into field \"f\"",
+          "dot": "put \"X\" into field \"f\""
+        }
+      ]
+    },
+    {
+      "name": "put after field",
+      "kind": "command",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "put \"X\" after field \"f\"",
+          "dot": "put \"X\" after field \"f\""
+        }
+      ]
+    },
+    {
+      "name": "dot chunk read",
+      "kind": "construct",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "word",
+          "verbose": "x = s.word[2]",
+          "dot": "x = s.word[2]",
+          "canonical_verbose": "set x to s.word[2]"
+        },
+        {
+          "id": "range",
+          "verbose": "x = s.char[1..3]",
+          "dot": "x = s.char[1..3]",
+          "canonical_verbose": "set x to s.char[1..3]"
+        },
+        {
+          "id": "nested",
+          "verbose": "x = s.line[1].word[2]",
+          "dot": "x = s.line[1].word[2]",
+          "canonical_verbose": "set x to s.line[1].word[2]"
+        }
+      ]
+    },
+    {
+      "name": "dot chunk count",
+      "kind": "construct",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "words",
+          "verbose": "x = s.word.count",
+          "dot": "x = s.word.count",
+          "canonical_verbose": "set x to s.word.count"
+        }
+      ]
+    },
+    {
+      "name": "dot delete chunk",
+      "kind": "construct",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "char",
+          "verbose": "delete s.char[1]",
+          "dot": "delete s.char[1]"
+        }
+      ]
+    },
+    {
+      "name": "dot hilite",
+      "kind": "construct",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "member",
+          "verbose": "member(\"f\").word[1].hilite()",
+          "dot": "member(\"f\").word[1].hilite()",
+          "canonical_verbose": "(member \"f\").word[1].hilite()"
+        },
+        {
+          "id": "command",
+          "verbose": "hilite member(\"f\").word[2]",
+          "dot": "hilite member(\"f\").word[2]"
+        }
+      ],
+      "note": "D7 compiles both forms, though the first dictionary to show the dot form is D8's (scratch and case builds 2026-12-13)"
+    },
+    {
+      "name": "dot chunk assign",
+      "kind": "construct",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "member-range",
+          "verbose": "member(\"f\").char[1..5] = \"X\"",
+          "dot": "member(\"f\").char[1..5] = \"X\"",
+          "canonical_verbose": "set (member \"f\").char[1..5] to \"X\""
+        }
+      ]
+    },
+    {
+      "name": "dot put into chunk",
+      "kind": "construct",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "char",
+          "verbose": "put \"X\" into s.char[1]",
+          "dot": "put \"X\" into s.char[1]"
+        }
+      ]
+    }
+  ]
+}

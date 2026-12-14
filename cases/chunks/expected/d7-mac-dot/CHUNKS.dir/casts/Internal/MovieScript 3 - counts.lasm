@@ -1,0 +1,19 @@
+on counts s
+  [  0] getparam 0 .............................. <s>
+  [  2] pushint8 1 .............................. <1>
+  [  5] get 1 ................................... <the number of chars in s>
+  [  7] setlocal 0 .............................. a = the number of chars in s
+  [  9] getparam 0 .............................. <s>
+  [ 11] pushint8 2 .............................. <2>
+  [ 14] get 1 ................................... <the number of words in s>
+  [ 16] setlocal 8 .............................. b = the number of words in s
+  [ 18] getparam 0 .............................. <s>
+  [ 20] pushint8 3 .............................. <3>
+  [ 23] get 1 ................................... <the number of items in s>
+  [ 25] setlocal 16 ............................. c = the number of items in s
+  [ 27] getparam 0 .............................. <s>
+  [ 29] pushint8 4 .............................. <4>
+  [ 32] get 1 ................................... <the number of lines in s>
+  [ 34] setlocal 24 ............................. d = the number of lines in s
+  [ 36] ret
+end

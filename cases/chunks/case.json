@@ -1,0 +1,115 @@
+{
+  "description": "Chunk expressions (reads, ranges, nesting, last, counts), put and delete on chunks of locals, globals and properties, put on whole variables and fields, field chunks and hilite, in every version",
+  "versions": {
+    "min": "d4",
+    "max": "d12"
+  },
+  "syntaxes": [
+    "verbose",
+    "dot"
+  ],
+  "movie": "CHUNKS.dir",
+  "casts": [
+    {
+      "name": "Internal",
+      "external": false,
+      "members": [
+        {
+          "number": 1,
+          "name": "readers",
+          "type": "movie",
+          "source": "readers.ls",
+          "covers": [
+            "chunks/chunk read/char",
+            "chunks/chunk read/word",
+            "chunks/chunk read/item",
+            "chunks/chunk read/line",
+            "chunks/chunk range/char",
+            "chunks/chunk range/word",
+            "chunks/nested chunk/word-of-line"
+          ]
+        },
+        {
+          "number": 2,
+          "name": "lasts",
+          "type": "movie",
+          "source": "lasts.ls",
+          "covers": [
+            "chunks/last chunk/char",
+            "chunks/last chunk/word",
+            "chunks/last chunk/item",
+            "chunks/last chunk/line"
+          ]
+        },
+        {
+          "number": 3,
+          "name": "counts",
+          "type": "movie",
+          "source": "counts.ls",
+          "covers": [
+            "chunks/chunk count/chars",
+            "chunks/chunk count/words",
+            "chunks/chunk count/items",
+            "chunks/chunk count/lines"
+          ]
+        },
+        {
+          "number": 4,
+          "name": "writers",
+          "type": "movie",
+          "source": "writers.ls",
+          "covers": [
+            "chunks/put into chunk/word",
+            "chunks/put into chunk/range",
+            "chunks/put after chunk/word",
+            "chunks/put before chunk/word",
+            "chunks/delete chunk/word",
+            "chunks/delete chunk/range"
+          ]
+        },
+        {
+          "number": 5,
+          "name": "fields",
+          "type": "movie",
+          "source": "fields.ls",
+          "covers": [
+            "chunks/field chunk/read",
+            "chunks/hilite/word"
+          ]
+        },
+        {
+          "number": 6,
+          "name": "puts",
+          "type": "movie",
+          "source": "puts.ls",
+          "covers": [
+            "chunks/put after variable/basic",
+            "chunks/put before variable/basic",
+            "chunks/put into field/basic",
+            "chunks/put after field/basic"
+          ]
+        },
+        {
+          "number": 7,
+          "name": "gchunks",
+          "type": "movie",
+          "source": "gchunks.ls",
+          "covers": [
+            "chunks/put into chunk/global",
+            "chunks/delete chunk/global"
+          ]
+        },
+        {
+          "number": 8,
+          "name": "pchunks",
+          "type": "parent",
+          "source": "pchunks.ls",
+          "covers": [
+            "chunks/put into chunk/property",
+            "chunks/delete chunk/property"
+          ]
+        }
+      ]
+    }
+  ]
+}
