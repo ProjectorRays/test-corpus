@@ -1,0 +1,31 @@
+{
+  "description": "A D4 factory with two methods, and making and calling an instance, in D4 only",
+  "versions": {
+    "min": "d4",
+    "max": "d4.0.4"
+  },
+  "syntaxes": [
+    "verbose"
+  ],
+  "movie": "FACTORY.dir",
+  "casts": [
+    {
+      "name": "Internal",
+      "external": false,
+      "members": [
+        {
+          "number": 1,
+          "name": "foo",
+          "type": "movie",
+          "source": "foo.ls",
+          "covers": [
+            "script-types/factory/definition",
+            "script-types/factory/instance",
+            "script-types/factory/global"
+          ],
+          "canonical": "foo-canonical.ls"
+        }
+      ]
+    }
+  ]
+}

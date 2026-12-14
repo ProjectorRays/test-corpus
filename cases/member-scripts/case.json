@@ -1,0 +1,30 @@
+{
+  "description": "A script attached to a button, in every version",
+  "versions": {
+    "min": "d4",
+    "max": "d12"
+  },
+  "syntaxes": [
+    "verbose",
+    "dot"
+  ],
+  "movie": "MEMBER.dir",
+  "casts": [
+    {
+      "name": "Internal",
+      "external": false,
+      "members": [
+        {
+          "number": 1,
+          "name": "button",
+          "type": "member",
+          "source": "button.ls",
+          "covers": [
+            "script-types/member script/mouseUp",
+            "script-types/member script/global"
+          ]
+        }
+      ]
+    }
+  ]
+}

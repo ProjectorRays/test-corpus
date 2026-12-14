@@ -87,8 +87,8 @@
       "forms": [
         {
           "id": "block",
-          "verbose": "if gTotal > 5 then\n  set s to \"big\"\nelse\n  set s to \"small\"\nend if",
-          "dot": "if gTotal > 5 then\n  s = \"big\"\nelse\n  s = \"small\"\nend if"
+          "verbose": "set n to 6\nif n > 5 then\n  set s to \"big\"\nelse\n  set s to \"small\"\nend if",
+          "dot": "n = 6\nif n > 5 then\n  s = \"big\"\nelse\n  s = \"small\"\nend if"
         }
       ]
     },
@@ -122,8 +122,8 @@
       "forms": [
         {
           "id": "char",
-          "verbose": "put \"X\" into char 2 of s",
-          "dot": "put \"X\" into char 2 of s"
+          "verbose": "set s to \"abcdef\"\nput \"X\" into char 2 of s",
+          "dot": "s = \"abcdef\"\nput \"X\" into char 2 of s"
         }
       ]
     },

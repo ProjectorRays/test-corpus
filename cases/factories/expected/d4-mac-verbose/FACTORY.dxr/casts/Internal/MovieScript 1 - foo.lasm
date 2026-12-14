@@ -1,0 +1,35 @@
+on makeFoo
+  [  0] pushsymb 3 .............................. <#mnew>
+  [  2] pusharglist 1 ........................... <mnew>
+  [  4] pushvarref 2 ............................ <Foo>
+  [  6] objcallv4 1 ............................. <Foo(mnew)>
+  [  8] setlocal 0 .............................. set obj to Foo(mnew)
+  [ 10] pushsymb 5 .............................. <#mGo>
+  [ 12] pusharglistnoret 1 ...................... <mGo>
+  [ 14] pushzero ................................ <0>
+  [ 15] objcallv4 5 ............................. obj(mGo)
+  [ 17] getlocal 0 .............................. <obj>
+  [ 19] pusharglistnoret 1 ...................... <obj>
+  [ 21] extcall 6 ............................... return obj
+  [ 23] ret
+end
+
+factory Foo
+method mnew
+  [  0] pushzero ................................ <0>
+  [  1] setprop 7 ............................... set pCount to 0
+  [  3] retfactory
+
+method mGo
+  [  0] getglobal 8 ............................. <gFoos>
+  [  2] pushint8 1 .............................. <1>
+  [  4] add ..................................... <gFoos + 1>
+  [  5] setglobal 8 ............................. set gFoos to gFoos + 1
+  [  7] getprop 7 ............................... <pCount>
+  [  9] pushint8 1 .............................. <1>
+  [ 11] add ..................................... <pCount + 1>
+  [ 12] setprop 7 ............................... set pCount to pCount + 1
+  [ 14] getprop 7 ............................... <pCount>
+  [ 16] pusharglistnoret 1 ...................... <pCount>
+  [ 18] extcall 6 ............................... return pCount
+  [ 20] retfactory

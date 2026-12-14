@@ -1,0 +1,51 @@
+{
+  "area": "script-types",
+  "entries": [
+    {
+      "name": "member script",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "mouseUp",
+          "verbose": "on mouseUp\n  set x to 1\nend",
+          "dot": "on mouseUp\n  x = 1\nend",
+          "script_type": "member"
+        },
+        {
+          "id": "global",
+          "verbose": "on mouseUp\n  global gClicks\n  set gClicks to gClicks + 1\nend",
+          "dot": "on mouseUp\n  global gClicks\n  gClicks = gClicks + 1\nend",
+          "script_type": "member"
+        }
+      ]
+    },
+    {
+      "name": "factory",
+      "kind": "keyword",
+      "versions": {
+        "min": "d4",
+        "max": "d4.0.4"
+      },
+      "forms": [
+        {
+          "id": "definition",
+          "verbose": "factory Foo\nmethod mNew\n  instance pCount\n  set pCount to 0\nend mNew",
+          "canonical_verbose": "factory Foo\nmethod mnew\n  instance pCount\n  set pCount to 0\nend mnew"
+        },
+        {
+          "id": "instance",
+          "verbose": "set obj to Foo(mNew)\nobj(mGo)",
+          "canonical_verbose": "set obj to Foo(mnew)\nobj(mGo)"
+        },
+        {
+          "id": "global",
+          "verbose": "method mGo\n  global gFoos\n  set gFoos to gFoos + 1\nend mGo"
+        }
+      ]
+    }
+  ]
+}

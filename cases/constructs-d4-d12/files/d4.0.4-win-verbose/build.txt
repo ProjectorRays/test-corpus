@@ -1,0 +1,6 @@
+variant d4.0.4-win-verbose
+guest win98
+os Windows 98 SE
+director 4.0.4 (CD release)
+afterburner a16d40f2
+file_version 1117 (404)
