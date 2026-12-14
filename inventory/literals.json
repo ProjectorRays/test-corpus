@@ -1,0 +1,187 @@
+{
+  "area": "literals",
+  "entries": [
+    {
+      "name": "integer",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "zero",
+          "verbose": "set a to 0",
+          "dot": "a = 0"
+        },
+        {
+          "id": "int8",
+          "verbose": "set b to 100",
+          "dot": "b = 100"
+        },
+        {
+          "id": "int16",
+          "verbose": "set c to 1000",
+          "dot": "c = 1000"
+        },
+        {
+          "id": "int32",
+          "verbose": "set d to 100000",
+          "dot": "d = 100000"
+        },
+        {
+          "id": "negative",
+          "verbose": "set e to -5",
+          "dot": "e = -5"
+        },
+        {
+          "id": "int16-negative",
+          "verbose": "set f to -1000",
+          "dot": "f = -1000"
+        },
+        {
+          "id": "large",
+          "verbose": "set x to 40000",
+          "dot": "x = 40000"
+        },
+        {
+          "id": "max",
+          "verbose": "set x to 2147483647",
+          "dot": "x = 2147483647"
+        }
+      ]
+    },
+    {
+      "name": "float",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set a to 1.5",
+          "dot": "a = 1.5"
+        },
+        {
+          "id": "negative",
+          "verbose": "set b to -2.25",
+          "dot": "b = -2.25"
+        },
+        {
+          "id": "whole",
+          "verbose": "set c to 3.0",
+          "dot": "c = 3.0"
+        },
+        {
+          "id": "fraction",
+          "verbose": "set d to 0.1",
+          "dot": "d = 0.1"
+        }
+      ]
+    },
+    {
+      "name": "string",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "plain",
+          "verbose": "set a to \"hello\"",
+          "dot": "a = \"hello\""
+        },
+        {
+          "id": "empty",
+          "verbose": "set b to \"\"",
+          "dot": "b = \"\"",
+          "canonical_verbose": "set b to EMPTY",
+          "canonical_dot": "b = EMPTY"
+        },
+        {
+          "id": "quote",
+          "verbose": "set c to \"a\" & QUOTE & \"b\"",
+          "dot": "c = \"a\" & QUOTE & \"b\""
+        },
+        {
+          "id": "non-ascii",
+          "verbose": "set d to \"café\"",
+          "dot": "d = \"café\""
+        },
+        {
+          "id": "tab",
+          "verbose": "set e to \"a\tb\"",
+          "dot": "e = \"a\tb\""
+        }
+      ]
+    },
+    {
+      "name": "symbol",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set a to #foo",
+          "dot": "a = #foo"
+        }
+      ]
+    },
+    {
+      "name": "list",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "empty",
+          "verbose": "set a to []",
+          "dot": "a = []"
+        },
+        {
+          "id": "nested",
+          "verbose": "set b to [1, [2, 3]]",
+          "dot": "b = [1, [2, 3]]"
+        },
+        {
+          "id": "mixed",
+          "verbose": "set c to [1, \"a\", #b, 2.5]",
+          "dot": "c = [1, \"a\", #b, 2.5]"
+        }
+      ]
+    },
+    {
+      "name": "property list",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "empty",
+          "verbose": "set a to [:]",
+          "dot": "a = [:]"
+        },
+        {
+          "id": "nested",
+          "verbose": "set b to [#a: [#b: 1]]",
+          "dot": "b = [#a: [#b: 1]]"
+        },
+        {
+          "id": "string-keys",
+          "verbose": "set c to [\"a\": 1]",
+          "dot": "c = [\"a\": 1]"
+        }
+      ]
+    }
+  ]
+}

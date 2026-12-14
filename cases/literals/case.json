@@ -1,0 +1,93 @@
+{
+  "description": "Integer, float, string, symbol, list and property list literals, in every version",
+  "versions": {
+    "min": "d4",
+    "max": "d12"
+  },
+  "syntaxes": [
+    "verbose",
+    "dot"
+  ],
+  "movie": "LITERALS.dir",
+  "casts": [
+    {
+      "name": "Internal",
+      "external": false,
+      "members": [
+        {
+          "number": 1,
+          "name": "ints",
+          "type": "movie",
+          "source": "ints.ls",
+          "covers": [
+            "literals/integer/zero",
+            "literals/integer/int8",
+            "literals/integer/int16",
+            "literals/integer/int32",
+            "literals/integer/negative",
+            "literals/integer/int16-negative",
+            "literals/integer/large",
+            "literals/integer/max"
+          ]
+        },
+        {
+          "number": 2,
+          "name": "floats",
+          "type": "movie",
+          "source": "floats.ls",
+          "covers": [
+            "literals/float/basic",
+            "literals/float/negative",
+            "literals/float/whole",
+            "literals/float/fraction"
+          ]
+        },
+        {
+          "number": 3,
+          "name": "strings",
+          "type": "movie",
+          "source": "strings.ls",
+          "covers": [
+            "literals/string/plain",
+            "literals/string/empty",
+            "literals/string/quote",
+            "literals/string/non-ascii",
+            "literals/string/tab"
+          ],
+          "canonical": "strings-canonical.ls"
+        },
+        {
+          "number": 4,
+          "name": "symbols",
+          "type": "movie",
+          "source": "symbols.ls",
+          "covers": [
+            "literals/symbol/basic"
+          ]
+        },
+        {
+          "number": 5,
+          "name": "lists",
+          "type": "movie",
+          "source": "lists.ls",
+          "covers": [
+            "literals/list/empty",
+            "literals/list/nested",
+            "literals/list/mixed"
+          ]
+        },
+        {
+          "number": 6,
+          "name": "plists",
+          "type": "movie",
+          "source": "plists.ls",
+          "covers": [
+            "literals/property list/empty",
+            "literals/property list/nested",
+            "literals/property list/string-keys"
+          ]
+        }
+      ]
+    }
+  ]
+}
