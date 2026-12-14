@@ -1,0 +1,29 @@
+{
+  "description": "Chained dot properties, from D7",
+  "versions": {
+    "min": "d7",
+    "max": "d12"
+  },
+  "syntaxes": [
+    "verbose",
+    "dot"
+  ],
+  "movie": "THE7.dir",
+  "casts": [
+    {
+      "name": "Internal",
+      "external": false,
+      "members": [
+        {
+          "number": 1,
+          "name": "chained",
+          "type": "movie",
+          "source": "chained.ls",
+          "covers": [
+            "the-forms/chained property/get"
+          ]
+        }
+      ]
+    }
+  ]
+}

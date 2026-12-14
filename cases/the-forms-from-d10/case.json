@@ -1,0 +1,31 @@
+{
+  "description": "Top-level object properties, from D10",
+  "versions": {
+    "min": "d10",
+    "max": "d12"
+  },
+  "syntaxes": [
+    "verbose",
+    "dot"
+  ],
+  "movie": "THE10.dir",
+  "casts": [
+    {
+      "name": "Internal",
+      "external": false,
+      "members": [
+        {
+          "number": 1,
+          "name": "toplevel",
+          "type": "movie",
+          "source": "toplevel.ls",
+          "covers": [
+            "the-forms/top-level property/get",
+            "the-forms/top-level property/global"
+          ],
+          "canonical": "toplevel-canonical.ls"
+        }
+      ]
+    }
+  ]
+}

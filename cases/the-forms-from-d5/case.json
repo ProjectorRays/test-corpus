@@ -1,0 +1,34 @@
+{
+  "description": "The forms of the that name a castLib, from D5",
+  "versions": {
+    "min": "d5",
+    "max": "d12"
+  },
+  "syntaxes": [
+    "verbose",
+    "dot"
+  ],
+  "movie": "THE5.dir",
+  "casts": [
+    {
+      "name": "Internal",
+      "external": false,
+      "members": [
+        {
+          "number": 1,
+          "name": "castlibs",
+          "type": "movie",
+          "source": "castlibs.ls",
+          "covers": [
+            "the-forms/castLib property/get",
+            "the-forms/member of castLib/get",
+            "the-forms/number of/members-of-castLib"
+          ],
+          "canonical": {
+            "d7": "castlibs-d7.ls"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+on names
+  [  0] getmovieprop 11 ......................... <the actorList>
+  [  2] setlocal 0 .............................. set x to the actorList
+  [  4] pushcons 0 .............................. <",">
+  [  6] setmovieprop 12 ......................... set the itemDelimiter to ","
+  [  8] getlocal 0 .............................. <x>
+  [ 10] pusharglistnoret 1 ...................... <x>
+  [ 12] extcall 13 .............................. return x
+  [ 14] ret
+end

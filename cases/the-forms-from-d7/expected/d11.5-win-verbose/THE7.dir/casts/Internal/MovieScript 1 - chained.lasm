@@ -1,0 +1,9 @@
+on chainedProps
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 1 ............................... <sprite(1)>
+  [  6] getchainedprop 2 ........................ <the member of sprite(1)>
+  [  8] getobjprop 3 ............................ <the name of the member of sprite(1)>
+  [ 10] setlocal 0 .............................. set x to the name of the member of sprite(1)
+  [ 12] ret
+end

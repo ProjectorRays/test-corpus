@@ -1,0 +1,18 @@
+on castLibProps
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 1 ............................... <castLib 1>
+  [  6] getobjprop 2 ............................ <the fileName of castLib 1>
+  [  8] setlocal 0 .............................. set x to the fileName of castLib 1
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pushint8 1 .............................. <1>
+  [ 14] pusharglist 2 ........................... <1, 1>
+  [ 16] extcall 3 ............................... <member 1 of castLib 1>
+  [ 18] getobjprop 4 ............................ <the name of member 1 of castLib 1>
+  [ 20] setlocal 0 .............................. set x to the name of member 1 of castLib 1
+  [ 22] pushint8 1 .............................. <1>
+  [ 24] pushint8 2 .............................. <2>
+  [ 26] get 8 ................................... <the number of castMembers of castLib 1>
+  [ 28] setlocal 0 .............................. set x to the number of castMembers of castLib 1
+  [ 30] ret
+end

@@ -1,0 +1,80 @@
+{
+  "description": "The forms of the: movie, member, field, window, menu, menuItem and sound properties, and the D4 property types, in every version",
+  "versions": {
+    "min": "d4",
+    "max": "d12"
+  },
+  "syntaxes": [
+    "verbose",
+    "dot"
+  ],
+  "movie": "THE.dir",
+  "casts": [
+    {
+      "name": "Internal",
+      "external": false,
+      "members": [
+        {
+          "number": 1,
+          "name": "movie",
+          "type": "movie",
+          "source": "movie.ls",
+          "covers": [
+            "the-forms/movie property/get",
+            "the-forms/movie property/set",
+            "the-forms/movie property/date",
+            "the-forms/movie property/by-name",
+            "the-forms/movie property/hook",
+            "the-forms/number of/castMembers",
+            "the-forms/number of/menus"
+          ],
+          "canonical": "movie-canonical.ls"
+        },
+        {
+          "number": 2,
+          "name": "members",
+          "type": "movie",
+          "source": "members.ls",
+          "covers": [
+            "the-forms/member property/get",
+            "the-forms/member property/set",
+            "the-forms/member property/button",
+            "the-forms/field property/get",
+            "the-forms/field property/chunk"
+          ],
+          "canonical": {
+            "d7": "members-d7.ls"
+          }
+        },
+        {
+          "number": 3,
+          "name": "others",
+          "type": "movie",
+          "source": "others.ls",
+          "covers": [
+            "the-forms/window property/get",
+            "the-forms/menu property/get",
+            "the-forms/menuItem property/get",
+            "the-forms/menuItem property/set",
+            "the-forms/sound property/get",
+            "the-forms/sound property/set"
+          ],
+          "canonical": {
+            "d4": "others-canonical.ls",
+            "d7": "others-d7.ls"
+          }
+        },
+        {
+          "number": 4,
+          "name": "names",
+          "type": "movie",
+          "source": "names.ls",
+          "covers": [
+            "the-forms/movie property by name/get",
+            "the-forms/movie property by name/set"
+          ]
+        }
+      ]
+    }
+  ]
+}

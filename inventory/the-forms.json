@@ -1,0 +1,293 @@
+{
+  "area": "the-forms",
+  "entries": [
+    {
+      "name": "movie property",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "get",
+          "verbose": "set x to the exitLock",
+          "dot": "x = the exitLock"
+        },
+        {
+          "id": "set",
+          "verbose": "set the exitLock to TRUE",
+          "dot": "set the exitLock to TRUE",
+          "canonical_verbose": "set the exitLock to 1",
+          "canonical_dot": "set the exitLock to 1"
+        },
+        {
+          "id": "date",
+          "verbose": "set x to the short date",
+          "dot": "x = the short date"
+        },
+        {
+          "id": "by-name",
+          "verbose": "set x to the frame",
+          "dot": "x = the frame"
+        },
+        {
+          "id": "hook",
+          "verbose": "set x to the perFrameHook",
+          "dot": "x = the perFrameHook"
+        }
+      ]
+    },
+    {
+      "name": "number of",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "castMembers",
+          "verbose": "set x to the number of castMembers",
+          "dot": "x = the number of castMembers"
+        },
+        {
+          "id": "menus",
+          "verbose": "set x to the number of menus",
+          "dot": "x = the number of menus"
+        },
+        {
+          "id": "members-of-castLib",
+          "verbose": "set x to the number of members of castLib 1",
+          "dot": "x = the number of members of castLib 1",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "member property",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "get",
+          "verbose": "set x to the name of cast 1",
+          "dot": "x = the name of cast 1",
+          "canonical_dot": {
+            "d7": "x = cast(1).name"
+          }
+        },
+        {
+          "id": "set",
+          "verbose": "set the name of cast 1 to \"a\"",
+          "dot": "set the name of cast 1 to \"a\"",
+          "canonical_dot": {
+            "d7": "cast(1).name = \"a\""
+          }
+        },
+        {
+          "id": "button",
+          "verbose": "set x to the hilite of cast 1",
+          "dot": "x = the hilite of cast 1",
+          "canonical_dot": {
+            "d7": "x = cast(1).hilite"
+          }
+        }
+      ]
+    },
+    {
+      "name": "field property",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "get",
+          "verbose": "set x to the text of field 1",
+          "dot": "x = the text of field 1"
+        },
+        {
+          "id": "chunk",
+          "verbose": "set x to the textFont of word 1 of field 1",
+          "dot": "x = the textFont of word 1 of field 1"
+        }
+      ]
+    },
+    {
+      "name": "window property",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "get",
+          "verbose": "set x to the rect of window \"w\"",
+          "dot": "x = the rect of window \"w\"",
+          "canonical_dot": {
+            "d7": "x = window(\"w\").rect"
+          }
+        }
+      ]
+    },
+    {
+      "name": "menu property",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "get",
+          "verbose": "set x to the name of menu 1",
+          "dot": "x = the name of menu 1"
+        }
+      ]
+    },
+    {
+      "name": "menuItem property",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "get",
+          "verbose": "set x to the name of menuItem 1 of menu 1",
+          "dot": "x = the name of menuItem 1 of menu 1"
+        },
+        {
+          "id": "set",
+          "verbose": "set the checkMark of menuItem 1 of menu 1 to TRUE",
+          "dot": "set the checkMark of menuItem 1 of menu 1 to TRUE",
+          "canonical_verbose": "set the checkMark of menuItem 1 of menu 1 to 1",
+          "canonical_dot": "set the checkMark of menuItem 1 of menu 1 to 1"
+        }
+      ]
+    },
+    {
+      "name": "sound property",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "get",
+          "verbose": "set x to the volume of sound 1",
+          "dot": "x = the volume of sound 1"
+        },
+        {
+          "id": "set",
+          "verbose": "set the volume of sound 1 to 100",
+          "dot": "set the volume of sound 1 to 100"
+        }
+      ]
+    },
+    {
+      "name": "movie property by name",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "These compile to getmovieprop and setmovieprop, which carry the property's name, while exitLock compiles to get and set with a number (scratch builds 2026-12-13, d4 to d12)",
+      "forms": [
+        {
+          "id": "get",
+          "verbose": "set x to the actorList",
+          "dot": "x = the actorList"
+        },
+        {
+          "id": "set",
+          "verbose": "set the itemDelimiter to \",\"",
+          "dot": "the itemDelimiter = \",\""
+        }
+      ]
+    },
+    {
+      "name": "castLib property",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "get",
+          "verbose": "set x to the fileName of castLib 1",
+          "dot": "x = the fileName of castLib 1",
+          "canonical_dot": {
+            "d7": "x = castLib(1).fileName"
+          }
+        }
+      ]
+    },
+    {
+      "name": "member of castLib",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "get",
+          "verbose": "set x to the name of member 1 of castLib 1",
+          "dot": "x = the name of member 1 of castLib 1",
+          "canonical_dot": {
+            "d7": "x = member(1, 1).name"
+          }
+        }
+      ]
+    },
+    {
+      "name": "chained property",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "get",
+          "verbose": "set x to sprite(1).member.name",
+          "dot": "x = sprite(1).member.name"
+        }
+      ]
+    },
+    {
+      "name": "top-level property",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "get",
+          "verbose": "set x to _movie.frame",
+          "dot": "x = _movie.frame",
+          "canonical_verbose": "set x to the frame of _movie"
+        },
+        {
+          "id": "global",
+          "verbose": "set y to _global.gTotal",
+          "dot": "y = _global.gTotal"
+        }
+      ]
+    }
+  ]
+}

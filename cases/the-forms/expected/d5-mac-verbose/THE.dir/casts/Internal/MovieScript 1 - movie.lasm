@@ -1,0 +1,25 @@
+on movieProps
+  [  0] pushint8 8 .............................. <8>
+  [  2] get 7 ................................... <the exitLock>
+  [  4] setlocal 0 .............................. set x to the exitLock
+  [  6] pushint8 1 .............................. <1>
+  [  8] pushint8 8 .............................. <8>
+  [ 10] set 7 ................................... set the exitLock to 1
+  [ 12] pushint8 9 .............................. <9>
+  [ 14] get 0 ................................... <the short date>
+  [ 16] setlocal 0 .............................. set x to the short date
+  [ 18] pusharglist 0 ........................... <>
+  [ 20] thebuiltin 1 ............................ <the frame>
+  [ 22] setlocal 0 .............................. set x to the frame
+  [ 24] pushint8 1 .............................. <1>
+  [ 26] get 8 ................................... <the perFrameHook>
+  [ 28] setlocal 0 .............................. set x to the perFrameHook
+  [ 30] pushzero ................................ <0>
+  [ 31] pushint8 2 .............................. <2>
+  [ 33] get 8 ................................... <the number of castMembers>
+  [ 35] setlocal 0 .............................. set x to the number of castMembers
+  [ 37] pushint8 3 .............................. <3>
+  [ 39] get 8 ................................... <the number of menus>
+  [ 41] setlocal 0 .............................. set x to the number of menus
+  [ 43] ret
+end

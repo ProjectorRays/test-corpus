@@ -1,0 +1,9 @@
+on topLevelProps
+  [  0] gettoplevelprop 1 ....................... <_movie>
+  [  2] getobjprop 2 ............................ <_movie.frame>
+  [  4] setlocal 0 .............................. x = _movie.frame
+  [  6] gettoplevelprop 3 ....................... <_global>
+  [  8] getobjprop 4 ............................ <_global.gTotal>
+  [ 10] setlocal 1 .............................. y = _global.gTotal
+  [ 12] ret
+end
