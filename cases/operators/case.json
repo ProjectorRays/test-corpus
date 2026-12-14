@@ -1,0 +1,101 @@
+{
+  "description": "Arithmetic, string, comparison and logical operators, and their precedence, in every version",
+  "versions": {
+    "min": "d4",
+    "max": "d12"
+  },
+  "syntaxes": [
+    "verbose",
+    "dot"
+  ],
+  "movie": "OPS.dir",
+  "casts": [
+    {
+      "name": "Internal",
+      "external": false,
+      "members": [
+        {
+          "number": 1,
+          "name": "arith",
+          "type": "movie",
+          "source": "arith.ls",
+          "covers": [
+            "operators/add/basic",
+            "operators/subtract/basic",
+            "operators/multiply/basic",
+            "operators/divide/basic",
+            "operators/mod/basic"
+          ]
+        },
+        {
+          "number": 2,
+          "name": "concat",
+          "type": "movie",
+          "source": "concat.ls",
+          "covers": [
+            "operators/concatenate/basic",
+            "operators/concatenate with space/basic"
+          ]
+        },
+        {
+          "number": 3,
+          "name": "compare",
+          "type": "movie",
+          "source": "compare.ls",
+          "covers": [
+            "operators/less than/basic",
+            "operators/less or equal/basic",
+            "operators/equal/basic",
+            "operators/not equal/basic",
+            "operators/greater than/basic",
+            "operators/greater or equal/basic"
+          ]
+        },
+        {
+          "number": 4,
+          "name": "logic",
+          "type": "movie",
+          "source": "logic.ls",
+          "covers": [
+            "operators/and/basic",
+            "operators/or/basic",
+            "operators/not/basic",
+            "operators/negate/basic",
+            "operators/contains/basic",
+            "operators/starts/basic"
+          ]
+        },
+        {
+          "number": 5,
+          "name": "prec1",
+          "type": "movie",
+          "source": "prec1.ls",
+          "covers": [
+            "operators/precedence/mul-over-add",
+            "operators/precedence/parens-add-in-mul",
+            "operators/precedence/sub-right-nested",
+            "operators/precedence/sub-left-nested",
+            "operators/precedence/and-over-or",
+            "operators/precedence/parens-or-in-and"
+          ],
+          "canonical": "prec1-canonical.ls"
+        },
+        {
+          "number": 6,
+          "name": "prec2",
+          "type": "movie",
+          "source": "prec2.ls",
+          "covers": [
+            "operators/precedence/not-and",
+            "operators/precedence/not-parens",
+            "operators/precedence/negate-mul",
+            "operators/precedence/negate-parens",
+            "operators/precedence/concat-compare",
+            "operators/precedence/contains-and"
+          ],
+          "canonical": "prec2-canonical.ls"
+        }
+      ]
+    }
+  ]
+}

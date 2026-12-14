@@ -1,0 +1,368 @@
+{
+  "area": "operators",
+  "entries": [
+    {
+      "name": "add",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to a + b",
+          "dot": "x = a + b"
+        }
+      ]
+    },
+    {
+      "name": "subtract",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to a - b",
+          "dot": "x = a - b"
+        }
+      ]
+    },
+    {
+      "name": "multiply",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to a * b",
+          "dot": "x = a * b"
+        }
+      ]
+    },
+    {
+      "name": "divide",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to a / b",
+          "dot": "x = a / b"
+        }
+      ]
+    },
+    {
+      "name": "mod",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to a mod b",
+          "dot": "x = a mod b"
+        }
+      ]
+    },
+    {
+      "name": "concatenate",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to a & b",
+          "dot": "x = a & b"
+        }
+      ]
+    },
+    {
+      "name": "concatenate with space",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to a && b",
+          "dot": "x = a && b"
+        }
+      ]
+    },
+    {
+      "name": "less than",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to a < b",
+          "dot": "x = a < b"
+        }
+      ]
+    },
+    {
+      "name": "less or equal",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to a <= b",
+          "dot": "x = a <= b"
+        }
+      ]
+    },
+    {
+      "name": "equal",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to a = b",
+          "dot": "x = a = b"
+        }
+      ]
+    },
+    {
+      "name": "not equal",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to a <> b",
+          "dot": "x = a <> b"
+        }
+      ]
+    },
+    {
+      "name": "greater than",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to a > b",
+          "dot": "x = a > b"
+        }
+      ]
+    },
+    {
+      "name": "greater or equal",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to a >= b",
+          "dot": "x = a >= b"
+        }
+      ]
+    },
+    {
+      "name": "and",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to a and b",
+          "dot": "x = a and b"
+        }
+      ]
+    },
+    {
+      "name": "or",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to a or b",
+          "dot": "x = a or b"
+        }
+      ]
+    },
+    {
+      "name": "not",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to not a",
+          "dot": "x = not a"
+        }
+      ]
+    },
+    {
+      "name": "negate",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to -a",
+          "dot": "x = -a"
+        }
+      ]
+    },
+    {
+      "name": "contains",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to a contains b",
+          "dot": "x = a contains b"
+        }
+      ]
+    },
+    {
+      "name": "starts",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to a starts b",
+          "dot": "x = a starts b"
+        }
+      ]
+    },
+    {
+      "name": "precedence",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "mul-over-add",
+          "verbose": "set x to a + b * c",
+          "dot": "x = a + b * c",
+          "canonical_verbose": "set x to a + (b * c)",
+          "canonical_dot": "x = a + (b * c)"
+        },
+        {
+          "id": "parens-add-in-mul",
+          "verbose": "set x to (a + b) * c",
+          "dot": "x = (a + b) * c"
+        },
+        {
+          "id": "sub-right-nested",
+          "verbose": "set x to a - (b - c)",
+          "dot": "x = a - (b - c)"
+        },
+        {
+          "id": "sub-left-nested",
+          "verbose": "set x to a - b - c",
+          "dot": "x = a - b - c"
+        },
+        {
+          "id": "and-over-or",
+          "verbose": "set x to a or b and c",
+          "dot": "x = a or b and c",
+          "canonical_verbose": "set x to a or (b and c)",
+          "canonical_dot": "x = a or (b and c)"
+        },
+        {
+          "id": "parens-or-in-and",
+          "verbose": "set x to (a or b) and c",
+          "dot": "x = (a or b) and c"
+        },
+        {
+          "id": "not-and",
+          "verbose": "set x to not a and b",
+          "dot": "x = not a and b"
+        },
+        {
+          "id": "not-parens",
+          "verbose": "set x to not (a and b)",
+          "dot": "x = not (a and b)"
+        },
+        {
+          "id": "negate-mul",
+          "verbose": "set x to -a * b",
+          "dot": "x = -a * b"
+        },
+        {
+          "id": "negate-parens",
+          "verbose": "set x to -(a + b)",
+          "dot": "x = -(a + b)"
+        },
+        {
+          "id": "concat-compare",
+          "verbose": "set x to a & b = c",
+          "dot": "x = a & b = c",
+          "canonical_verbose": "set x to (a & b) = c",
+          "canonical_dot": "x = (a & b) = c"
+        },
+        {
+          "id": "contains-and",
+          "verbose": "set x to a contains b and c",
+          "dot": "x = a contains b and c",
+          "canonical_verbose": "set x to (a contains b) and c",
+          "canonical_dot": "x = (a contains b) and c"
+        }
+      ]
+    }
+  ]
+}
