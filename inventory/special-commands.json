@@ -1,0 +1,168 @@
+{
+  "area": "special-commands",
+  "entries": [
+    {
+      "name": "go",
+      "kind": "command",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "frame",
+          "verbose": "go to frame 5",
+          "dot": "go to frame 5"
+        },
+        {
+          "id": "the-frame",
+          "verbose": "go to the frame",
+          "dot": "go to the frame"
+        },
+        {
+          "id": "label",
+          "verbose": "go to frame \"start\"",
+          "dot": "go to frame \"start\""
+        },
+        {
+          "id": "movie",
+          "verbose": "go to movie \"m\"",
+          "dot": "go to movie \"m\""
+        }
+      ]
+    },
+    {
+      "name": "play",
+      "kind": "command",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "frame",
+          "verbose": "play frame 5",
+          "dot": "play frame 5"
+        },
+        {
+          "id": "done",
+          "verbose": "play done",
+          "dot": "play done"
+        }
+      ]
+    },
+    {
+      "name": "sound",
+      "kind": "command",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "playFile",
+          "verbose": "sound playFile 1, \"a.wav\"",
+          "dot": "sound playFile 1, \"a.wav\""
+        },
+        {
+          "id": "stop",
+          "verbose": "sound stop 1",
+          "dot": "sound stop 1"
+        },
+        {
+          "id": "fadeIn",
+          "verbose": "sound fadeIn 1",
+          "dot": "sound fadeIn 1"
+        }
+      ]
+    },
+    {
+      "name": "sprite intersects",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to sprite 1 intersects 2",
+          "dot": "x = sprite 1 intersects 2"
+        }
+      ]
+    },
+    {
+      "name": "sprite within",
+      "kind": "operator",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "set x to sprite 1 within 2",
+          "dot": "x = sprite 1 within 2"
+        }
+      ]
+    },
+    {
+      "name": "put",
+      "kind": "command",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "message-window",
+          "verbose": "put x",
+          "dot": "put x"
+        }
+      ]
+    },
+    {
+      "name": "when",
+      "kind": "keyword",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "when mouseDown then beep",
+          "dot": "when mouseDown then beep"
+        }
+      ]
+    },
+    {
+      "name": "when continued",
+      "kind": "keyword",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "mark",
+          "verbose": "when keyDown then put 1 ¬\n  into x",
+          "dot": "when keyDown then put 1 ¬\n  into x",
+          "versions": {
+            "min": "d4",
+            "max": "d8"
+          }
+        },
+        {
+          "id": "backslash",
+          "verbose": "when keyDown then put 1 \\\n  into x",
+          "dot": "when keyDown then put 1 \\\n  into x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    }
+  ]
+}

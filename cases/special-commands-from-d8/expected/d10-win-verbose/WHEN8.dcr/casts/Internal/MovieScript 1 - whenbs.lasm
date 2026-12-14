@@ -1,0 +1,6 @@
+on whenBackslash
+  [  0] pushcons 0 .............................. <" put 1 \\\r  into x">
+  [  2] pushint8 3 .............................. <3>
+  [  4] set 0 ................................... when keyDown then put 1 \\\r  into x
+  [  6] ret
+end

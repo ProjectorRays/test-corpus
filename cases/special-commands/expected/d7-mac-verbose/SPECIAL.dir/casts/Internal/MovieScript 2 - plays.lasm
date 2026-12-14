@@ -1,0 +1,8 @@
+on plays
+  [  0] pushint8 5 .............................. <5>
+  [  3] pusharglistnoret 1 ...................... <5>
+  [  5] extcall 4 ............................... play frame 5
+  [  7] pusharglistnoret 0 ...................... <>
+  [  9] extcall 4 ............................... play done
+  [ 11] ret
+end

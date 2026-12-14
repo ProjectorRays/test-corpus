@@ -1,0 +1,81 @@
+{
+  "description": "go, play, sound, sprite intersects and within, put to the message window, and when, in every version",
+  "versions": {
+    "min": "d4",
+    "max": "d12"
+  },
+  "syntaxes": [
+    "verbose",
+    "dot"
+  ],
+  "movie": "SPECIAL.dir",
+  "casts": [
+    {
+      "name": "Internal",
+      "external": false,
+      "members": [
+        {
+          "number": 1,
+          "name": "gos",
+          "type": "movie",
+          "source": "gos.ls",
+          "covers": [
+            "special-commands/go/frame",
+            "special-commands/go/the-frame",
+            "special-commands/go/label",
+            "special-commands/go/movie"
+          ]
+        },
+        {
+          "number": 2,
+          "name": "plays",
+          "type": "movie",
+          "source": "plays.ls",
+          "covers": [
+            "special-commands/play/frame",
+            "special-commands/play/done"
+          ]
+        },
+        {
+          "number": 3,
+          "name": "sounds",
+          "type": "movie",
+          "source": "sounds.ls",
+          "covers": [
+            "special-commands/sound/playFile",
+            "special-commands/sound/stop",
+            "special-commands/sound/fadeIn"
+          ]
+        },
+        {
+          "number": 4,
+          "name": "sprites",
+          "type": "movie",
+          "source": "sprites.ls",
+          "covers": [
+            "special-commands/sprite intersects/basic",
+            "special-commands/sprite within/basic"
+          ]
+        },
+        {
+          "number": 5,
+          "name": "puts",
+          "type": "movie",
+          "source": "puts.ls",
+          "covers": [
+            "special-commands/put/message-window"
+          ]
+        },
+        {
+          "number": 6,
+          "name": "whens",
+          "type": "movie",
+          "source": "whens.ls",
+          "covers": [
+            "special-commands/when/basic"
+          ]
+        }
+      ]
+    }
+  ]
+}

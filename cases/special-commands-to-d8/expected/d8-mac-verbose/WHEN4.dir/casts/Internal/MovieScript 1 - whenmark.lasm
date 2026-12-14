@@ -1,0 +1,6 @@
+on whenMark
+  [  0] pushcons 0 .............................. <" put 1 \xC2\r  into x">
+  [  2] pushint8 3 .............................. <3>
+  [  5] set 0 ................................... when keyDown then put 1 \xC2\r  into x
+  [  7] ret
+end

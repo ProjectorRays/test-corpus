@@ -1,0 +1,6 @@
+variant d6.5-mac-verbose
+guest macos9
+os Mac OS 9
+director 6.5
+afterburner -
+file_version 1223 (600)
