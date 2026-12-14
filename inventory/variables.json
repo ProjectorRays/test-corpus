@@ -1,0 +1,119 @@
+{
+  "area": "variables",
+  "entries": [
+    {
+      "name": "parameter",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "read",
+          "verbose": "set x to a + b",
+          "dot": "x = a + b"
+        },
+        {
+          "id": "assign",
+          "verbose": "set a to a + 1",
+          "dot": "a = a + 1"
+        }
+      ]
+    },
+    {
+      "name": "local",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "read-write",
+          "verbose": "set x to 1\nset y to x + 1",
+          "dot": "x = 1\ny = x + 1"
+        }
+      ]
+    },
+    {
+      "name": "global",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "in-handler",
+          "verbose": "global gHandler\nset gHandler to 1",
+          "dot": "global gHandler\ngHandler = 1"
+        },
+        {
+          "id": "in-script",
+          "verbose": "global gScript\n\non h\n  set gScript to 2\nend",
+          "dot": "global gScript\n\non h\n  gScript = 2\nend"
+        },
+        {
+          "id": "in-behavior",
+          "verbose": "on exitFrame\n  global gFrames\n  set gFrames to gFrames + 1\nend",
+          "dot": "on exitFrame\n  global gFrames\n  gFrames = gFrames + 1\nend",
+          "script_type": "behavior"
+        }
+      ]
+    },
+    {
+      "name": "property",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "read-write",
+          "verbose": "set pCount to pCount + 1",
+          "dot": "pCount = pCount + 1",
+          "script_type": "parent"
+        }
+      ]
+    },
+    {
+      "name": "me",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "return",
+          "verbose": "return me",
+          "dot": "return me",
+          "script_type": "parent"
+        },
+        {
+          "id": "pass",
+          "verbose": "report(me)",
+          "dot": "report(me)",
+          "script_type": "parent"
+        }
+      ]
+    },
+    {
+      "name": "the result",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "read",
+          "verbose": "set x to the result",
+          "dot": "x = the result"
+        }
+      ]
+    }
+  ]
+}

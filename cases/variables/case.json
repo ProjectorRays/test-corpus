@@ -1,0 +1,54 @@
+{
+  "description": "Parameters, locals, globals, properties, me and the result, in every version",
+  "versions": {
+    "min": "d4",
+    "max": "d12"
+  },
+  "syntaxes": [
+    "verbose",
+    "dot"
+  ],
+  "movie": "VARS.dir",
+  "casts": [
+    {
+      "name": "Internal",
+      "external": false,
+      "members": [
+        {
+          "number": 1,
+          "name": "vars",
+          "type": "movie",
+          "source": "vars.ls",
+          "covers": [
+            "variables/parameter/read",
+            "variables/parameter/assign",
+            "variables/local/read-write",
+            "variables/global/in-handler",
+            "variables/global/in-script",
+            "variables/the result/read"
+          ]
+        },
+        {
+          "number": 2,
+          "name": "counter",
+          "type": "parent",
+          "source": "counter.ls",
+          "covers": [
+            "variables/property/read-write",
+            "variables/me/return",
+            "variables/me/pass"
+          ]
+        },
+        {
+          "number": 3,
+          "name": "frame",
+          "type": "behavior",
+          "source": "frame.ls",
+          "covers": [
+            "variables/global/in-behavior"
+          ]
+        }
+      ]
+    }
+  ]
+}

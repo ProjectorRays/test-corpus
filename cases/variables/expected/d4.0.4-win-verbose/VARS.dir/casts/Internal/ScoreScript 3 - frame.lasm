@@ -1,0 +1,7 @@
+on exitFrame
+  [  0] getglobal 20 ............................ <gFrames>
+  [  2] pushint8 1 .............................. <1>
+  [  4] add ..................................... <gFrames + 1>
+  [  5] setglobal 20 ............................ set gFrames to gFrames + 1
+  [  7] ret
+end
