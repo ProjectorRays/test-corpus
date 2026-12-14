@@ -1,0 +1,45 @@
+{
+  "description": "case statements, from D5",
+  "versions": {
+    "min": "d5",
+    "max": "d12"
+  },
+  "syntaxes": [
+    "verbose",
+    "dot"
+  ],
+  "movie": "FLOW5.dir",
+  "casts": [
+    {
+      "name": "Internal",
+      "external": false,
+      "members": [
+        {
+          "number": 1,
+          "name": "cases",
+          "type": "movie",
+          "source": "cases.ls",
+          "covers": [
+            "control-flow/case/basic",
+            "control-flow/case/multiple-values",
+            "control-flow/case/otherwise-last",
+            "control-flow/case/string-labels",
+            "control-flow/case/next-and-exit-in-repeat"
+          ]
+        },
+        {
+          "number": 2,
+          "name": "loops",
+          "type": "movie",
+          "source": "loops.ls",
+          "covers": [
+            "control-flow/case/nested-in-repeat",
+            "control-flow/case/exit-repeat-in-case",
+            "control-flow/case/exit-repeat-in-nested-case",
+            "control-flow/case/otherwise"
+          ]
+        }
+      ]
+    }
+  ]
+}

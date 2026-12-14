@@ -1,0 +1,114 @@
+{
+  "description": "if, repeat loops, exit, next repeat, return, tell, pass, abort and halt, in every version",
+  "versions": {
+    "min": "d4",
+    "max": "d12"
+  },
+  "syntaxes": [
+    "verbose",
+    "dot"
+  ],
+  "movie": "FLOW.dir",
+  "casts": [
+    {
+      "name": "Internal",
+      "external": false,
+      "members": [
+        {
+          "number": 1,
+          "name": "ifs",
+          "type": "movie",
+          "source": "ifs.ls",
+          "covers": [
+            "control-flow/if/one-line",
+            "control-flow/if/one-line-else",
+            "control-flow/if/else-if",
+            "control-flow/if/nested"
+          ],
+          "canonical": "ifs-canonical.ls"
+        },
+        {
+          "number": 2,
+          "name": "loops",
+          "type": "movie",
+          "source": "loops.ls",
+          "covers": [
+            "control-flow/repeat while/basic",
+            "control-flow/repeat with down to/basic",
+            "control-flow/repeat with in/basic"
+          ]
+        },
+        {
+          "number": 3,
+          "name": "jumps",
+          "type": "movie",
+          "source": "jumps.ls",
+          "covers": [
+            "control-flow/exit repeat/in-while",
+            "control-flow/exit repeat/in-with",
+            "control-flow/next repeat/in-while",
+            "control-flow/next repeat/in-with",
+            "control-flow/nested loops/repeat-in-repeat"
+          ]
+        },
+        {
+          "number": 4,
+          "name": "exits",
+          "type": "movie",
+          "source": "exits.ls",
+          "covers": [
+            "control-flow/exit/basic",
+            "control-flow/return/value",
+            "control-flow/return/bare"
+          ]
+        },
+        {
+          "number": 5,
+          "name": "tells",
+          "type": "movie",
+          "source": "tells.ls",
+          "covers": [
+            "control-flow/tell/block",
+            "control-flow/tell/one-line"
+          ],
+          "canonical": {
+            "d4": "tells-canonical.ls",
+            "d7": "tells-d7.ls"
+          }
+        },
+        {
+          "number": 6,
+          "name": "stops",
+          "type": "movie",
+          "source": "stops.ls",
+          "covers": [
+            "control-flow/pass/basic",
+            "control-flow/abort/basic",
+            "control-flow/halt/basic"
+          ]
+        },
+        {
+          "number": 7,
+          "name": "loopvars",
+          "type": "movie",
+          "source": "loopvars.ls",
+          "covers": [
+            "control-flow/loop variable/global",
+            "control-flow/loop variable/parameter",
+            "control-flow/loop variable/global-in"
+          ]
+        },
+        {
+          "number": 8,
+          "name": "looper",
+          "type": "parent",
+          "source": "looper.ls",
+          "covers": [
+            "control-flow/loop variable/property",
+            "control-flow/loop variable/property-in"
+          ]
+        }
+      ]
+    }
+  ]
+}

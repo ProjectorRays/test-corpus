@@ -1,0 +1,60 @@
+on loopVars n, l
+  [  0] pushzero ................................ <0>
+  [  1] setlocal 0 .............................. set x to 0
+  [  3] pushint8 1 .............................. <1>
+  [  5] setglobal 21
+  [  7] getglobal 21
+  [  9] pushint8 3 .............................. <3>
+  [ 11] lteq
+  [ 12] jmpifz [ 31] ............................ repeat with gI = 1 to 3
+  [ 15] getlocal 0 .............................. <x>
+  [ 17] getglobal 21 ............................ <gI>
+  [ 19] add ..................................... <x + gI>
+  [ 20] setlocal 0 .............................. set x to x + gI
+  [ 22] pushint8 1
+  [ 24] getglobal 21
+  [ 26] add
+  [ 27] setglobal 21
+  [ 29] endrepeat [  7]
+  [ 31] pushint8 1 .............................. <1>
+  [ 33] setparam 0
+  [ 35] getparam 0
+  [ 37] pushint8 3 .............................. <3>
+  [ 39] lteq
+  [ 40] jmpifz [ 59] ............................ repeat with n = 1 to 3
+  [ 43] getlocal 0 .............................. <x>
+  [ 45] getparam 0 .............................. <n>
+  [ 47] add ..................................... <x + n>
+  [ 48] setlocal 0 .............................. set x to x + n
+  [ 50] pushint8 1
+  [ 52] getparam 0
+  [ 54] add
+  [ 55] setparam 0
+  [ 57] endrepeat [ 35]
+  [ 59] getparam 8 .............................. <l>
+  [ 61] peek 0
+  [ 63] pusharglist 1
+  [ 65] extcall 6
+  [ 67] pushint8 1
+  [ 69] peek 0
+  [ 71] peek 2
+  [ 73] lteq
+  [ 74] jmpifz [ 99] ............................ repeat with gI in l
+  [ 77] peek 2
+  [ 79] peek 1
+  [ 81] pusharglist 2
+  [ 83] extcall 7
+  [ 85] setglobal 21
+  [ 87] getlocal 0 .............................. <x>
+  [ 89] getglobal 21 ............................ <gI>
+  [ 91] add ..................................... <x + gI>
+  [ 92] setlocal 0 .............................. set x to x + gI
+  [ 94] pushint8 1
+  [ 96] add
+  [ 97] endrepeat [ 69]
+  [ 99] pop 3
+  [101] getlocal 0 .............................. <x>
+  [103] pusharglistnoret 1 ...................... <x>
+  [105] extcall 1 ............................... return x
+  [107] ret
+end

@@ -1,0 +1,341 @@
+{
+  "area": "control-flow",
+  "entries": [
+    {
+      "name": "if",
+      "kind": "keyword",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "one-line",
+          "verbose": "if a then set x to 1",
+          "dot": "if a then set x to 1",
+          "canonical_verbose": "if a then\n  set x to 1\nend if",
+          "canonical_dot": "if a then\n  x = 1\nend if"
+        },
+        {
+          "id": "one-line-else",
+          "verbose": "if a then set x to 1\nelse set x to 2",
+          "dot": "if a then set x to 1\nelse set x to 2",
+          "canonical_verbose": "if a then\n  set x to 1\nelse\n  set x to 2\nend if",
+          "canonical_dot": "if a then\n  x = 1\nelse\n  x = 2\nend if"
+        },
+        {
+          "id": "else-if",
+          "verbose": "if a then\n  set x to 1\nelse if b then\n  set x to 2\nelse\n  set x to 3\nend if",
+          "dot": "if a then\n  x = 1\nelse if b then\n  x = 2\nelse\n  x = 3\nend if",
+          "canonical_verbose": "if a then\n  set x to 1\nelse\n  if b then\n    set x to 2\n  else\n    set x to 3\n  end if\nend if",
+          "canonical_dot": "if a then\n  x = 1\nelse\n  if b then\n    x = 2\n  else\n    x = 3\n  end if\nend if"
+        },
+        {
+          "id": "nested",
+          "verbose": "if a then\n  if b then\n    set x to 1\n  end if\nend if",
+          "dot": "if a then\n  if b then\n    x = 1\n  end if\nend if"
+        }
+      ]
+    },
+    {
+      "name": "repeat while",
+      "kind": "keyword",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "repeat while a > 0\n  set a to a - 1\nend repeat",
+          "dot": "repeat while a > 0\n  a = a - 1\nend repeat"
+        }
+      ]
+    },
+    {
+      "name": "repeat with down to",
+      "kind": "keyword",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "repeat with i = 10 down to 1\n  set a to a + i\nend repeat",
+          "dot": "repeat with i = 10 down to 1\n  a = a + i\nend repeat"
+        }
+      ]
+    },
+    {
+      "name": "repeat with in",
+      "kind": "keyword",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "repeat with x in l\n  set a to a + x\nend repeat",
+          "dot": "repeat with x in l\n  a = a + x\nend repeat"
+        }
+      ]
+    },
+    {
+      "name": "exit repeat",
+      "kind": "keyword",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "in-while",
+          "verbose": "repeat while a > 0\n  if a = 5 then\n    exit repeat\n  end if\n  set a to a - 1\nend repeat",
+          "dot": "repeat while a > 0\n  if a = 5 then\n    exit repeat\n  end if\n  a = a - 1\nend repeat"
+        },
+        {
+          "id": "in-with",
+          "verbose": "repeat with i = 1 to 10\n  if i = a then\n    exit repeat\n  end if\nend repeat",
+          "dot": "repeat with i = 1 to 10\n  if i = a then\n    exit repeat\n  end if\nend repeat"
+        }
+      ]
+    },
+    {
+      "name": "next repeat",
+      "kind": "keyword",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "in-while",
+          "verbose": "repeat while a > 0\n  set a to a - 1\n  if a = 5 then\n    next repeat\n  end if\n  set b to b + 1\nend repeat",
+          "dot": "repeat while a > 0\n  a = a - 1\n  if a = 5 then\n    next repeat\n  end if\n  b = b + 1\nend repeat"
+        },
+        {
+          "id": "in-with",
+          "verbose": "repeat with i = 1 to 10\n  if i = a then\n    next repeat\n  end if\n  set b to b + i\nend repeat",
+          "dot": "repeat with i = 1 to 10\n  if i = a then\n    next repeat\n  end if\n  b = b + i\nend repeat"
+        }
+      ]
+    },
+    {
+      "name": "loop variable",
+      "kind": "keyword",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "global",
+          "verbose": "repeat with gI = 1 to 3\n  set x to x + gI\nend repeat",
+          "dot": "repeat with gI = 1 to 3\n  x = x + gI\nend repeat"
+        },
+        {
+          "id": "parameter",
+          "verbose": "repeat with n = 1 to 3\n  set x to x + n\nend repeat",
+          "dot": "repeat with n = 1 to 3\n  x = x + n\nend repeat"
+        },
+        {
+          "id": "global-in",
+          "verbose": "repeat with gI in l\n  set x to x + gI\nend repeat",
+          "dot": "repeat with gI in l\n  x = x + gI\nend repeat"
+        },
+        {
+          "id": "property",
+          "verbose": "repeat with pStep = 1 to 3\n  set x to x + pStep\nend repeat",
+          "dot": "repeat with pStep = 1 to 3\n  x = x + pStep\nend repeat",
+          "script_type": "parent"
+        },
+        {
+          "id": "property-in",
+          "verbose": "repeat with pStep in l\n  set x to x + pStep\nend repeat",
+          "dot": "repeat with pStep in l\n  x = x + pStep\nend repeat",
+          "script_type": "parent"
+        }
+      ]
+    },
+    {
+      "name": "nested loops",
+      "kind": "keyword",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "repeat-in-repeat",
+          "verbose": "repeat with i = 1 to 3\n  repeat with j = 1 to 3\n    if j = i then\n      exit repeat\n    end if\n  end repeat\nend repeat",
+          "dot": "repeat with i = 1 to 3\n  repeat with j = 1 to 3\n    if j = i then\n      exit repeat\n    end if\n  end repeat\nend repeat"
+        }
+      ]
+    },
+    {
+      "name": "exit",
+      "kind": "keyword",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "exit",
+          "dot": "exit"
+        }
+      ]
+    },
+    {
+      "name": "return",
+      "kind": "keyword",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "value",
+          "verbose": "return a",
+          "dot": "return a"
+        },
+        {
+          "id": "bare",
+          "verbose": "return",
+          "dot": "return"
+        }
+      ]
+    },
+    {
+      "name": "tell",
+      "kind": "keyword",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "block",
+          "verbose": "tell window \"w\"\n  set x to 1\nend tell",
+          "dot": "tell window \"w\"\n  x = 1\nend tell",
+          "canonical_dot": {
+            "d7": "tell window(\"w\")\n  x = 1\nend tell"
+          }
+        },
+        {
+          "id": "one-line",
+          "verbose": "tell window \"w\" to redrawAll()",
+          "dot": "tell window \"w\" to redrawAll()",
+          "canonical_verbose": "tell window \"w\"\n  redrawAll()\nend tell",
+          "canonical_dot": {
+            "d4": "tell window \"w\"\n  redrawAll()\nend tell",
+            "d7": "tell window(\"w\")\n  redrawAll()\nend tell"
+          }
+        }
+      ]
+    },
+    {
+      "name": "pass",
+      "kind": "command",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "pass",
+          "dot": "pass"
+        }
+      ]
+    },
+    {
+      "name": "abort",
+      "kind": "command",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "abort",
+          "dot": "abort"
+        }
+      ]
+    },
+    {
+      "name": "halt",
+      "kind": "command",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "halt",
+          "dot": "halt"
+        }
+      ]
+    },
+    {
+      "name": "case",
+      "kind": "keyword",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "case a of\n  1:\n    set x to 1\nend case",
+          "dot": "case a of\n  1:\n    x = 1\nend case"
+        },
+        {
+          "id": "multiple-values",
+          "verbose": "case a of\n  2, 3:\n    set x to 2\nend case",
+          "dot": "case a of\n  2, 3:\n    x = 2\nend case"
+        },
+        {
+          "id": "otherwise",
+          "verbose": "case a of\n  otherwise:\n    set x to 3\nend case",
+          "dot": "case a of\n  otherwise:\n    x = 3\nend case"
+        },
+        {
+          "id": "string-labels",
+          "verbose": "case a of\n  \"a\":\n    set x to 4\nend case",
+          "dot": "case a of\n  \"a\":\n    x = 4\nend case"
+        },
+        {
+          "id": "nested-in-repeat",
+          "verbose": "repeat with y in l\n  case y of\n    1:\n      next repeat\n  end case\nend repeat",
+          "dot": "repeat with y in l\n  case y of\n    1:\n      next repeat\n  end case\nend repeat"
+        },
+        {
+          "id": "exit-repeat-in-case",
+          "verbose": "repeat with y in l\n  case y of\n    2:\n      exit repeat\n  end case\nend repeat",
+          "dot": "repeat with y in l\n  case y of\n    2:\n      exit repeat\n  end case\nend repeat"
+        },
+        {
+          "id": "otherwise-last",
+          "verbose": "case a of\n  1:\n    set x to 1\n  otherwise:\n    set x to 3\nend case",
+          "dot": "case a of\n  1:\n    x = 1\n  otherwise:\n    x = 3\nend case"
+        },
+        {
+          "id": "next-and-exit-in-repeat",
+          "verbose": "repeat with y in l\n  case y of\n    1:\n      next repeat\n    2:\n      exit repeat\n  end case\nend repeat",
+          "dot": "repeat with y in l\n  case y of\n    1:\n      next repeat\n    2:\n      exit repeat\n  end case\nend repeat"
+        },
+        {
+          "id": "exit-repeat-in-nested-case",
+          "verbose": "case z of\n  1:\n    repeat while c > 0\n      case y of\n        2:\n          exit repeat\n      end case\n      set c to c - 1\n    end repeat\nend case",
+          "dot": "case z of\n  1:\n    repeat while c > 0\n      case y of\n        2:\n          exit repeat\n      end case\n      c = c - 1\n    end repeat\nend case"
+        }
+      ]
+    }
+  ]
+}

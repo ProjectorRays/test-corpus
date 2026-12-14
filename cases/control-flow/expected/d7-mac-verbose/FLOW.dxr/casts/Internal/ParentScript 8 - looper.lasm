@@ -1,0 +1,47 @@
+property pStep
+
+on sumUp me, l
+  [  0] pushzero ................................ <0>
+  [  1] setlocal 0 .............................. set x to 0
+  [  3] pushint8 1 .............................. <1>
+  [  6] setprop 24
+  [  8] getprop 24
+  [ 10] pushint8 3 .............................. <3>
+  [ 13] lteq
+  [ 14] jmpifz [ 34] ............................ repeat with pStep = 1 to 3
+  [ 17] getlocal 0 .............................. <x>
+  [ 19] getprop 24 .............................. <pStep>
+  [ 21] add ..................................... <x + pStep>
+  [ 22] setlocal 0 .............................. set x to x + pStep
+  [ 24] pushint8 1
+  [ 27] getprop 24
+  [ 29] add
+  [ 30] setprop 24
+  [ 32] endrepeat [  8]
+  [ 34] getparam 8 .............................. <l>
+  [ 36] peek 0
+  [ 38] pusharglist 1
+  [ 40] extcall 6
+  [ 42] pushint8 1
+  [ 44] peek 0
+  [ 46] peek 2
+  [ 48] lteq
+  [ 49] jmpifz [ 74] ............................ repeat with pStep in l
+  [ 52] peek 2
+  [ 54] peek 1
+  [ 56] pusharglist 2
+  [ 58] extcall 7
+  [ 60] setprop 24
+  [ 62] getlocal 0 .............................. <x>
+  [ 64] getprop 24 .............................. <pStep>
+  [ 66] add ..................................... <x + pStep>
+  [ 67] setlocal 0 .............................. set x to x + pStep
+  [ 69] pushint8 1
+  [ 71] add
+  [ 72] endrepeat [ 44]
+  [ 74] pop 3
+  [ 76] getlocal 0 .............................. <x>
+  [ 78] pusharglistnoret 1 ...................... <x>
+  [ 80] extcall 1 ............................... return x
+  [ 82] ret
+end
