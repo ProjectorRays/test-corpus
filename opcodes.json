@@ -1,0 +1,7 @@
+{
+  "unreachable": {
+    "getglobal2": "Lingo compiled into a stored script never uses it. Globals compile to getglobal and setglobal in movie, parent and behavior scripts (variables), member scripts (member-scripts) and factory methods (factories), from D4 to D12, and _global compiles to gettoplevelprop (the-forms-from-d10). ScummVM marks 0x48 as used in event scripts, which Director compiles at run time from when, do and the message window, so no file holds it.",
+    "setglobal2": "Lingo compiled into a stored script never uses it, for the same reasons as getglobal2, in the same cases. ScummVM marks 0x4e as used in event scripts, which Director compiles at run time, so no file holds it.",
+    "newobj": "No Lingo form compiles to it. new(script(\"maker\")) compiles to an extcall (calls-from-d5), and in scratch builds at D12 (2026-12-13) script(\"s\").new() compiles to an objcall, new(#bitmap) and new(xtra(\"fileio\")) to an extcall. The decompiler prints this opcode as new Foo(args), JavaScript's spelling, so its likely source is a JavaScript member script (D10 and later), which Alchemist cannot build, since it compiles Lingo only."
+  }
+}
