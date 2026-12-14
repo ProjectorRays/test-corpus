@@ -1,0 +1,6 @@
+on otherHandler n
+  [  0] getparam 0 .............................. <n>
+  [  2] pusharglistnoret 1 ...................... <n>
+  [  4] extcall 4 ............................... return n
+  [  6] ret
+end

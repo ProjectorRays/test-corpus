@@ -1,0 +1,7 @@
+on v4Call obj
+  [  0] pushsymb 2 .............................. <#mAdvance>
+  [  2] pusharglistnoret 1 ...................... <mAdvance>
+  [  4] pushzero ................................ <0>
+  [  5] objcallv4 4 ............................. obj(mAdvance)
+  [  7] ret
+end

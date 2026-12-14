@@ -1,0 +1,6 @@
+on advance me, n
+  [  0] getparam 1 .............................. <n>
+  [  2] pusharglistnoret 1 ...................... <n>
+  [  4] extcall 3 ............................... return n
+  [  6] ret
+end

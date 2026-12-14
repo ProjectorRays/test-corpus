@@ -1,0 +1,39 @@
+{
+  "description": "Dot calls, call, and brackets on lists and properties, from D7",
+  "versions": {
+    "min": "d7",
+    "max": "d12"
+  },
+  "syntaxes": [
+    "verbose",
+    "dot"
+  ],
+  "movie": "CALLS7.dir",
+  "casts": [
+    {
+      "name": "Internal",
+      "external": false,
+      "members": [
+        {
+          "number": 1,
+          "name": "dotcalls",
+          "type": "movie",
+          "source": "dotcalls.ls",
+          "covers": [
+            "calls/call/basic",
+            "calls/dot object call/basic",
+            "calls/dot object call/with-result",
+            "calls/dot object call/chained",
+            "calls/bracket/get",
+            "calls/bracket/set",
+            "calls/bracket/property-index",
+            "calls/bracket/property-range",
+            "calls/bracket/property-index-set",
+            "calls/bracket/property-count"
+          ],
+          "canonical": "dotcalls-canonical.ls"
+        }
+      ]
+    }
+  ]
+}

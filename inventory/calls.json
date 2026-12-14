@@ -1,0 +1,183 @@
+{
+  "area": "calls",
+  "entries": [
+    {
+      "name": "local call",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "statement",
+          "verbose": "helper(1)",
+          "dot": "helper(1)"
+        },
+        {
+          "id": "with-result",
+          "verbose": "set x to helper(2)",
+          "dot": "x = helper(2)"
+        }
+      ]
+    },
+    {
+      "name": "external call",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "statement",
+          "verbose": "otherHandler(1)",
+          "dot": "otherHandler(1)"
+        },
+        {
+          "id": "with-result",
+          "verbose": "set x to otherHandler(2)",
+          "dot": "x = otherHandler(2)"
+        }
+      ]
+    },
+    {
+      "name": "object call",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "verbose",
+          "verbose": "advance(obj, 1)",
+          "dot": "advance(obj, 1)"
+        }
+      ]
+    },
+    {
+      "name": "new",
+      "kind": "function",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "script",
+          "verbose": "set obj to new(script \"maker\")",
+          "dot": "obj = new(script \"maker\")",
+          "canonical_dot": {
+            "d7": "obj = new(script(\"maker\"))"
+          }
+        },
+        {
+          "id": "ancestor",
+          "verbose": "set ancestor to new(script \"base\")",
+          "dot": "ancestor = new(script \"base\")",
+          "script_type": "parent",
+          "canonical_dot": {
+            "d7": "ancestor = new(script(\"base\"))"
+          }
+        }
+      ]
+    },
+    {
+      "name": "call",
+      "kind": "command",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "call #advance, obj, 1",
+          "dot": "call #advance, obj, 1"
+        }
+      ]
+    },
+    {
+      "name": "dot object call",
+      "kind": "construct",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "obj.advance(1)",
+          "dot": "obj.advance(1)"
+        },
+        {
+          "id": "with-result",
+          "verbose": "set x to obj.advance(2)",
+          "dot": "x = obj.advance(2)"
+        },
+        {
+          "id": "chained",
+          "verbose": "set x to obj.first().second()",
+          "dot": "x = obj.first().second()"
+        }
+      ]
+    },
+    {
+      "name": "bracket",
+      "kind": "construct",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "get",
+          "verbose": "set x to l[1]",
+          "dot": "x = l[1]"
+        },
+        {
+          "id": "set",
+          "verbose": "l[1] = 2",
+          "dot": "l[1] = 2",
+          "canonical_verbose": "set l[1] to 2"
+        },
+        {
+          "id": "property-index",
+          "verbose": "set x to obj.items[1]",
+          "dot": "x = obj.items[1]"
+        },
+        {
+          "id": "property-range",
+          "verbose": "set x to obj.items[1..2]",
+          "dot": "x = obj.items[1..2]"
+        },
+        {
+          "id": "property-index-set",
+          "verbose": "obj.items[1] = 2",
+          "dot": "obj.items[1] = 2",
+          "canonical_verbose": "set obj.items[1] to 2"
+        },
+        {
+          "id": "property-count",
+          "verbose": "set x to obj.items.count",
+          "dot": "x = obj.items.count"
+        }
+      ]
+    },
+    {
+      "name": "D4 object call",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d4.0.4"
+      },
+      "forms": [
+        {
+          "id": "basic",
+          "verbose": "obj(mAdvance)"
+        }
+      ]
+    }
+  ]
+}

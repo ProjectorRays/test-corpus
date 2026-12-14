@@ -1,0 +1,14 @@
+property ancestor
+
+on new me
+  [  0] pushcons 0 .............................. <"base">
+  [  2] pusharglist 1 ........................... <"base">
+  [  4] extcall 2 ............................... <script "base">
+  [  6] pusharglist 1 ........................... <script "base">
+  [  8] localcall 0 ............................. <new(script "base")>
+  [ 10] setprop 5 ............................... set ancestor to new(script "base")
+  [ 12] getparam 0 .............................. <me>
+  [ 14] pusharglistnoret 1 ...................... <me>
+  [ 16] extcall 3 ............................... return me
+  [ 18] ret
+end
