@@ -1,0 +1,6 @@
+on test98
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 194 .......................... <the shiftDown>
+  [  5] setlocal 0 .............................. x = the shiftDown
+  [  7] ret
+end

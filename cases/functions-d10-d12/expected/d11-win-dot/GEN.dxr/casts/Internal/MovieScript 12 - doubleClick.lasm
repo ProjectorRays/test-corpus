@@ -1,0 +1,6 @@
+on test12
+  [  0] gettoplevelprop 8 ....................... <_mouse>
+  [  2] getobjprop 27 ........................... <_mouse.doubleClick>
+  [  4] setlocal 0 .............................. x = _mouse.doubleClick
+  [  6] ret
+end

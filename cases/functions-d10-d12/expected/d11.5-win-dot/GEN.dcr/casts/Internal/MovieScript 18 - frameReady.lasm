@@ -1,0 +1,18 @@
+on test18
+  [  0] gettoplevelprop 16 ...................... <_movie>
+  [  2] pushint8 5 .............................. <5>
+  [  4] pusharglist 2 ........................... <_movie, 5>
+  [  6] objcall 41 .............................. <_movie.frameReady(5)>
+  [  8] setlocal 0 .............................. x = _movie.frameReady(5)
+  [ 10] gettoplevelprop 16 ...................... <_movie>
+  [ 12] pusharglist 1 ........................... <_movie>
+  [ 14] objcall 41 .............................. <_movie.frameReady()>
+  [ 16] setlocal 0 .............................. x = _movie.frameReady()
+  [ 18] gettoplevelprop 16 ...................... <_movie>
+  [ 20] pushint8 5 .............................. <5>
+  [ 22] pushint8 6 .............................. <6>
+  [ 24] pusharglist 3 ........................... <_movie, 5, 6>
+  [ 26] objcall 41 .............................. <_movie.frameReady(5, 6)>
+  [ 28] setlocal 0 .............................. x = _movie.frameReady(5, 6)
+  [ 30] ret
+end

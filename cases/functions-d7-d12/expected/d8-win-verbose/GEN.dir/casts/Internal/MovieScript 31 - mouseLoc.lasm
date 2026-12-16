@@ -1,0 +1,5 @@
+on test31
+  [  0] getmovieprop 67 ......................... <the mouseLoc>
+  [  3] setlocal 0 .............................. set x to the mouseLoc
+  [  5] ret
+end

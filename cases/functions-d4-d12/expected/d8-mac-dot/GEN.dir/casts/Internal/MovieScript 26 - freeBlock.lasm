@@ -1,0 +1,6 @@
+on test26
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 54 ........................... <the freeBlock>
+  [  5] setlocal 0 .............................. x = the freeBlock
+  [  7] ret
+end

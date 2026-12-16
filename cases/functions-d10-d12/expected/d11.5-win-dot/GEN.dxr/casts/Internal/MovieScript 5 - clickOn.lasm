@@ -1,0 +1,6 @@
+on test5
+  [  0] gettoplevelprop 8 ....................... <_mouse>
+  [  2] getobjprop 11 ........................... <_mouse.clickOn>
+  [  4] setlocal 0 .............................. x = _mouse.clickOn
+  [  6] ret
+end

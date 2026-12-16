@@ -1,0 +1,6 @@
+on test7
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 15 ........................... <the clickLoc>
+  [  4] setlocal 0 .............................. x = the clickLoc
+  [  6] ret
+end

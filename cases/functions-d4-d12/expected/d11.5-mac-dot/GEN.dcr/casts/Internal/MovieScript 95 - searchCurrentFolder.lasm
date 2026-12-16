@@ -1,0 +1,5 @@
+on test95
+  [  0] getmovieprop 188 ........................ <the searchCurrentFolder>
+  [  2] setlocal 0 .............................. x = the searchCurrentFolder
+  [  4] ret
+end

@@ -1,0 +1,6 @@
+on test48
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 101 .......................... <the lastKey>
+  [  5] setlocal 0 .............................. x = the lastKey
+  [  7] ret
+end

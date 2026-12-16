@@ -1,0 +1,6 @@
+on test106
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 210 .......................... <the stillDown>
+  [  5] setlocal 0 .............................. x = the stillDown
+  [  7] ret
+end

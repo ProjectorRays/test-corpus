@@ -1,0 +1,6 @@
+on test6
+  [  0] gettoplevelprop 13 ...................... <_key>
+  [  2] getobjprop 14 ........................... <the commandDown of _key>
+  [  4] setlocal 0 .............................. set x to the commandDown of _key
+  [  6] ret
+end

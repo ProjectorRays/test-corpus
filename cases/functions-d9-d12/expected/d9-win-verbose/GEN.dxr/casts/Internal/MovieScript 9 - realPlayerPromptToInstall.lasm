@@ -1,0 +1,6 @@
+on test9
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 20 .............................. <realPlayerPromptToInstall()>
+  [  4] setlocal 0 .............................. set x to realPlayerPromptToInstall()
+  [  6] ret
+end

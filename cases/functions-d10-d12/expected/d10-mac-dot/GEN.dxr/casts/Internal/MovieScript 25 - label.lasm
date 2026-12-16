@@ -1,0 +1,8 @@
+on test25
+  [  0] gettoplevelprop 16 ...................... <_movie>
+  [  2] pushcons 0 .............................. <"abc">
+  [  4] pusharglist 2 ........................... <_movie, "abc">
+  [  6] objcall 56 .............................. <_movie.label("abc")>
+  [  8] setlocal 0 .............................. x = _movie.label("abc")
+  [ 10] ret
+end

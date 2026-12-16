@@ -1,0 +1,6629 @@
+{
+  "area": "functions",
+  "entries": [
+    {
+      "name": "abs",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to abs(5)",
+          "dot": "x = abs(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "atan",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to atan(5)",
+          "dot": "x = atan(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to (5).atan",
+          "dot": "x = (5).atan",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the atan of 5"
+        }
+      ]
+    },
+    {
+      "name": "birth",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to birth(script \"abc\", 5, 6)",
+          "dot": "x = birth(script \"abc\", 5, 6)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "x = birth(script(\"abc\"), 5, 6)"
+        }
+      ]
+    },
+    {
+      "name": "bitAnd",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to bitAnd(5, 6)",
+          "dot": "x = bitAnd(5, 6)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "bitNot",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to (5).bitNot",
+          "dot": "x = (5).bitNot",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the bitNot of 5"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to bitNot(5)",
+          "dot": "x = bitNot(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "bitOr",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to bitOr(5, 6)",
+          "dot": "x = bitOr(5, 6)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "bitXor",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to bitXor(5, 6)",
+          "dot": "x = bitXor(5, 6)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "castLib",
+      "kind": "function",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to castLib(1)",
+          "dot": "x = castLib(1)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to castLib 1"
+        }
+      ]
+    },
+    {
+      "name": "channel",
+      "kind": "function",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to channel(1)",
+          "dot": "x = channel(1)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "charPosToLoc",
+      "kind": "function",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to charPosToLoc(member 1, 5)",
+          "dot": "x = charPosToLoc(member 1, 5)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "x = charPosToLoc(member(1), 5)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to member(1).charPosToLoc(5)",
+          "dot": "x = member(1).charPosToLoc(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (member 1).charPosToLoc(5)"
+        }
+      ]
+    },
+    {
+      "name": "chars",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to chars(\"abc\", 5, 6)",
+          "dot": "x = chars(\"abc\", 5, 6)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "charToNum",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to charToNum(\"abc\")",
+          "dot": "x = charToNum(\"abc\")",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to (\"abc\").charToNum",
+          "dot": "x = (\"abc\").charToNum",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the charToNum of \"abc\"",
+          "canonical_dot": "x = \"abc\".charToNum"
+        }
+      ]
+    },
+    {
+      "name": "clickLoc",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the clickLoc",
+          "dot": "x = the clickLoc",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _mouse.clickLoc",
+          "dot": "x = _mouse.clickLoc",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the clickLoc of _mouse"
+        }
+      ]
+    },
+    {
+      "name": "clickOn",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the clickOn",
+          "dot": "x = the clickOn",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _mouse.clickOn",
+          "dot": "x = _mouse.clickOn",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the clickOn of _mouse"
+        }
+      ]
+    },
+    {
+      "name": "color",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "rgb() and paletteIndex() are printed with color(); they have entries of their own",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to color(#rgb, 5, 6, 7)",
+          "dot": "x = color(#rgb, 5, 6, 7)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to color(#paletteIndex, 5)",
+          "dot": "x = color(#paletteIndex, 5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "colorQD",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the colorQD",
+          "dot": "x = the colorQD",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "commandDown",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the commandDown",
+          "dot": "x = the commandDown",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _key.commandDown",
+          "dot": "x = _key.commandDown",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the commandDown of _key"
+        }
+      ]
+    },
+    {
+      "name": "constrainH",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to constrainH(1, 5)",
+          "dot": "x = constrainH(1, 5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _movie.constrainH(1, 5)",
+          "dot": "x = _movie.constrainH(1, 5)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "constrainV",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to constrainV(1, 5)",
+          "dot": "x = constrainV(1, 5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _movie.constrainV(1, 5)",
+          "dot": "x = _movie.constrainV(1, 5)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "controlDown",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the controlDown",
+          "dot": "x = the controlDown",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _key.controlDown",
+          "dot": "x = _key.controlDown",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the controlDown of _key"
+        }
+      ]
+    },
+    {
+      "name": "cos",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to cos(5)",
+          "dot": "x = cos(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to (5).cos",
+          "dot": "x = (5).cos",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the cos of 5"
+        }
+      ]
+    },
+    {
+      "name": "count",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "D7 prints textExpression.count, but D7 rejects a string literal before a dot (\"abc\".count: Expected end of statement, compile probe, d7 win); D8 compiles it, so the form starts with D8",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to count([1, 2])",
+          "dot": "x = count([1, 2])",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to count(x)",
+          "dot": "x = count(x)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to x.count",
+          "dot": "x = x.count",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the count of x"
+        },
+        {
+          "id": "l4",
+          "verbose": "set x to \"abc\".count",
+          "dot": "x = \"abc\".count",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the count of \"abc\""
+        },
+        {
+          "id": "l5",
+          "verbose": "set x to [1, 2].count",
+          "dot": "x = [1, 2].count",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the count of [1, 2]"
+        }
+      ]
+    },
+    {
+      "name": "createMask",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "note": "no kind in D8; an image method",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to x.createMask()",
+          "dot": "x = x.createMask()",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "createMatte",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "note": "no kind in D8; an image method",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to x.createMatte(5)",
+          "dot": "x = x.createMatte(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-short",
+          "verbose": "set x to x.createMatte()",
+          "dot": "x = x.createMatte()",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "date (function#none#2)",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to date(\"abc\")",
+          "dot": "x = date(\"abc\")",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to date(5)",
+          "dot": "x = date(5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to date(5, 6, 7)",
+          "dot": "x = date(5, 6, 7)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l4-short",
+          "verbose": "set x to date()",
+          "dot": "x = date()",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "date (function#none)",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the abbr date",
+          "dot": "x = the abbr date",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to the abbrev date",
+          "dot": "x = the abbrev date",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to the abbreviated date",
+          "dot": "x = the abbreviated date",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l4",
+          "verbose": "set x to the date",
+          "dot": "x = the date",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l5",
+          "verbose": "set x to the long date",
+          "dot": "x = the long date",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l6",
+          "verbose": "set x to the short date",
+          "dot": "x = the short date",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l7",
+          "verbose": "set x to _system.date(5)",
+          "dot": "x = _system.date(5)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l7-short",
+          "verbose": "set x to _system.date()",
+          "dot": "x = _system.date()",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "doneParsing",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to x.doneParsing()",
+          "dot": "x = x.doneParsing()",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "doubleClick",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the doubleClick",
+          "dot": "x = the doubleClick",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _mouse.doubleClick",
+          "dot": "x = _mouse.doubleClick",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the doubleClick of _mouse"
+        }
+      ]
+    },
+    {
+      "name": "duplicate",
+      "kind": "function",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to duplicate([1, 2])",
+          "dot": "x = duplicate([1, 2])",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to ([1, 2]).duplicate()",
+          "dot": "x = ([1, 2]).duplicate()",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to [1, 2].duplicate()",
+          "canonical_dot": "x = [1, 2].duplicate()"
+        }
+      ]
+    },
+    {
+      "name": "endFrame",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to sprite(1).endFrame",
+          "dot": "x = sprite(1).endFrame",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the endFrame of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "exp",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to exp(5)",
+          "dot": "x = exp(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to (5).exp",
+          "dot": "x = (5).exp",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the exp of 5"
+        }
+      ]
+    },
+    {
+      "name": "externalParamCount",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to externalParamCount()",
+          "dot": "x = externalParamCount()",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _player.externalParamCount",
+          "dot": "x = _player.externalParamCount",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the externalParamCount of _player"
+        }
+      ]
+    },
+    {
+      "name": "externalParamName",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to externalParamName(5)",
+          "dot": "x = externalParamName(5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _player.externalParamName(5)",
+          "dot": "x = _player.externalParamName(5)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "externalParamValue",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to externalParamValue(5)",
+          "dot": "x = externalParamValue(5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _player.externalParamValue(5)",
+          "dot": "x = _player.externalParamValue(5)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "extractAlpha",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "note": "no kind in D8; an image method",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to x.extractAlpha()",
+          "dot": "x = x.extractAlpha()",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "findEmpty",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to findEmpty(cast 1)",
+          "dot": "x = findEmpty(cast 1)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "x = findEmpty(cast(1))"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to findEmpty(member 1)",
+          "dot": "x = findEmpty(member 1)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "x = findEmpty(member(1))"
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to castLib(1).findEmpty(member(1))",
+          "dot": "x = castLib(1).findEmpty(member(1))",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (castLib 1).findEmpty(member 1)"
+        },
+        {
+          "id": "l3-short",
+          "verbose": "set x to castLib(1).findEmpty()",
+          "dot": "x = castLib(1).findEmpty()",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (castLib 1).findEmpty()"
+        }
+      ]
+    },
+    {
+      "name": "findLabel",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to findLabel(sprite 1, \"abc\")",
+          "dot": "x = findLabel(sprite 1, \"abc\")",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to findLabel(sprite(1), \"abc\")",
+          "canonical_dot": "x = findLabel(sprite(1), \"abc\")"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).findLabel(\"abc\")",
+          "dot": "x = sprite(1).findLabel(\"abc\")",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "findPos",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to findPos([1, 2], 5)",
+          "dot": "x = findPos([1, 2], 5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to [1, 2].findPos(5)",
+          "dot": "x = [1, 2].findPos(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "findPosNear",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to findPosNear([1, 2], 5)",
+          "dot": "x = findPosNear([1, 2], 5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to [1, 2].findPosNear(5)",
+          "dot": "x = [1, 2].findPosNear(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "flashToStage",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to flashToStage(sprite 1, point(1, 2))",
+          "dot": "x = flashToStage(sprite 1, point(1, 2))",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to flashToStage(sprite(1), point(1, 2))",
+          "canonical_dot": "x = flashToStage(sprite(1), point(1, 2))"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).flashToStage(point(1, 2))",
+          "dot": "x = sprite(1).flashToStage(point(1, 2))",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "float",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to float(5)",
+          "dot": "x = float(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to (5).float",
+          "dot": "x = (5).float",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the float of 5"
+        }
+      ]
+    },
+    {
+      "name": "floatP",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to floatP(5)",
+          "dot": "x = floatP(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to floatp(5)",
+          "canonical_dot": "x = floatp(5)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to (5).floatP",
+          "dot": "x = (5).floatP",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the floatp of 5",
+          "canonical_dot": "x = (5).floatp"
+        }
+      ]
+    },
+    {
+      "name": "frame",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the frame",
+          "dot": "x = the frame",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _movie.frame",
+          "dot": "x = _movie.frame",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the frame of _movie"
+        }
+      ]
+    },
+    {
+      "name": "frameReady",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to frameReady(5)",
+          "dot": "x = frameReady(5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to frameReady(5, 6)",
+          "dot": "x = frameReady(5, 6)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to frameReady()",
+          "dot": "x = frameReady()",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l4",
+          "verbose": "set x to frameReady(sprite 1, 5)",
+          "dot": "x = frameReady(sprite 1, 5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to frameReady(sprite(1), 5)",
+          "canonical_dot": "x = frameReady(sprite(1), 5)"
+        },
+        {
+          "id": "l5",
+          "verbose": "set x to _movie.frameReady(5)",
+          "dot": "x = _movie.frameReady(5)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l5-short",
+          "verbose": "set x to _movie.frameReady()",
+          "dot": "x = _movie.frameReady()",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l6",
+          "verbose": "set x to _movie.frameReady(5, 6)",
+          "dot": "x = _movie.frameReady(5, 6)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "framesToHMS",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "D4 prints the framesToHMS(...), with the; no version compiles it (Expected end of statement, compile probe, d4 mac, d4.0.4 win, d5, d6, d7 win), so the D4 form is the call",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to framesToHMS(5, 6, 7, 8)",
+          "dot": "x = framesToHMS(5, 6, 7, 8)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set x to framesToHms(5, 6, 7, 8)"
+          },
+          "canonical_dot": {
+            "d8": "x = framesToHms(5, 6, 7, 8)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "freeBlock",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the freeBlock",
+          "dot": "x = the freeBlock",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "freeBytes",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the freeBytes",
+          "dot": "x = the freeBytes",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getaProp",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "the bracket and dot accesses read a property without getaProp; calls/bracket and the property forms cover them",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getaProp([1, 2], 5)",
+          "dot": "x = getaProp([1, 2], 5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getAt",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "the bracket access reads an item without getAt; calls/bracket covers it",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getAt([1, 2], 5)",
+          "dot": "x = getAt([1, 2], 5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getError (none)",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getError(member 1)",
+          "dot": "x = getError(member 1)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_dot": "x = getError(member(1))"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to member(1).getError()",
+          "dot": "x = member(1).getError()",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (member 1).getError()"
+        }
+      ]
+    },
+    {
+      "name": "getError (xml)",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to x.getError()",
+          "dot": "x = x.getError()",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getErrorString",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getErrorString(member 1)",
+          "dot": "x = getErrorString(member 1)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_dot": "x = getErrorString(member(1))"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to member(1).getErrorString()",
+          "dot": "x = member(1).getErrorString()",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (member 1).getErrorString()"
+        }
+      ]
+    },
+    {
+      "name": "getFlashProperty",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "note": "no kind in D8; a Flash sprite method",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to sprite(1).getFlashProperty(\"abc\", #abc)",
+          "dot": "x = sprite(1).getFlashProperty(\"abc\", #abc)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).getFlashProperty(\"abc\", 5)",
+          "dot": "x = sprite(1).getFlashProperty(\"abc\", 5)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getFrameLabel",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getFrameLabel(sprite 1, 5)",
+          "dot": "x = getFrameLabel(sprite 1, 5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to getFrameLabel(sprite(1), 5)",
+          "canonical_dot": "x = getFrameLabel(sprite(1), 5)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).getFrameLabel(5)",
+          "dot": "x = sprite(1).getFrameLabel(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getHotSpotRect",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getHotSpotRect(1, 5)",
+          "dot": "x = getHotSpotRect(1, 5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).getHotSpotRect(5)",
+          "dot": "x = sprite(1).getHotSpotRect(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getLast",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getLast([1, 2])",
+          "dot": "x = getLast([1, 2])",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to [1, 2].getLast()",
+          "dot": "x = [1, 2].getLast()",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getLatestNetID",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "note": "no kind in D8; D8 prints getLastestNetID (book typo), which the name check drops. the typo is corrected. D8 and D9 print the call without parentheses, which D8 compiles as a variable and rejects as used before assigned (compile probe, d8 win), so the form is the call getLatestNetID()",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getLatestNetID()",
+          "dot": "x = getLatestNetID()",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getNetErrorString",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getNetErrorString(x, 5)",
+          "dot": "x = getNetErrorString(x, 5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d7": "set x to GetNetErrorString(x, 5)",
+            "d8.5": "set x to getNetErrorString(x, 5)"
+          },
+          "canonical_dot": {
+            "d7": "x = GetNetErrorString(x, 5)",
+            "d8.5": "x = getNetErrorString(x, 5)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getNetText",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getNetText(\"abc\", \"abc\", 5)",
+          "dot": "x = getNetText(\"abc\", \"abc\", 5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-short",
+          "verbose": "set x to getNetText(\"abc\")",
+          "dot": "x = getNetText(\"abc\")",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to getNetText(\"abc\", [1, 2], \"abc\", 5)",
+          "dot": "x = getNetText(\"abc\", [1, 2], \"abc\", 5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-short",
+          "verbose": "set x to getNetText(\"abc\", [1, 2])",
+          "dot": "x = getNetText(\"abc\", [1, 2])",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getNthFileNameInFolder",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getNthFileNameInFolder(\"abc\", 5)",
+          "dot": "x = getNthFileNameInFolder(\"abc\", 5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getOne",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getOne([1, 2], 5)",
+          "dot": "x = getOne([1, 2], 5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to [1, 2].getOne(5)",
+          "dot": "x = [1, 2].getOne(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getOSDirectory",
+      "kind": "function",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getOSDirectory()",
+          "dot": "x = getOSDirectory()",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getPos",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getPos([1, 2], 5)",
+          "dot": "x = getPos([1, 2], 5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to [1, 2].getPos(5)",
+          "dot": "x = [1, 2].getPos(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getPref",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getPref(\"abc\")",
+          "dot": "x = getPref(\"abc\")",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getProp",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "the dot access reads a property without getProp",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getProp([1, 2], 5)",
+          "dot": "x = getProp([1, 2], 5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getPropAt",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getPropAt([1, 2], 5)",
+          "dot": "x = getPropAt([1, 2], 5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to [1, 2].getPropAt(5)",
+          "dot": "x = [1, 2].getPropAt(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getPropRef",
+      "kind": "function",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getPropRef([1, 2], 5)",
+          "dot": "x = getPropRef([1, 2], 5)",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getStreamStatus",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getStreamStatus(5)",
+          "dot": "x = getStreamStatus(5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to getStreamStatus(\"abc\")",
+          "dot": "x = getStreamStatus(\"abc\")",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getVariable",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to getVariable(sprite 1, \"abc\")",
+          "dot": "x = getVariable(sprite 1, \"abc\")",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to getVariable(sprite(1), \"abc\")",
+          "canonical_dot": "x = getVariable(sprite(1), \"abc\")"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).getVariable(\"abc\", 5)",
+          "dot": "x = sprite(1).getVariable(\"abc\", 5)",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-short",
+          "verbose": "set x to sprite(1).getVariable(\"abc\")",
+          "dot": "x = sprite(1).getVariable(\"abc\")",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to getVariable(sprite 1, \"abc\", 5)",
+          "dot": "x = getVariable(sprite 1, \"abc\", 5)",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to getVariable(sprite(1), \"abc\", 5)",
+          "canonical_dot": "x = getVariable(sprite(1), \"abc\", 5)"
+        }
+      ]
+    },
+    {
+      "name": "handler",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "note": "no kind in D8; a script object method",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to x.handler(#abc)",
+          "dot": "x = x.handler(#abc)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "handlers",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "note": "no kind in D8; a script object method",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to x.handlers()",
+          "dot": "x = x.handlers()",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "hitTest",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to hitTest(sprite 1, point(1, 2))",
+          "dot": "x = hitTest(sprite 1, point(1, 2))",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to hitTest(sprite(1), point(1, 2))",
+          "canonical_dot": "x = hitTest(sprite(1), point(1, 2))"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).hitTest(point(1, 2))",
+          "dot": "x = sprite(1).hitTest(point(1, 2))",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "HMStoFrames",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to HMStoFrames(5, 6, 7, 8)",
+          "dot": "x = HMStoFrames(5, 6, 7, 8)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to hmsToFrames(5, 6, 7, 8)",
+          "canonical_dot": "x = hmsToFrames(5, 6, 7, 8)"
+        }
+      ]
+    },
+    {
+      "name": "idleLoadDone",
+      "kind": "function",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to idleLoadDone(5)",
+          "dot": "x = idleLoadDone(5)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _movie.idleLoadDone(5)",
+          "dot": "x = _movie.idleLoadDone(5)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ilk",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to ilk(5, #abc)",
+          "dot": "x = ilk(5, #abc)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to ilk([1, 2])",
+          "dot": "x = ilk([1, 2])",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to ilk(x)",
+          "dot": "x = ilk(x)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l4",
+          "verbose": "set x to ilk(x, #abc)",
+          "dot": "x = ilk(x, #abc)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l5",
+          "verbose": "set x to x.ilk",
+          "dot": "x = x.ilk",
+          "versions": {
+            "min": "d8.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the ilk of x"
+        },
+        {
+          "id": "l6",
+          "verbose": "set x to x.ilk(#abc)",
+          "dot": "x = x.ilk(#abc)",
+          "versions": {
+            "min": "d8.5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "image",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to image(5, 6, 7, 8, 1)",
+          "dot": "x = image(5, 6, 7, 8, 1)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-short",
+          "verbose": "set x to image(5, 6, 7)",
+          "dot": "x = image(5, 6, 7)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to image(5, 6, 7, 8)",
+          "dot": "x = image(5, 6, 7, 8)",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "inflate rect",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "D4 names the entry \"inflate rect\"; its line takes a rect, so the rect literal carries the name",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to inflate(rect(1, 2, 3, 4), 5, 6)",
+          "dot": "x = inflate(rect(1, 2, 3, 4), 5, 6)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "inside",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to inside(point(1, 2), rect(1, 2, 3, 4))",
+          "dot": "x = inside(point(1, 2), rect(1, 2, 3, 4))",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to point(1, 2).inside(rect(1, 2, 3, 4))",
+          "dot": "x = point(1, 2).inside(rect(1, 2, 3, 4))",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "integer",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to integer(5)",
+          "dot": "x = integer(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to (5).integer",
+          "dot": "x = (5).integer",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the integer of 5"
+        }
+      ]
+    },
+    {
+      "name": "integerP",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to integerP(5)",
+          "dot": "x = integerP(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to integerp(5)",
+          "canonical_dot": "x = integerp(5)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to x.integerP",
+          "dot": "x = x.integerP",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the integerp of x",
+          "canonical_dot": "x = x.integerp"
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to (5).integerP",
+          "dot": "x = (5).integerP",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the integerp of 5",
+          "canonical_dot": "x = (5).integerp"
+        }
+      ]
+    },
+    {
+      "name": "Interface",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to interface(xtra \"abc\")",
+          "dot": "x = interface(xtra \"abc\")",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to interface(xtra(\"abc\"))",
+          "canonical_dot": "x = interface(xtra(\"abc\"))"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to xtra(\"abc\").interface()",
+          "dot": "x = xtra(\"abc\").interface()",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to xtra(\"abc\").Interface()",
+          "dot": "x = xtra(\"abc\").Interface()",
+          "versions": {
+            "min": "d11",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to xtra(\"abc\").interface()",
+          "canonical_dot": "x = xtra(\"abc\").interface()"
+        },
+        {
+          "id": "l4",
+          "verbose": "set x to Interface(xtra \"abc\")",
+          "dot": "x = Interface(xtra \"abc\")",
+          "versions": {
+            "min": "d11",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to interface(xtra(\"abc\"))",
+          "canonical_dot": "x = interface(xtra(\"abc\"))"
+        }
+      ]
+    },
+    {
+      "name": "intersect",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to intersect(rect(1, 2, 3, 4), rect(1, 2, 3, 4))",
+          "dot": "x = intersect(rect(1, 2, 3, 4), rect(1, 2, 3, 4))",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to rect(1, 2, 3, 4).Intersect(rect(1, 2, 3, 4))",
+          "dot": "x = rect(1, 2, 3, 4).Intersect(rect(1, 2, 3, 4))",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to rect(1, 2, 3, 4).intersect(rect(1, 2, 3, 4))",
+          "canonical_dot": "x = rect(1, 2, 3, 4).intersect(rect(1, 2, 3, 4))"
+        }
+      ]
+    },
+    {
+      "name": "isBusy",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to sound(1).isBusy()",
+          "dot": "x = sound(1).isBusy()",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "isPastCuePoint",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to isPastCuePoint(1, 5)",
+          "dot": "x = isPastCuePoint(1, 5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d7": "set x to IsPastCuePoint(1, 5)",
+            "d8": "set x to isPastCuePoint(1, 5)"
+          },
+          "canonical_dot": {
+            "d7": "x = IsPastCuePoint(1, 5)",
+            "d8": "x = isPastCuePoint(1, 5)"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).isPastCuePoint(5)",
+          "dot": "x = sprite(1).isPastCuePoint(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to isPastCuePoint(sprite(1), 5)",
+          "dot": "x = isPastCuePoint(sprite(1), 5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l4",
+          "verbose": "set x to sound(1).isPastCuePoint(5)",
+          "dot": "x = sound(1).isPastCuePoint(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l5",
+          "verbose": "set x to isPastCuePoint(sound(1), 5)",
+          "dot": "x = isPastCuePoint(sound(1), 5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "key",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the key",
+          "dot": "x = the key",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _key.key",
+          "dot": "x = _key.key",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the key of _key"
+        }
+      ]
+    },
+    {
+      "name": "keyCode",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the keyCode",
+          "dot": "x = the keyCode",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _key.keyCode",
+          "dot": "x = _key.keyCode",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the keyCode of _key"
+        }
+      ]
+    },
+    {
+      "name": "keyPressed",
+      "kind": "function",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the keyPressed",
+          "dot": "x = the keyPressed",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to keyPressed(5)",
+          "dot": "x = keyPressed(5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to keyPressed(\"abc\")",
+          "dot": "x = keyPressed(\"abc\")",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l4",
+          "verbose": "set x to _key.keyPressed(5)",
+          "dot": "x = _key.keyPressed(5)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l4-short",
+          "verbose": "set x to _key.keyPressed()",
+          "dot": "x = _key.keyPressed()",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "label",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to label(5)",
+          "dot": "x = label(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _movie.label(\"abc\")",
+          "dot": "x = _movie.label(\"abc\")",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "labelList",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the labelList",
+          "dot": "x = the labelList",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "lastClick",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the lastClick",
+          "dot": "x = the lastClick",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "lastEvent",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the lastEvent",
+          "dot": "x = the lastEvent",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "lastKey",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the lastKey",
+          "dot": "x = the lastKey",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _player.lastKey",
+          "dot": "x = _player.lastKey",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the lastKey of _player"
+        }
+      ]
+    },
+    {
+      "name": "lastRoll",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the lastRoll",
+          "dot": "x = the lastRoll",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _player.lastRoll",
+          "dot": "x = _player.lastRoll",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the lastRoll of _player"
+        }
+      ]
+    },
+    {
+      "name": "length",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to length(\"abc\")",
+          "dot": "x = length(\"abc\")",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to \"abc\".length",
+          "dot": "x = \"abc\".length",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the length of \"abc\""
+        }
+      ]
+    },
+    {
+      "name": "lineHeight",
+      "kind": "function",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to lineHeight(member 1, 5)",
+          "dot": "x = lineHeight(member 1, 5)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "x = lineHeight(member(1), 5)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to member(1).lineHeight(5)",
+          "dot": "x = member(1).lineHeight(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (member 1).lineHeight(5)"
+        }
+      ]
+    },
+    {
+      "name": "linePosToLocV",
+      "kind": "function",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to linePosToLocV(member 1, 5)",
+          "dot": "x = linePosToLocV(member 1, 5)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "x = linePosToLocV(member(1), 5)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to member(1).linePosToLocV(5)",
+          "dot": "x = member(1).linePosToLocV(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (member 1).linePosToLocV(5)"
+        }
+      ]
+    },
+    {
+      "name": "linkAs",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to member(1).linkAs()",
+          "dot": "x = member(1).linkAs()",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (member 1).linkAs()"
+        }
+      ]
+    },
+    {
+      "name": "list",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "the list literals are literals/list",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to list(5, 6, 7)",
+          "dot": "x = list(5, 6, 7)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to list()",
+          "dot": "x = list()",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to list(\"abc\", \"abc\")",
+          "dot": "x = list(\"abc\", \"abc\")",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "listP",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to listP(5)",
+          "dot": "x = listP(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to listp(5)",
+          "canonical_dot": "x = listp(5)"
+        }
+      ]
+    },
+    {
+      "name": "locToCharPos",
+      "kind": "function",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to locToCharPos(member 1, 5)",
+          "dot": "x = locToCharPos(member 1, 5)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "x = locToCharPos(member(1), 5)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to member(1).locToCharPos(5)",
+          "dot": "x = member(1).locToCharPos(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (member 1).locToCharPos(5)"
+        }
+      ]
+    },
+    {
+      "name": "locVToLinePos",
+      "kind": "function",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to locVToLinePos(member 1, 5)",
+          "dot": "x = locVToLinePos(member 1, 5)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "x = locVToLinePos(member(1), 5)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to member(1).locVToLinePos(5)",
+          "dot": "x = member(1).locVToLinePos(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (member 1).locVToLinePos(5)"
+        }
+      ]
+    },
+    {
+      "name": "log",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to log(5)",
+          "dot": "x = log(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "machineType",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the machineType",
+          "dot": "x = the machineType",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "makeList",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to x.makeList()",
+          "dot": "x = x.makeList()",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "makeSubList",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to x.makeSubList()",
+          "dot": "x = x.makeSubList()",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to x.makeSublist()",
+          "canonical_dot": "x = x.makeSublist()"
+        }
+      ]
+    },
+    {
+      "name": "map",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "D4 prints \"destination Rect\" with a space (book typo)",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to map(rect(1, 2, 3, 4), rect(1, 2, 3, 4), rect(1, 2, 3, 4))",
+          "dot": "x = map(rect(1, 2, 3, 4), rect(1, 2, 3, 4), rect(1, 2, 3, 4))",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to map(point(1, 2), rect(1, 2, 3, 4), rect(1, 2, 3, 4))",
+          "dot": "x = map(point(1, 2), rect(1, 2, 3, 4), rect(1, 2, 3, 4))",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mapMemberToStage",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to mapMemberToStage(sprite 1, 1)",
+          "dot": "x = mapMemberToStage(sprite 1, 1)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to mapMemberToStage(sprite(1), 1)",
+          "canonical_dot": "x = mapMemberToStage(sprite(1), 1)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).mapMemberToStage(1)",
+          "dot": "x = sprite(1).mapMemberToStage(1)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mapStageToMember",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to mapStageToMember(sprite 1, point(1, 2))",
+          "dot": "x = mapStageToMember(sprite 1, point(1, 2))",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to mapStageToMember(sprite(1), point(1, 2))",
+          "canonical_dot": "x = mapStageToMember(sprite(1), point(1, 2))"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).mapStageToMember(point(1, 2))",
+          "dot": "x = sprite(1).mapStageToMember(point(1, 2))",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "marker",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to marker(5)",
+          "dot": "x = marker(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to marker(\"abc\")",
+          "dot": "x = marker(\"abc\")",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to _movie.marker(5)",
+          "dot": "x = _movie.marker(5)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "matrixAddition",
+      "kind": "function",
+      "versions": {
+        "min": "d11",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to matrixAddition(5, 6)",
+          "dot": "x = matrixAddition(5, 6)",
+          "versions": {
+            "min": "d11",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "matrixMultiply",
+      "kind": "function",
+      "versions": {
+        "min": "d11",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to matrixMultiply(5, 6)",
+          "dot": "x = matrixMultiply(5, 6)",
+          "versions": {
+            "min": "d11",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "matrixMultiplyScalar",
+      "kind": "function",
+      "versions": {
+        "min": "d11",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to matrixMultiplyScalar(5, 6)",
+          "dot": "x = matrixMultiplyScalar(5, 6)",
+          "versions": {
+            "min": "d11",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "matrixTranspose",
+      "kind": "function",
+      "versions": {
+        "min": "d11",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to matrixTranspose(5)",
+          "dot": "x = matrixTranspose(5)",
+          "versions": {
+            "min": "d11",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "max",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to max([1, 2])",
+          "dot": "x = max([1, 2])",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to max(5, 6, 7)",
+          "dot": "x = max(5, 6, 7)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to [1, 2].max()",
+          "dot": "x = [1, 2].max()",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "maxInteger",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the maxInteger",
+          "dot": "x = the maxInteger",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the maxinteger",
+          "canonical_dot": "x = the maxinteger"
+        }
+      ]
+    },
+    {
+      "name": "memorySize",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the memorySize",
+          "dot": "x = the memorySize",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the memorysize",
+          "canonical_dot": "x = the memorysize"
+        }
+      ]
+    },
+    {
+      "name": "min",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to min([1, 2])",
+          "dot": "x = min([1, 2])",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to min(5, 6, 7)",
+          "dot": "x = min(5, 6, 7)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to [1, 2].min",
+          "dot": "x = [1, 2].min",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the min of [1, 2]"
+        }
+      ]
+    },
+    {
+      "name": "mouseCast",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the mouseCast",
+          "dot": "x = the mouseCast",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mouseChar",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the mouseChar",
+          "dot": "x = the mouseChar",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _mouse.mouseChar",
+          "dot": "x = _mouse.mouseChar",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mouseChar of _mouse"
+        }
+      ]
+    },
+    {
+      "name": "mouseH",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the mouseH",
+          "dot": "x = the mouseH",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to mouseH()",
+          "dot": "x = mouseH()",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to _mouse.mouseH",
+          "dot": "x = _mouse.mouseH",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mouseH of _mouse"
+        }
+      ]
+    },
+    {
+      "name": "mouseItem",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the mouseItem",
+          "dot": "x = the mouseItem",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _mouse.mouseItem",
+          "dot": "x = _mouse.mouseItem",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mouseItem of _mouse"
+        }
+      ]
+    },
+    {
+      "name": "mouseLine",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the mouseLine",
+          "dot": "x = the mouseLine",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _mouse.mouseLine",
+          "dot": "x = _mouse.mouseLine",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mouseLine of _mouse"
+        }
+      ]
+    },
+    {
+      "name": "mouseLoc",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the mouseLoc",
+          "dot": "x = the mouseLoc",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _mouse.mouseLoc",
+          "dot": "x = _mouse.mouseLoc",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mouseLoc of _mouse"
+        }
+      ]
+    },
+    {
+      "name": "mouseV",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the mouseV",
+          "dot": "x = the mouseV",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to mouseV()",
+          "dot": "x = mouseV()",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to _mouse.mouseV",
+          "dot": "x = _mouse.mouseV",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mouseV of _mouse"
+        }
+      ]
+    },
+    {
+      "name": "mouseWord",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the mouseWord",
+          "dot": "x = the mouseWord",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _mouse.mouseWord",
+          "dot": "x = _mouse.mouseWord",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mouseWord of _mouse"
+        }
+      ]
+    },
+    {
+      "name": "moveVertex",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to moveVertex(member 1, 5, 6, 7)",
+          "dot": "x = moveVertex(member 1, 5, 6, 7)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_dot": "x = moveVertex(member(1), 5, 6, 7)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to member(1).MoveVertex(5, 6, 7)",
+          "dot": "x = member(1).MoveVertex(5, 6, 7)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set x to (member 1).MoveVertex(5, 6, 7)",
+            "d8.5": "set x to (member 1).moveVertex(5, 6, 7)"
+          },
+          "canonical_dot": {
+            "d8.5": "x = member(1).moveVertex(5, 6, 7)"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to member(1).moveVertex(5, 6, 7)",
+          "dot": "x = member(1).moveVertex(5, 6, 7)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (member 1).moveVertex(5, 6, 7)"
+        }
+      ]
+    },
+    {
+      "name": "moveVertexHandle",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to moveVertexHandle(member 1, 5, 6, 7, 8)",
+          "dot": "x = moveVertexHandle(member 1, 5, 6, 7, 8)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_dot": "x = moveVertexHandle(member(1), 5, 6, 7, 8)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to member(1).moveVertexHandle(5, 6, 7, 8)",
+          "dot": "x = member(1).moveVertexHandle(5, 6, 7, 8)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (member 1).moveVertexHandle(5, 6, 7, 8)"
+        }
+      ]
+    },
+    {
+      "name": "movie",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the movie",
+          "dot": "x = the movie",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "movieFileFreeSize",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the movieFileFreeSize",
+          "dot": "x = the movieFileFreeSize",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "movieFileSize",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the movieFileSize",
+          "dot": "x = the movieFileSize",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "movieName",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the movieName",
+          "dot": "x = the movieName",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "moviePath",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the moviePath",
+          "dot": "x = the moviePath",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "netDone",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to netDone()",
+          "dot": "x = netDone()",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to netDone(5)",
+          "dot": "x = netDone(5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "netError",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to netError()",
+          "dot": "x = netError()",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to netError(5)",
+          "dot": "x = netError(5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "netLastModDate",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to netLastModDate()",
+          "dot": "x = netLastModDate()",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "netMIME",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to netMIME()",
+          "dot": "x = netMIME()",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d7": "set x to netMime()",
+            "d8.5": "set x to netMIME()"
+          },
+          "canonical_dot": {
+            "d7": "x = netMime()",
+            "d8.5": "x = netMIME()"
+          }
+        }
+      ]
+    },
+    {
+      "name": "netTextResult",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to netTextResult(5)",
+          "dot": "x = netTextResult(5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8.5": "set x to netTextresult(5)",
+            "d10": "set x to netTextResult(5)"
+          },
+          "canonical_dot": {
+            "d8.5": "x = netTextresult(5)",
+            "d10": "x = netTextResult(5)"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to netTextResult()",
+          "dot": "x = netTextResult()",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8.5": "set x to netTextresult()",
+            "d10": "set x to netTextResult()"
+          },
+          "canonical_dot": {
+            "d8.5": "x = netTextresult()",
+            "d10": "x = netTextResult()"
+          }
+        }
+      ]
+    },
+    {
+      "name": "new",
+      "kind": "function",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "note": "D7 and D8 print no comma after parentScript, and D8 prints timout for timeout (book typos)",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to new(#abc)",
+          "dot": "x = new(#abc)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to new(#abc, castLib 1)",
+          "dot": "x = new(#abc, castLib 1)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "x = new(#abc, castLib(1))"
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to new(#abc, member 1 of castLib 1)",
+          "dot": "x = new(#abc, member 1 of castLib 1)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "x = new(#abc, member(1, 1))"
+        },
+        {
+          "id": "l4",
+          "verbose": "set x to new(5, 6, 7)",
+          "dot": "x = new(5, 6, 7)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l5",
+          "verbose": "set x to new(script \"abc\", 5, 6)",
+          "dot": "x = new(script \"abc\", 5, 6)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "x = new(script(\"abc\"), 5, 6)"
+        },
+        {
+          "id": "l6",
+          "verbose": "set x to new(xtra \"abc\")",
+          "dot": "x = new(xtra \"abc\")",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to new(xtra(\"abc\"))",
+          "canonical_dot": "x = new(xtra(\"abc\"))"
+        },
+        {
+          "id": "l7",
+          "verbose": "set x to timeout(\"abc\").new(5, #abc, x)",
+          "dot": "x = timeout(\"abc\").new(5, #abc, x)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l7-short",
+          "verbose": "set x to timeout(\"abc\").new(5, #abc)",
+          "dot": "x = timeout(\"abc\").new(5, #abc)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "newColorRatio",
+      "kind": "function",
+      "versions": {
+        "min": "d11",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to newColorRatio(5, 6, 7)",
+          "dot": "x = newColorRatio(5, 6, 7)",
+          "versions": {
+            "min": "d11",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "newCurve",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to member(1).newCurve([1, 2])",
+          "dot": "x = member(1).newCurve([1, 2])",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (member 1).newCurve([1, 2])"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to newCurve(1, [1, 2])",
+          "dot": "x = newCurve(1, [1, 2])",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "newMatrix",
+      "kind": "function",
+      "versions": {
+        "min": "d11",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to newMatrix(5, 6, [1, 2])",
+          "dot": "x = newMatrix(5, 6, [1, 2])",
+          "versions": {
+            "min": "d11",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-short",
+          "verbose": "set x to newMatrix(5, 6)",
+          "dot": "x = newMatrix(5, 6)",
+          "versions": {
+            "min": "d11",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "newProxyCallback",
+      "kind": "function",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "note": "no kind in D11.5; the optional argument has no comma (book typo)",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to sprite(1).newProxyCallback(#abc, x)",
+          "dot": "x = sprite(1).newProxyCallback(#abc, x)",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-short",
+          "verbose": "set x to sprite(1).newProxyCallback(#abc)",
+          "dot": "x = sprite(1).newProxyCallback(#abc)",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "number of chars in",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the number of chars in 5",
+          "dot": "x = the number of chars in 5",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "number of items in",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the number of items in 5",
+          "dot": "x = the number of items in 5",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "number of lines in",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the number of lines in 5",
+          "dot": "x = the number of lines in 5",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "number of words in",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the number of words in 5",
+          "dot": "x = the number of words in 5",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "numToChar",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to numToChar(5)",
+          "dot": "x = numToChar(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "objectP",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to objectP(5)",
+          "dot": "x = objectP(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to objectp(5)",
+          "canonical_dot": "x = objectp(5)"
+        }
+      ]
+    },
+    {
+      "name": "offset (function#none#2)",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to offset(rect(1, 2, 3, 4), 5, 6)",
+          "dot": "x = offset(rect(1, 2, 3, 4), 5, 6)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to rect(1, 2, 3, 4).offset(5, 6)",
+          "dot": "x = rect(1, 2, 3, 4).offset(5, 6)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "offset (function#none)",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to offset(\"abc\", \"abc\")",
+          "dot": "x = offset(\"abc\", \"abc\")",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "offset rect",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "D4 names the entry \"offset rect\"; its line takes a rect, so the rect literal carries the name",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to offset(rect(1, 2, 3, 4), 5, 6)",
+          "dot": "x = offset(rect(1, 2, 3, 4), 5, 6)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "optionDown",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the optionDown",
+          "dot": "x = the optionDown",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _key.optionDown",
+          "dot": "x = _key.optionDown",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the optionDown of _key"
+        }
+      ]
+    },
+    {
+      "name": "param",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to param(5)",
+          "dot": "x = param(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "paramCount",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the paramCount",
+          "dot": "x = the paramCount",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "parseString",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to x.parseString(\"abc\")",
+          "dot": "x = x.parseString(\"abc\")",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "parseURL",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to x.parseURL(\"abc\", #abc, #abc)",
+          "dot": "x = x.parseURL(\"abc\", #abc, #abc)",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to x.parseUrl(\"abc\", #abc, #abc)",
+          "canonical_dot": "x = x.parseUrl(\"abc\", #abc, #abc)"
+        },
+        {
+          "id": "l1-short",
+          "verbose": "set x to x.parseURL(\"abc\")",
+          "dot": "x = x.parseURL(\"abc\")",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to x.parseUrl(\"abc\")",
+          "canonical_dot": "x = x.parseUrl(\"abc\")"
+        }
+      ]
+    },
+    {
+      "name": "pathName",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the pathName",
+          "dot": "x = the pathName",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set x to the pathname"
+          },
+          "canonical_dot": {
+            "d8": "x = the pathname"
+          }
+        }
+      ]
+    },
+    {
+      "name": "pauseState",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the pauseState",
+          "dot": "x = the pauseState",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "pictureP",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to pictureP(1)",
+          "dot": "x = pictureP(1)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to picturep(1)",
+          "canonical_dot": "x = picturep(1)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to pictureP(5)",
+          "dot": "x = pictureP(5)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to picturep(5)",
+          "canonical_dot": "x = picturep(5)"
+        }
+      ]
+    },
+    {
+      "name": "point",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to point(5, 6)",
+          "dot": "x = point(5, 6)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "pointInHyperlink",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to pointInHyperlink(sprite 1, point(1, 2))",
+          "dot": "x = pointInHyperlink(sprite 1, point(1, 2))",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to pointInHyperlink(sprite(1), point(1, 2))",
+          "canonical_dot": "x = pointInHyperlink(sprite(1), point(1, 2))"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).pointInHyperlink(point(1, 2))",
+          "dot": "x = sprite(1).pointInHyperlink(point(1, 2))",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "pointToChar",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to pointToChar(sprite 1, point(1, 2))",
+          "dot": "x = pointToChar(sprite 1, point(1, 2))",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to pointToChar(sprite(1), point(1, 2))",
+          "canonical_dot": "x = pointToChar(sprite(1), point(1, 2))"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).pointToChar(point(1, 2))",
+          "dot": "x = sprite(1).pointToChar(point(1, 2))",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "pointToItem",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to pointToItem(sprite 1, point(1, 2))",
+          "dot": "x = pointToItem(sprite 1, point(1, 2))",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to pointToItem(sprite(1), point(1, 2))",
+          "canonical_dot": "x = pointToItem(sprite(1), point(1, 2))"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).pointToItem(point(1, 2))",
+          "dot": "x = sprite(1).pointToItem(point(1, 2))",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "pointToLine",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to pointToLine(sprite 1, point(1, 2))",
+          "dot": "x = pointToLine(sprite 1, point(1, 2))",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to pointToLine(sprite(1), point(1, 2))",
+          "canonical_dot": "x = pointToLine(sprite(1), point(1, 2))"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).pointToLine(point(1, 2))",
+          "dot": "x = sprite(1).pointToLine(point(1, 2))",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "pointToParagraph",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to pointToParagraph(sprite 1, point(1, 2))",
+          "dot": "x = pointToParagraph(sprite 1, point(1, 2))",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to pointToParagraph(sprite(1), point(1, 2))",
+          "canonical_dot": "x = pointToParagraph(sprite(1), point(1, 2))"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).pointToParagraph(point(1, 2))",
+          "dot": "x = sprite(1).pointToParagraph(point(1, 2))",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "pointToWord",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to pointToWord(sprite 1, point(1, 2))",
+          "dot": "x = pointToWord(sprite 1, point(1, 2))",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to pointToWord(sprite(1), point(1, 2))",
+          "canonical_dot": "x = pointToWord(sprite(1), point(1, 2))"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).pointToWord(point(1, 2))",
+          "dot": "x = sprite(1).pointToWord(point(1, 2))",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "power",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to power(5, 6)",
+          "dot": "x = power(5, 6)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "preloadNetThing",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to preloadNetThing(\"abc\")",
+          "dot": "x = preloadNetThing(\"abc\")",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "propList",
+      "kind": "function",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "note": "the property list literals are literals/list",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to propList()",
+          "dot": "x = propList()",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to propList(\"abc\", 5, \"abc\", 6)",
+          "dot": "x = propList(\"abc\", 5, \"abc\", 6)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to propList(#abc, 5, #abc, 6)",
+          "dot": "x = propList(#abc, 5, #abc, 6)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ptToHotSpotID",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to ptToHotSpotID(1, point(1, 2))",
+          "dot": "x = ptToHotSpotID(1, point(1, 2))",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).ptToHotSpotID(point(1, 2))",
+          "dot": "x = sprite(1).ptToHotSpotID(point(1, 2))",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "queue",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "note": "D9 prints #endTime's comma and colon out of place; D8 prints the same line correctly",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to sound(1).queue(member(1))",
+          "dot": "x = sound(1).queue(member(1))",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to sound(1).queue(member 1)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sound(1).queue([#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])",
+          "dot": "x = sound(1).queue([#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set x to sound(1).queue([#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5])",
+            "d8.5": "set x to sound(1).queue([#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])"
+          },
+          "canonical_dot": {
+            "d8": "x = sound(1).queue([#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5])",
+            "d8.5": "x = sound(1).queue([#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])"
+          }
+        },
+        {
+          "id": "l2-short",
+          "verbose": "set x to sound(1).queue([#member: member(1)])",
+          "dot": "x = sound(1).queue([#member: member(1)])",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to sound(1).queue([#member: member 1])"
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to queue(sound(1), member(1))",
+          "dot": "x = queue(sound(1), member(1))",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to queue(sound(1), member 1)"
+        },
+        {
+          "id": "l4",
+          "verbose": "set x to queue(x, [#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])",
+          "dot": "x = queue(x, [#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set x to queue(x, [#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5])",
+            "d8.5": "set x to queue(x, [#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])"
+          },
+          "canonical_dot": {
+            "d8": "x = queue(x, [#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5])",
+            "d8.5": "x = queue(x, [#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])"
+          }
+        },
+        {
+          "id": "l4-short",
+          "verbose": "set x to queue(x, [#member: member(1)])",
+          "dot": "x = queue(x, [#member: member(1)])",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to queue(x, [#member: member 1])"
+        },
+        {
+          "id": "l5",
+          "verbose": "set x to sound(1).queue([1, 2])",
+          "dot": "x = sound(1).queue([1, 2])",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "quickTimePresent",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the quickTimePresent",
+          "dot": "x = the quickTimePresent",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "QuickTimeVersion",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to quickTimeVersion()",
+          "dot": "x = quickTimeVersion()",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to QuickTimeVersion()",
+          "canonical_dot": "x = QuickTimeVersion()"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to QuickTimeVersion()",
+          "dot": "x = QuickTimeVersion()",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ramNeeded",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to ramNeeded(5, 6)",
+          "dot": "x = ramNeeded(5, 6)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _movie.ramNeeded(5, 6)",
+          "dot": "x = _movie.ramNeeded(5, 6)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "random",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to random(5)",
+          "dot": "x = random(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "randomVector",
+      "kind": "function",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to randomVector()",
+          "dot": "x = randomVector()",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rawNew",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to x.rawNew()",
+          "dot": "x = x.rawNew()",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to rawNew(5)",
+          "dot": "x = rawNew(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "realPlayerNativeAudio",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to realPlayerNativeAudio()",
+          "dot": "x = realPlayerNativeAudio()",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "realPlayerPromptToInstall",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to realPlayerPromptToInstall()",
+          "dot": "x = realPlayerPromptToInstall()",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "realPlayerVersion",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to realPlayerVersion()",
+          "dot": "x = realPlayerVersion()",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rect",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to rect(5, 6, 7, 8)",
+          "dot": "x = rect(5, 6, 7, 8)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to rect(point(1, 2), point(1, 2))",
+          "dot": "x = rect(point(1, 2), point(1, 2))",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "result",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the result",
+          "dot": "x = the result",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rewind",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to sound(1).rewind()",
+          "dot": "x = sound(1).rewind()",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to rewind(sound(1))",
+          "dot": "x = rewind(sound(1))",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to sprite(1).rewind()",
+          "dot": "x = sprite(1).rewind()",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rgb",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to rgb(5, 6, 7)",
+          "dot": "x = rgb(5, 6, 7)",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rollOver",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to rollOver(1)",
+          "dot": "x = rollOver(1)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set x to rollover(1)"
+          },
+          "canonical_dot": {
+            "d8": "x = rollover(1)"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to the rollover",
+          "dot": "x = the rollover",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d7": "set x to the rollOver",
+            "d8": "set x to the rollover"
+          },
+          "canonical_dot": {
+            "d7": "x = the rollOver",
+            "d8": "x = the rollover"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to the rollOver",
+          "dot": "x = the rollOver",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the rollover",
+          "canonical_dot": "x = the rollover"
+        },
+        {
+          "id": "l4",
+          "verbose": "set x to _movie.rollOver(1)",
+          "dot": "x = _movie.rollOver(1)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to _movie.rollover(1)",
+          "canonical_dot": "x = _movie.rollover(1)"
+        },
+        {
+          "id": "l4-short",
+          "verbose": "set x to _movie.rollOver()",
+          "dot": "x = _movie.rollOver()",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to _movie.rollover()",
+          "canonical_dot": "x = _movie.rollover()"
+        }
+      ]
+    },
+    {
+      "name": "runMode",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the runMode",
+          "dot": "x = the runMode",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _system.environmentPropList.runMode",
+          "dot": "x = _system.environmentPropList.runMode",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "script",
+      "kind": "function",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to script(1, 1)",
+          "dot": "x = script(1, 1)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to script 1 of castLib 1"
+        },
+        {
+          "id": "l1-short",
+          "verbose": "set x to script(1)",
+          "dot": "x = script(1)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to script 1"
+        }
+      ]
+    },
+    {
+      "name": "searchCurrentFolder",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the searchCurrentFolder",
+          "dot": "x = the searchCurrentFolder",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _player.searchCurrentFolder",
+          "dot": "x = _player.searchCurrentFolder",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the searchCurrentFolder of _player"
+        }
+      ]
+    },
+    {
+      "name": "searchPath",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the searchPath",
+          "dot": "x = the searchPath",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "selection",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the selection",
+          "dot": "x = the selection",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "setAlpha",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to x.setAlpha(5)",
+          "dot": "x = x.setAlpha(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to x.setAlpha(x)",
+          "dot": "x = x.setAlpha(x)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "setFlashProperty",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to sprite(1).setFlashProperty(\"abc\", #abc, 5)",
+          "dot": "x = sprite(1).setFlashProperty(\"abc\", #abc, 5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "setPixel",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to x.setPixel(5, 6, x)",
+          "dot": "x = x.setPixel(5, 6, x)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to x.setPixel(point(5, 6), x)",
+          "dot": "x = x.setPixel(point(5, 6), x)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to x.setPixel(5, 6, 7)",
+          "dot": "x = x.setPixel(5, 6, 7)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l4",
+          "verbose": "set x to x.setPixel(point(5, 6), 7)",
+          "dot": "x = x.setPixel(point(5, 6), 7)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l5",
+          "verbose": "set x to member(1).image.setPixel(5, 6, 7)",
+          "dot": "x = member(1).image.setPixel(5, 6, 7)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (member 1).image.setPixel(5, 6, 7)"
+        },
+        {
+          "id": "l6",
+          "verbose": "set x to member(1).image.setPixel(point(5, 6), 7)",
+          "dot": "x = member(1).image.setPixel(point(5, 6), 7)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (member 1).image.setPixel(point(5, 6), 7)"
+        }
+      ]
+    },
+    {
+      "name": "setPlayList",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to sound(1).setPlaylist([#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])",
+          "dot": "x = sound(1).setPlaylist([#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set x to sound(1).setPlayList([#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5])",
+            "d8.5": "set x to sound(1).setPlayList([#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])"
+          },
+          "canonical_dot": {
+            "d8": "x = sound(1).setPlayList([#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5])",
+            "d8.5": "x = sound(1).setPlayList([#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])"
+          }
+        },
+        {
+          "id": "l1-short",
+          "verbose": "set x to sound(1).setPlaylist([#member: member(1)])",
+          "dot": "x = sound(1).setPlaylist([#member: member(1)])",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to sound(1).setPlayList([#member: member 1])",
+          "canonical_dot": "x = sound(1).setPlayList([#member: member(1)])"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to setPlaylist(sound(1), [#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])",
+          "dot": "x = setPlaylist(sound(1), [#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set x to setPlayList(sound(1), [#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5])",
+            "d8.5": "set x to setPlayList(sound(1), [#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])"
+          },
+          "canonical_dot": {
+            "d8": "x = setPlayList(sound(1), [#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5])",
+            "d8.5": "x = setPlayList(sound(1), [#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])"
+          }
+        },
+        {
+          "id": "l2-short",
+          "verbose": "set x to setPlaylist(sound(1), [#member: member(1)])",
+          "dot": "x = setPlaylist(sound(1), [#member: member(1)])",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to setPlayList(sound(1), [#member: member 1])",
+          "canonical_dot": "x = setPlayList(sound(1), [#member: member(1)])"
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to sound(1).setPlayList([1, 2])",
+          "dot": "x = sound(1).setPlayList([1, 2])",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "setVariable",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to setVariable(sprite 1, \"abc\", 5)",
+          "dot": "x = setVariable(sprite 1, \"abc\", 5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to setVariable(sprite(1), \"abc\", 5)",
+          "canonical_dot": "x = setVariable(sprite(1), \"abc\", 5)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).setVariable(\"abc\", 5)",
+          "dot": "x = sprite(1).setVariable(\"abc\", 5)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "shiftDown",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the shiftDown",
+          "dot": "x = the shiftDown",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _key.shiftDown",
+          "dot": "x = _key.shiftDown",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the shiftDown of _key"
+        }
+      ]
+    },
+    {
+      "name": "sin",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to sin(5)",
+          "dot": "x = sin(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "sound",
+      "kind": "function",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to sound(1)",
+          "dot": "x = sound(1)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "soundBusy",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to soundBusy(1)",
+          "dot": "x = soundBusy(1)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "sqrt",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "D4 prints the sqrt(number), with the; no version compiles it (Expected end of statement, compile probe, d4 mac, d4.0.4 win, d5, d6, d7 win), so the D4 form is the call. the sqrt of 5 is D5's other form",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to sqrt(5)",
+          "dot": "x = sqrt(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to the sqrt of 5",
+          "dot": "x = the sqrt of 5",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "stageBottom",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the stageBottom",
+          "dot": "x = the stageBottom",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "stageLeft",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the stageLeft",
+          "dot": "x = the stageLeft",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "stageRight",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the stageRight",
+          "dot": "x = the stageRight",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "stageToFlash",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to stageToFlash(sprite 1, point(1, 2))",
+          "dot": "x = stageToFlash(sprite 1, point(1, 2))",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to stageToFlash(sprite(1), point(1, 2))",
+          "canonical_dot": "x = stageToFlash(sprite(1), point(1, 2))"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to sprite(1).stageToFlash(point(1, 2))",
+          "dot": "x = sprite(1).stageToFlash(point(1, 2))",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "stageTop",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the stageTop",
+          "dot": "x = the stageTop",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "startFrame",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to sprite(1).startFrame",
+          "dot": "x = sprite(1).startFrame",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the startFrame of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "stillDown",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the stillDown",
+          "dot": "x = the stillDown",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _mouse.stillDown",
+          "dot": "x = _mouse.stillDown",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the stillDown of _mouse"
+        }
+      ]
+    },
+    {
+      "name": "string",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to string(5)",
+          "dot": "x = string(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "stringP",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to stringP(5)",
+          "dot": "x = stringP(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to stringp(5)",
+          "canonical_dot": "x = stringp(5)"
+        }
+      ]
+    },
+    {
+      "name": "swing",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to swing(1, 5, 6, 7, 8)",
+          "dot": "x = swing(1, 5, 6, 7, 8)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to x.swing(5, 6, 7, 8)",
+          "dot": "x = x.swing(5, 6, 7, 8)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to sprite(1).swing(5, 6, 7, 8)",
+          "dot": "x = sprite(1).swing(5, 6, 7, 8)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "symbol",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to symbol(\"abc\")",
+          "dot": "x = symbol(\"abc\")",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to \"abc\".symbol",
+          "dot": "x = \"abc\".symbol",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the symbol of \"abc\""
+        }
+      ]
+    },
+    {
+      "name": "symbolP",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to symbolP(5)",
+          "dot": "x = symbolP(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to symbolp(5)",
+          "canonical_dot": "x = symbolp(5)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to x.symbolP",
+          "dot": "x = x.symbolP",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the symbolp of x",
+          "canonical_dot": "x = x.symbolp"
+        }
+      ]
+    },
+    {
+      "name": "tan",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to tan(5)",
+          "dot": "x = tan(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "tellStreamStatus",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to tellStreamStatus(5)",
+          "dot": "x = tellStreamStatus(5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "the mouseDown",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the mouseDown",
+          "dot": "x = the mouseDown",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "the mouseUp",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the mouseUp",
+          "dot": "x = the mouseUp",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ticks",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the ticks",
+          "dot": "x = the ticks",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "time",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the abbr time",
+          "dot": "x = the abbr time",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to the abbrev time",
+          "dot": "x = the abbrev time",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to the abbreviated time",
+          "dot": "x = the abbreviated time",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l4",
+          "verbose": "set x to the long time",
+          "dot": "x = the long time",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l5",
+          "verbose": "set x to the short time",
+          "dot": "x = the short time",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l6",
+          "verbose": "set x to the time",
+          "dot": "x = the time",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l7",
+          "verbose": "set x to _system.time()",
+          "dot": "x = _system.time()",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "timeout",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "note": "Corrected min: the D5 page is the timeoutLength family; timeout() starts in D8",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to timeout(\"abc\")",
+          "dot": "x = timeout(\"abc\")",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "trimWhitespace",
+      "kind": "function",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to x.trimWhitespace()",
+          "dot": "x = x.trimWhitespace()",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to x.trimWhiteSpace()",
+          "canonical_dot": "x = x.trimWhiteSpace()"
+        }
+      ]
+    },
+    {
+      "name": "union",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to union(rect(1, 2, 3, 4), rect(1, 2, 3, 4))",
+          "dot": "x = union(rect(1, 2, 3, 4), rect(1, 2, 3, 4))",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to rect(1).union(rect(2))",
+          "dot": "x = rect(1).union(rect(2))",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "union rect",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "D4 prints union rect rect1, rect2 for the call union(rect1, rect2)",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to union(rect(1, 2, 3, 4), rect(5, 6, 7, 8))",
+          "dot": "x = union(rect(1, 2, 3, 4), rect(5, 6, 7, 8))",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "URLEncode",
+      "kind": "function",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to URLEncode(\"abc\", \"abc\", 5)",
+          "dot": "x = URLEncode(\"abc\", \"abc\", 5)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to urlEncode(\"abc\", \"abc\", 5)",
+          "canonical_dot": "x = urlEncode(\"abc\", \"abc\", 5)"
+        },
+        {
+          "id": "l1-short",
+          "verbose": "set x to URLEncode(\"abc\")",
+          "dot": "x = URLEncode(\"abc\")",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to urlEncode(\"abc\")",
+          "canonical_dot": "x = urlEncode(\"abc\")"
+        }
+      ]
+    },
+    {
+      "name": "value",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to value(\"abc\")",
+          "dot": "x = value(\"abc\")",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "voiceCount",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to voiceCount()",
+          "dot": "x = voiceCount()",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "voiceGet",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to voiceGet()",
+          "dot": "x = voiceGet()",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "voiceGetAll",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to voiceGetAll()",
+          "dot": "x = voiceGetAll()",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "voiceGetPitch",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to voiceGetPitch()",
+          "dot": "x = voiceGetPitch()",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "voiceGetRate",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to voiceGetRate()",
+          "dot": "x = voiceGetRate()",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "voiceGetVolume",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to voiceGetVolume()",
+          "dot": "x = voiceGetVolume()",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "voiceState",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to voiceState()",
+          "dot": "x = voiceState()",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "voiceWordPos",
+      "kind": "function",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to voiceWordPos()",
+          "dot": "x = voiceWordPos()",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "voidP",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to voidP(\"abc\")",
+          "dot": "x = voidP(\"abc\")",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to voidp(\"abc\")",
+          "canonical_dot": "x = voidp(\"abc\")"
+        }
+      ]
+    },
+    {
+      "name": "window",
+      "kind": "function",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to window(\"abc\")",
+          "dot": "x = window(\"abc\")",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to window \"abc\""
+        }
+      ]
+    },
+    {
+      "name": "windowPresent",
+      "kind": "function",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to windowPresent(\"abc\")",
+          "dot": "x = windowPresent(\"abc\")",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _player.windowPresent(\"abc\")",
+          "dot": "x = _player.windowPresent(\"abc\")",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "xFactoryList",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to xFactoryList(5)",
+          "dot": "x = xFactoryList(5)",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d4": "set x to xfactoryList(5)",
+            "d8": "set x to xFactoryList(5)"
+          },
+          "canonical_dot": {
+            "d7": "x = xfactoryList(5)",
+            "d8": "x = xFactoryList(5)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "xtra (function#none#2)",
+      "kind": "function",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to xtra(5)",
+          "dot": "x = xtra(5)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "xtra (function#none)",
+      "kind": "function",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to xtra 5",
+          "dot": "x = xtra 5",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to xtra(5)",
+          "canonical_dot": "x = xtra(5)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to xtra \"abc\"",
+          "dot": "x = xtra \"abc\"",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to xtra(\"abc\")",
+          "canonical_dot": "x = xtra(\"abc\")"
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to _player.xtra[5]",
+          "dot": "x = _player.xtra[5]",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    }
+  ]
+}

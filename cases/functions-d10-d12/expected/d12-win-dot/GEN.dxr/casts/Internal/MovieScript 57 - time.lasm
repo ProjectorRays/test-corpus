@@ -1,0 +1,7 @@
+on test57
+  [  0] gettoplevelprop 25 ...................... <_system>
+  [  2] pusharglist 1 ........................... <_system>
+  [  4] objcall 123 ............................. <_system.time()>
+  [  6] setlocal 0 .............................. x = _system.time()
+  [  8] ret
+end

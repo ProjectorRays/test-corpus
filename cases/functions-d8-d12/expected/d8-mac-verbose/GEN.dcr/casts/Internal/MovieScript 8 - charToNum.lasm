@@ -1,0 +1,6 @@
+on test8
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] getobjprop 18 ........................... <the charToNum of "abc">
+  [  4] setlocal 0 .............................. set x to the charToNum of "abc"
+  [  6] ret
+end

@@ -1,0 +1,6 @@
+on test49
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 103 .......................... <the lastRoll>
+  [  4] setlocal 0 .............................. x = the lastRoll
+  [  6] ret
+end

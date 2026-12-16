@@ -1,0 +1,7 @@
+on test15
+  [  0] getlocal 0 .............................. <x>
+  [  2] pusharglist 1 ........................... <x>
+  [  4] objcall 32 .............................. <x.extractAlpha()>
+  [  7] setlocal 0 .............................. x = x.extractAlpha()
+  [  9] ret
+end

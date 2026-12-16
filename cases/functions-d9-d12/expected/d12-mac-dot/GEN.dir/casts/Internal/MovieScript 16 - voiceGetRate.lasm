@@ -1,0 +1,6 @@
+on test16
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 34 .............................. <voiceGetRate()>
+  [  4] setlocal 0 .............................. x = voiceGetRate()
+  [  6] ret
+end

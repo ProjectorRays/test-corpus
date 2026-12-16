@@ -1,0 +1,6 @@
+on test59
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 123 .......................... <the memorysize>
+  [  5] setlocal 0 .............................. set x to the memorysize
+  [  7] ret
+end

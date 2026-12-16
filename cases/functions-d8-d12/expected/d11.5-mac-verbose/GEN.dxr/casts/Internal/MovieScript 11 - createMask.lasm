@@ -1,0 +1,7 @@
+on test11
+  [  0] getlocal 0 .............................. <x>
+  [  2] pusharglist 1 ........................... <x>
+  [  4] objcall 24 .............................. <x.createMask()>
+  [  6] setlocal 0 .............................. set x to x.createMask()
+  [  8] ret
+end

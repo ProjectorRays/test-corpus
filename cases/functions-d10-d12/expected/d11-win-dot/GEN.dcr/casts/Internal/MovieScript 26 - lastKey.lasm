@@ -1,0 +1,6 @@
+on test26
+  [  0] gettoplevelprop 29 ...................... <_player>
+  [  2] getobjprop 58 ........................... <_player.lastKey>
+  [  4] setlocal 0 .............................. x = _player.lastKey
+  [  6] ret
+end

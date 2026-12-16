@@ -1,0 +1,6 @@
+on test10
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 21 ........................... <the commandDown>
+  [  4] setlocal 0 .............................. x = the commandDown
+  [  6] ret
+end

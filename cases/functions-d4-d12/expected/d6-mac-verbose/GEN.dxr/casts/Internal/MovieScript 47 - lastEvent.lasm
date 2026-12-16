@@ -1,0 +1,6 @@
+on test47
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 99 ........................... <the lastEvent>
+  [  4] setlocal 0 .............................. set x to the lastEvent
+  [  6] ret
+end

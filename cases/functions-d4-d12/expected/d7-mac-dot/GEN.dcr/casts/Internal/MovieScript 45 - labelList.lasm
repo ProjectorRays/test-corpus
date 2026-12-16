@@ -1,0 +1,6 @@
+on test45
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 95 ........................... <the labelList>
+  [  5] setlocal 0 .............................. x = the labelList
+  [  7] ret
+end

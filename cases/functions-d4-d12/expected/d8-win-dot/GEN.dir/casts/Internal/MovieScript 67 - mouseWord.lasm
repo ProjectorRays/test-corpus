@@ -1,0 +1,6 @@
+on test67
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 139 .......................... <the mouseWord>
+  [  5] setlocal 0 .............................. x = the mouseWord
+  [  7] ret
+end

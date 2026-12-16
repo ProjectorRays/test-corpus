@@ -1,0 +1,6 @@
+on test84
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 168 .......................... <the pathname>
+  [  5] setlocal 0 .............................. set x to the pathname
+  [  7] ret
+end

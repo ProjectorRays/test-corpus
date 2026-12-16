@@ -1,0 +1,12 @@
+on test24
+  [  0] gettoplevelprop 13 ...................... <_key>
+  [  2] pushint8 5 .............................. <5>
+  [  4] pusharglist 2 ........................... <_key, 5>
+  [  6] objcall 54 .............................. <_key.keyPressed(5)>
+  [  8] setlocal 0 .............................. x = _key.keyPressed(5)
+  [ 10] gettoplevelprop 13 ...................... <_key>
+  [ 12] pusharglist 1 ........................... <_key>
+  [ 14] objcall 54 .............................. <_key.keyPressed()>
+  [ 16] setlocal 0 .............................. x = _key.keyPressed()
+  [ 18] ret
+end

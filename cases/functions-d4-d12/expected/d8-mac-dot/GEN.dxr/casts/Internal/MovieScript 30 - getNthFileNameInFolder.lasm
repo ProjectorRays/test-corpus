@@ -1,0 +1,8 @@
+on test30
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pushint8 5 .............................. <5>
+  [  5] pusharglist 2 ........................... <"abc", 5>
+  [  7] extcall 62 .............................. <getNthFileNameInFolder("abc", 5)>
+  [ 10] setlocal 0 .............................. x = getNthFileNameInFolder("abc", 5)
+  [ 12] ret
+end

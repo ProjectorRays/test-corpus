@@ -1,0 +1,6 @@
+on test102
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 202 .......................... <the stageBottom>
+  [  5] setlocal 0 .............................. x = the stageBottom
+  [  7] ret
+end

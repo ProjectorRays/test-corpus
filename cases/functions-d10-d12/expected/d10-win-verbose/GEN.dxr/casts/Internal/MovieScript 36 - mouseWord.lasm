@@ -1,0 +1,6 @@
+on test36
+  [  0] gettoplevelprop 8 ....................... <_mouse>
+  [  2] getobjprop 78 ........................... <the mouseWord of _mouse>
+  [  4] setlocal 0 .............................. set x to the mouseWord of _mouse
+  [  6] ret
+end

@@ -1,0 +1,6 @@
+on test69
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 143 .......................... <the movieFileFreeSize>
+  [  4] setlocal 0 .............................. set x to the movieFileFreeSize
+  [  6] ret
+end

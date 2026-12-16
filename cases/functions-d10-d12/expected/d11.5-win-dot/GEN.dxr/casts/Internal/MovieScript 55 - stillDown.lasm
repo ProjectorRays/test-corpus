@@ -1,0 +1,6 @@
+on test55
+  [  0] gettoplevelprop 8 ....................... <_mouse>
+  [  2] getobjprop 119 .......................... <_mouse.stillDown>
+  [  4] setlocal 0 .............................. x = _mouse.stillDown
+  [  6] ret
+end

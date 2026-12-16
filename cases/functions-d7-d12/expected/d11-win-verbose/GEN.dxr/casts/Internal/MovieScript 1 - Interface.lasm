@@ -1,0 +1,9 @@
+on test1
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 2 ............................... <xtra("abc")>
+  [  6] pusharglist 1 ........................... <xtra("abc")>
+  [  8] extcall 1 ............................... <interface(xtra("abc"))>
+  [ 10] setlocal 0 .............................. set x to interface(xtra("abc"))
+  [ 12] ret
+end

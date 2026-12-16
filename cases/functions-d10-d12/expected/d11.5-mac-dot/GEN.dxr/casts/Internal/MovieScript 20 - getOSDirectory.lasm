@@ -1,0 +1,6 @@
+on test20
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 46 .............................. <getOSDirectory()>
+  [  4] setlocal 0 .............................. x = getOSDirectory()
+  [  6] ret
+end

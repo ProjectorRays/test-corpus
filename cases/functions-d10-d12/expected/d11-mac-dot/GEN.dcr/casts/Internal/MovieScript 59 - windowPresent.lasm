@@ -1,0 +1,8 @@
+on test59
+  [  0] gettoplevelprop 29 ...................... <_player>
+  [  2] pushcons 0 .............................. <"abc">
+  [  4] pusharglist 2 ........................... <_player, "abc">
+  [  6] objcall 127 ............................. <_player.windowPresent("abc")>
+  [  8] setlocal 0 .............................. x = _player.windowPresent("abc")
+  [ 10] ret
+end

@@ -1,0 +1,6 @@
+on test13
+  [  0] gettoplevelprop 29 ...................... <_player>
+  [  2] getobjprop 30 ........................... <_player.externalParamCount>
+  [  4] setlocal 0 .............................. x = _player.externalParamCount
+  [  6] ret
+end

@@ -1,0 +1,6 @@
+variant d9-win-verbose
+guest winxp
+os Windows XP
+director 9.0
+afterburner -
+file_version 1850 (850)

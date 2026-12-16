@@ -1,0 +1,5 @@
+on test72
+  [  0] getmovieprop 149 ........................ <the moviePath>
+  [  3] setlocal 0 .............................. x = the moviePath
+  [  5] ret
+end

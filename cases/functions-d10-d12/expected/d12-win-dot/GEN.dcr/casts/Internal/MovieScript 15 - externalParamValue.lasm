@@ -1,0 +1,8 @@
+on test15
+  [  0] gettoplevelprop 29 ...................... <_player>
+  [  2] pushint8 5 .............................. <5>
+  [  4] pusharglist 2 ........................... <_player, 5>
+  [  6] objcall 34 .............................. <_player.externalParamValue(5)>
+  [  8] setlocal 0 .............................. x = _player.externalParamValue(5)
+  [ 10] ret
+end

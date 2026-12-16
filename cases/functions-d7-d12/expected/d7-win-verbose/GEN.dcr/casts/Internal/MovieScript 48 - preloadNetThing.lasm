@@ -1,0 +1,7 @@
+on test48
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 102 ............................. <preloadNetThing("abc")>
+  [  7] setlocal 0 .............................. set x to preloadNetThing("abc")
+  [  9] ret
+end

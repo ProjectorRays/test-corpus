@@ -1,0 +1,6 @@
+on test27
+  [  0] gettoplevelprop 29 ...................... <_player>
+  [  2] getobjprop 60 ........................... <the lastRoll of _player>
+  [  4] setlocal 0 .............................. set x to the lastRoll of _player
+  [  6] ret
+end

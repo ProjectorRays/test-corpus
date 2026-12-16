@@ -1,0 +1,6 @@
+on test68
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 141 .......................... <the movie>
+  [  4] setlocal 0 .............................. x = the movie
+  [  6] ret
+end

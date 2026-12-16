@@ -1,0 +1,75 @@
+on test69
+  [  0] pushint8 1 .............................. <1>
+  [  3] pusharglist 1 ........................... <1>
+  [  5] extcall 88 .............................. <sound(1)>
+  [  8] pushsymb 15 ............................. <#member>
+  [ 10] pushint8 1 .............................. <1>
+  [ 13] pusharglist 1 ........................... <1>
+  [ 15] extcall 15 .............................. <member(1)>
+  [ 17] pushsymb 133 ............................ <#startTime>
+  [ 20] pushint8 5 .............................. <5>
+  [ 23] pushsymb 134 ............................ <#endTime>
+  [ 26] pushint8 5 .............................. <5>
+  [ 29] pushsymb 135 ............................ <#loopCount>
+  [ 32] pushint8 6 .............................. <6>
+  [ 35] pushsymb 136 ............................ <#loopStartTime>
+  [ 38] pushint8 5 .............................. <5>
+  [ 41] pushsymb 137 ............................ <#loopEndTime>
+  [ 44] pushint8 5 .............................. <5>
+  [ 47] pushsymb 138 ............................ <#preLoadTime>
+  [ 50] pushint8 5 .............................. <5>
+  [ 53] pusharglist 14 .......................... <[#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5]>
+  [ 55] pushproplist ............................ <[#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5]>
+  [ 56] pusharglist 2 ........................... <sound(1), [#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5]>
+  [ 58] objcall 152 ............................. <sound(1).setPlayList([#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5])>
+  [ 61] setlocal 0 .............................. x = sound(1).setPlayList([#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5])
+  [ 63] pushint8 1 .............................. <1>
+  [ 66] pusharglist 1 ........................... <1>
+  [ 68] extcall 88 .............................. <sound(1)>
+  [ 71] pushsymb 15 ............................. <#member>
+  [ 73] pushint8 1 .............................. <1>
+  [ 76] pusharglist 1 ........................... <1>
+  [ 78] extcall 15 .............................. <member(1)>
+  [ 80] pusharglist 2 ........................... <[#member: member(1)]>
+  [ 82] pushproplist ............................ <[#member: member(1)]>
+  [ 83] pusharglist 2 ........................... <sound(1), [#member: member(1)]>
+  [ 85] objcall 152 ............................. <sound(1).setPlayList([#member: member(1)])>
+  [ 88] setlocal 0 .............................. x = sound(1).setPlayList([#member: member(1)])
+  [ 90] pushint8 1 .............................. <1>
+  [ 93] pusharglist 1 ........................... <1>
+  [ 95] extcall 88 .............................. <sound(1)>
+  [ 98] pushsymb 15 ............................. <#member>
+  [100] pushint8 1 .............................. <1>
+  [103] pusharglist 1 ........................... <1>
+  [105] extcall 15 .............................. <member(1)>
+  [107] pushsymb 133 ............................ <#startTime>
+  [110] pushint8 5 .............................. <5>
+  [113] pushsymb 134 ............................ <#endTime>
+  [116] pushint8 5 .............................. <5>
+  [119] pushsymb 135 ............................ <#loopCount>
+  [122] pushint8 6 .............................. <6>
+  [125] pushsymb 136 ............................ <#loopStartTime>
+  [128] pushint8 5 .............................. <5>
+  [131] pushsymb 137 ............................ <#loopEndTime>
+  [134] pushint8 5 .............................. <5>
+  [137] pushsymb 138 ............................ <#preLoadTime>
+  [140] pushint8 5 .............................. <5>
+  [143] pusharglist 14 .......................... <[#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5]>
+  [145] pushproplist ............................ <[#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5]>
+  [146] pusharglist 2 ........................... <sound(1), [#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5]>
+  [148] extcall 152 ............................. <setPlayList(sound(1), [#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5])>
+  [151] setlocal 0 .............................. x = setPlayList(sound(1), [#member: member(1), #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preLoadTime: 5])
+  [153] pushint8 1 .............................. <1>
+  [156] pusharglist 1 ........................... <1>
+  [158] extcall 88 .............................. <sound(1)>
+  [161] pushsymb 15 ............................. <#member>
+  [163] pushint8 1 .............................. <1>
+  [166] pusharglist 1 ........................... <1>
+  [168] extcall 15 .............................. <member(1)>
+  [170] pusharglist 2 ........................... <[#member: member(1)]>
+  [172] pushproplist ............................ <[#member: member(1)]>
+  [173] pusharglist 2 ........................... <sound(1), [#member: member(1)]>
+  [175] extcall 152 ............................. <setPlayList(sound(1), [#member: member(1)])>
+  [178] setlocal 0 .............................. x = setPlayList(sound(1), [#member: member(1)])
+  [180] ret
+end

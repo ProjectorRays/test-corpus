@@ -1,0 +1,6 @@
+on test32
+  [  0] gettoplevelprop 8 ....................... <_mouse>
+  [  2] getobjprop 70 ........................... <_mouse.mouseItem>
+  [  4] setlocal 0 .............................. x = _mouse.mouseItem
+  [  6] ret
+end

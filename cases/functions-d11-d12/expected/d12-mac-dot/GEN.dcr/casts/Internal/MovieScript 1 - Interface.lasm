@@ -1,0 +1,15 @@
+on test1
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 1 ............................... <xtra("abc")>
+  [  6] pusharglist 1 ........................... <xtra("abc")>
+  [  8] objcall 2 ............................... <xtra("abc").interface()>
+  [ 10] setlocal 0 .............................. x = xtra("abc").interface()
+  [ 12] pushcons 0 .............................. <"abc">
+  [ 14] pusharglist 1 ........................... <"abc">
+  [ 16] extcall 1 ............................... <xtra("abc")>
+  [ 18] pusharglist 1 ........................... <xtra("abc")>
+  [ 20] extcall 2 ............................... <interface(xtra("abc"))>
+  [ 22] setlocal 0 .............................. x = interface(xtra("abc"))
+  [ 24] ret
+end

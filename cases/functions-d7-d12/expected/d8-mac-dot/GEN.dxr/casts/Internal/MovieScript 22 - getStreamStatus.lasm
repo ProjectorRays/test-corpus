@@ -1,0 +1,11 @@
+on test22
+  [  0] pushint8 5 .............................. <5>
+  [  3] pusharglist 1 ........................... <5>
+  [  5] extcall 48 .............................. <getStreamStatus(5)>
+  [  8] setlocal 0 .............................. x = getStreamStatus(5)
+  [ 10] pushcons 0 .............................. <"abc">
+  [ 12] pusharglist 1 ........................... <"abc">
+  [ 14] extcall 48 .............................. <getStreamStatus("abc")>
+  [ 17] setlocal 0 .............................. x = getStreamStatus("abc")
+  [ 19] ret
+end

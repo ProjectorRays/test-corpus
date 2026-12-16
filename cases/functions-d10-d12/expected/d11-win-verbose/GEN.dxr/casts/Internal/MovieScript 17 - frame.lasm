@@ -1,0 +1,6 @@
+on test17
+  [  0] gettoplevelprop 16 ...................... <_movie>
+  [  2] getobjprop 39 ........................... <the frame of _movie>
+  [  4] setlocal 0 .............................. set x to the frame of _movie
+  [  6] ret
+end

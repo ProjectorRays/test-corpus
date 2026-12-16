@@ -1,0 +1,7 @@
+on test9
+  [  0] pushint8 5 .............................. <5>
+  [  2] pusharglist 1 ........................... <5>
+  [  4] extcall 22 .............................. <externalParamName(5)>
+  [  6] setlocal 0 .............................. x = externalParamName(5)
+  [  8] ret
+end

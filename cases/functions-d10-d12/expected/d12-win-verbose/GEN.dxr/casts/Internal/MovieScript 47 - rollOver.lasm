@@ -1,0 +1,12 @@
+on test47
+  [  0] gettoplevelprop 16 ...................... <_movie>
+  [  2] pushint8 1 .............................. <1>
+  [  4] pusharglist 2 ........................... <_movie, 1>
+  [  6] objcall 103 ............................. <_movie.rollover(1)>
+  [  8] setlocal 0 .............................. set x to _movie.rollover(1)
+  [ 10] gettoplevelprop 16 ...................... <_movie>
+  [ 12] pusharglist 1 ........................... <_movie>
+  [ 14] objcall 103 ............................. <_movie.rollover()>
+  [ 16] setlocal 0 .............................. set x to _movie.rollover()
+  [ 18] ret
+end

@@ -1,0 +1,6 @@
+on test53
+  [  0] gettoplevelprop 13 ...................... <_key>
+  [  2] getobjprop 116 .......................... <_key.shiftDown>
+  [  4] setlocal 0 .............................. x = _key.shiftDown
+  [  6] ret
+end

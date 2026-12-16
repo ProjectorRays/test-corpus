@@ -1,0 +1,5 @@
+on test6
+  [  0] getmovieprop 13 ......................... <the keyPressed>
+  [  2] setlocal 0 .............................. x = the keyPressed
+  [  4] ret
+end

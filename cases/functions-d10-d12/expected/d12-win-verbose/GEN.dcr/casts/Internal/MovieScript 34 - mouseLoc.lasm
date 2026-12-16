@@ -1,0 +1,6 @@
+on test34
+  [  0] gettoplevelprop 8 ....................... <_mouse>
+  [  2] getobjprop 74 ........................... <the mouseLoc of _mouse>
+  [  4] setlocal 0 .............................. set x to the mouseLoc of _mouse
+  [  6] ret
+end

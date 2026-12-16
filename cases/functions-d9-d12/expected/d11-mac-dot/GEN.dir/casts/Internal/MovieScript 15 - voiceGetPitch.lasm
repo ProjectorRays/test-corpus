@@ -1,0 +1,6 @@
+on test15
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 32 .............................. <voiceGetPitch()>
+  [  4] setlocal 0 .............................. x = voiceGetPitch()
+  [  6] ret
+end

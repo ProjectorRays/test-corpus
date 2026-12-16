@@ -1,0 +1,6 @@
+on test89
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 177 .......................... <the quickTimePresent>
+  [  5] setlocal 0 .............................. x = the quickTimePresent
+  [  7] ret
+end

@@ -1,0 +1,7 @@
+on test4
+  [  0] gettoplevelprop 10 ...................... <_system>
+  [  2] getchainedprop 11 ....................... <_system.environmentPropList>
+  [  4] getobjprop 12 ........................... <_system.environmentPropList.runMode>
+  [  6] setlocal 0 .............................. x = _system.environmentPropList.runMode
+  [  8] ret
+end

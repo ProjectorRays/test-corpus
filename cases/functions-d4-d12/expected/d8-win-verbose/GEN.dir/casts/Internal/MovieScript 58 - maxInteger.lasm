@@ -1,0 +1,6 @@
+on test58
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 121 .......................... <the maxinteger>
+  [  5] setlocal 0 .............................. set x to the maxinteger
+  [  7] ret
+end

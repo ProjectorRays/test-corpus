@@ -1,0 +1,6 @@
+on test14
+  [  0] pushint8 5 .............................. <5>
+  [  3] getobjprop 30 ........................... <the exp of 5>
+  [  5] setlocal 0 .............................. set x to the exp of 5
+  [  7] ret
+end

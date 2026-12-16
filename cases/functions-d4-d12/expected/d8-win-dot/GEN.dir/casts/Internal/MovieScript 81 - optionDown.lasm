@@ -1,0 +1,6 @@
+on test81
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 162 .......................... <the optionDown>
+  [  5] setlocal 0 .............................. x = the optionDown
+  [  7] ret
+end

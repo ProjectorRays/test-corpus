@@ -1,0 +1,6 @@
+on test8
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 18 .............................. <realPlayerNativeAudio()>
+  [  4] setlocal 0 .............................. x = realPlayerNativeAudio()
+  [  6] ret
+end

@@ -1,0 +1,6 @@
+on test1
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 1 ............................... <QuickTimeVersion()>
+  [  4] setlocal 0 .............................. x = QuickTimeVersion()
+  [  6] ret
+end

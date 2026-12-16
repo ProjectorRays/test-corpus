@@ -1,0 +1,6 @@
+on test65
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 135 .......................... <the mouseLine>
+  [  5] setlocal 0 .............................. x = the mouseLine
+  [  7] ret
+end

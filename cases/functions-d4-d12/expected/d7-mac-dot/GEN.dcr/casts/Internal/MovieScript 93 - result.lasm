@@ -1,0 +1,6 @@
+on test93
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 184 .......................... <the result>
+  [  5] setlocal 0 .............................. x = the result
+  [  7] ret
+end

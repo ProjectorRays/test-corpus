@@ -1,0 +1,9 @@
+on test61
+  [  0] gettoplevelprop 29 ...................... <_player>
+  [  2] pushsymb 129 ............................ <#xtra>
+  [  4] pushint8 5 .............................. <5>
+  [  6] pusharglist 3 ........................... <_player, #xtra, 5>
+  [  8] objcall 131 ............................. <_player.xtra[5]>
+  [ 10] setlocal 0 .............................. x = _player.xtra[5]
+  [ 12] ret
+end

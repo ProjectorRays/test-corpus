@@ -1,0 +1,6 @@
+on test83
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 166 .......................... <the paramCount>
+  [  5] setlocal 0 .............................. x = the paramCount
+  [  7] ret
+end

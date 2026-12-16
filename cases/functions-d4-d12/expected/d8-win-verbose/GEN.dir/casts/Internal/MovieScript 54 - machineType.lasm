@@ -1,0 +1,6 @@
+on test54
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 113 .......................... <the machineType>
+  [  5] setlocal 0 .............................. set x to the machineType
+  [  7] ret
+end

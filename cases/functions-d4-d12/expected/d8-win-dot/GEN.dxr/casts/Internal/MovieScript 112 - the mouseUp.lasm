@@ -1,0 +1,6 @@
+on test112
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 222 .......................... <the mouseUp>
+  [  5] setlocal 0 .............................. x = the mouseUp
+  [  7] ret
+end

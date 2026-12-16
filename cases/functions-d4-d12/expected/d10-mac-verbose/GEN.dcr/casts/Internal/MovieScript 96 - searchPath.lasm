@@ -1,0 +1,5 @@
+on test96
+  [  0] getmovieprop 190 ........................ <the searchPath>
+  [  2] setlocal 0 .............................. set x to the searchPath
+  [  4] ret
+end

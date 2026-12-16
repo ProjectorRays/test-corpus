@@ -1,0 +1,6 @@
+variant d11-mac-dot
+guest snowleopard
+os Mac OS X 10.6
+director 11.0 hotfix 3
+afterburner -
+file_version 1921 (1100)

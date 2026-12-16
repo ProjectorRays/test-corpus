@@ -1,0 +1,7 @@
+on test76
+  [  0] getlocal 0 .............................. <x>
+  [  2] pusharglist 1 ........................... <x>
+  [  4] objcall 165 ............................. <x.trimWhiteSpace()>
+  [  6] setlocal 0 .............................. set x to x.trimWhiteSpace()
+  [  8] ret
+end

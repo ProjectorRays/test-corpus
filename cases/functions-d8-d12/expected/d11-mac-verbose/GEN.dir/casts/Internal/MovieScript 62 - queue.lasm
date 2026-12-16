@@ -1,0 +1,89 @@
+on test62
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 88 .............................. <sound(1)>
+  [  6] pushint8 1 .............................. <1>
+  [  8] pusharglist 1 ........................... <1>
+  [ 10] extcall 15 .............................. <member 1>
+  [ 12] pusharglist 2 ........................... <sound(1), member 1>
+  [ 14] objcall 132 ............................. <sound(1).queue(member 1)>
+  [ 16] setlocal 0 .............................. set x to sound(1).queue(member 1)
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pusharglist 1 ........................... <1>
+  [ 22] extcall 88 .............................. <sound(1)>
+  [ 24] pushsymb 15 ............................. <#member>
+  [ 26] pushint8 1 .............................. <1>
+  [ 28] pusharglist 1 ........................... <1>
+  [ 30] extcall 15 .............................. <member 1>
+  [ 32] pushsymb 133 ............................ <#startTime>
+  [ 34] pushint8 5 .............................. <5>
+  [ 36] pushsymb 134 ............................ <#endTime>
+  [ 38] pushint8 5 .............................. <5>
+  [ 40] pushsymb 135 ............................ <#loopCount>
+  [ 42] pushint8 6 .............................. <6>
+  [ 44] pushsymb 136 ............................ <#loopStartTime>
+  [ 46] pushint8 5 .............................. <5>
+  [ 48] pushsymb 137 ............................ <#loopEndTime>
+  [ 50] pushint8 5 .............................. <5>
+  [ 52] pushsymb 138 ............................ <#preloadTime>
+  [ 54] pushint8 5 .............................. <5>
+  [ 56] pusharglist 14 .......................... <[#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5]>
+  [ 58] pushproplist ............................ <[#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5]>
+  [ 59] pusharglist 2 ........................... <sound(1), [#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5]>
+  [ 61] objcall 132 ............................. <sound(1).queue([#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])>
+  [ 63] setlocal 0 .............................. set x to sound(1).queue([#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])
+  [ 65] pushint8 1 .............................. <1>
+  [ 67] pusharglist 1 ........................... <1>
+  [ 69] extcall 88 .............................. <sound(1)>
+  [ 71] pushsymb 15 ............................. <#member>
+  [ 73] pushint8 1 .............................. <1>
+  [ 75] pusharglist 1 ........................... <1>
+  [ 77] extcall 15 .............................. <member 1>
+  [ 79] pusharglist 2 ........................... <[#member: member 1]>
+  [ 81] pushproplist ............................ <[#member: member 1]>
+  [ 82] pusharglist 2 ........................... <sound(1), [#member: member 1]>
+  [ 84] objcall 132 ............................. <sound(1).queue([#member: member 1])>
+  [ 86] setlocal 0 .............................. set x to sound(1).queue([#member: member 1])
+  [ 88] pushint8 1 .............................. <1>
+  [ 90] pusharglist 1 ........................... <1>
+  [ 92] extcall 88 .............................. <sound(1)>
+  [ 94] pushint8 1 .............................. <1>
+  [ 96] pusharglist 1 ........................... <1>
+  [ 98] extcall 15 .............................. <member 1>
+  [100] pusharglist 2 ........................... <sound(1), member 1>
+  [102] extcall 132 ............................. <queue(sound(1), member 1)>
+  [104] setlocal 0 .............................. set x to queue(sound(1), member 1)
+  [106] getlocal 0 .............................. <x>
+  [108] pushsymb 15 ............................. <#member>
+  [110] pushint8 1 .............................. <1>
+  [112] pusharglist 1 ........................... <1>
+  [114] extcall 15 .............................. <member 1>
+  [116] pushsymb 133 ............................ <#startTime>
+  [118] pushint8 5 .............................. <5>
+  [120] pushsymb 134 ............................ <#endTime>
+  [122] pushint8 5 .............................. <5>
+  [124] pushsymb 135 ............................ <#loopCount>
+  [126] pushint8 6 .............................. <6>
+  [128] pushsymb 136 ............................ <#loopStartTime>
+  [130] pushint8 5 .............................. <5>
+  [132] pushsymb 137 ............................ <#loopEndTime>
+  [134] pushint8 5 .............................. <5>
+  [136] pushsymb 138 ............................ <#preloadTime>
+  [138] pushint8 5 .............................. <5>
+  [140] pusharglist 14 .......................... <[#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5]>
+  [142] pushproplist ............................ <[#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5]>
+  [143] pusharglist 2 ........................... <x, [#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5]>
+  [145] extcall 132 ............................. <queue(x, [#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])>
+  [147] setlocal 0 .............................. set x to queue(x, [#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])
+  [149] getlocal 0 .............................. <x>
+  [151] pushsymb 15 ............................. <#member>
+  [153] pushint8 1 .............................. <1>
+  [155] pusharglist 1 ........................... <1>
+  [157] extcall 15 .............................. <member 1>
+  [159] pusharglist 2 ........................... <[#member: member 1]>
+  [161] pushproplist ............................ <[#member: member 1]>
+  [162] pusharglist 2 ........................... <x, [#member: member 1]>
+  [164] extcall 132 ............................. <queue(x, [#member: member 1])>
+  [166] setlocal 0 .............................. set x to queue(x, [#member: member 1])
+  [168] ret
+end

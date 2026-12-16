@@ -1,0 +1,6 @@
+on test113
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 224 .......................... <the ticks>
+  [  4] setlocal 0 .............................. x = the ticks
+  [  6] ret
+end

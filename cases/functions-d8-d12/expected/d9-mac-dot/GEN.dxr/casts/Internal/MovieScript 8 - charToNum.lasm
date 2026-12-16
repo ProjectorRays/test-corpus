@@ -1,0 +1,6 @@
+on test8
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] getobjprop 18 ........................... <"abc".charToNum>
+  [  4] setlocal 0 .............................. x = "abc".charToNum
+  [  6] ret
+end

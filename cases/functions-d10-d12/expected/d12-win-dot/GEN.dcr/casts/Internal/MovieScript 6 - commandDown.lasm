@@ -1,0 +1,6 @@
+on test6
+  [  0] gettoplevelprop 13 ...................... <_key>
+  [  2] getobjprop 14 ........................... <_key.commandDown>
+  [  4] setlocal 0 .............................. x = _key.commandDown
+  [  6] ret
+end

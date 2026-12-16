@@ -1,0 +1,6 @@
+on test62
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 129 .......................... <the mouseChar>
+  [  5] setlocal 0 .............................. set x to the mouseChar
+  [  7] ret
+end

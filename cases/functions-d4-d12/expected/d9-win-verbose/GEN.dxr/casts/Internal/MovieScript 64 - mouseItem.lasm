@@ -1,0 +1,6 @@
+on test64
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 133 .......................... <the mouseItem>
+  [  4] setlocal 0 .............................. set x to the mouseItem
+  [  6] ret
+end
