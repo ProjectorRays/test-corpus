@@ -1,0 +1,3 @@
+on startMovie
+  nothing
+end

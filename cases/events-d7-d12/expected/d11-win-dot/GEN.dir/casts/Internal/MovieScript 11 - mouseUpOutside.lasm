@@ -1,0 +1,5 @@
+on mouseUpOutSide me
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 1 ............................... nothing()
+  [  4] ret
+end

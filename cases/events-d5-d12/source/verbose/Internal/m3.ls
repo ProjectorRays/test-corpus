@@ -1,0 +1,3 @@
+on deactivateWindow
+  nothing
+end

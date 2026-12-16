@@ -1,0 +1,3 @@
+on trayIconMouseDown
+  nothing()
+end

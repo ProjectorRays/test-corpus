@@ -1,0 +1,3 @@
+on activateApplication
+  nothing
+end

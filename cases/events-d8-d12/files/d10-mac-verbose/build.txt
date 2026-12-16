@@ -1,0 +1,6 @@
+variant d10-mac-verbose
+guest leopard
+os Mac OS X 10.5 PowerPC
+director 10.1.1
+afterburner -
+file_version 1860 (1000)

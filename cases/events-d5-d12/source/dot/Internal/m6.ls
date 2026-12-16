@@ -1,0 +1,3 @@
+on resizeWindow
+  nothing
+end

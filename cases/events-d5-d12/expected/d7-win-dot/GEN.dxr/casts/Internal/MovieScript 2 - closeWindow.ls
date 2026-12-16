@@ -1,0 +1,3 @@
+on closeWindow
+  nothing()
+end

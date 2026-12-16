@@ -1,0 +1,894 @@
+{
+  "area": "events",
+  "entries": [
+    {
+      "name": "activateApplication",
+      "kind": "event",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on activateApplication\n  nothing\nend",
+          "dot": "on activateApplication\n  nothing\nend",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "activateWindow",
+      "kind": "event",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on activateWindow\n  nothing\nend",
+          "dot": "on activateWindow\n  nothing\nend",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "beginSprite",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on beginSprite\n  nothing\nend",
+          "dot": "on beginSprite\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "closeWindow",
+      "kind": "event",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on closeWindow\n  nothing\nend",
+          "dot": "on closeWindow\n  nothing\nend",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cuePassed",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on cuePassed me, a, b, c\n  nothing\nend",
+          "canonical_verbose": {
+            "d7": "on CuePassed me, a, b, c\n  nothing\nend",
+            "d8": "on cuePassed me, a, b, c\n  nothing\nend"
+          },
+          "dot": "on cuePassed me, a, b, c\n  nothing\nend",
+          "canonical_dot": {
+            "d7": "on CuePassed me, a, b, c\n  nothing\nend",
+            "d8": "on cuePassed me, a, b, c\n  nothing\nend"
+          },
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "deactivateApplication",
+      "kind": "event",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on deactivateApplication\n  nothing\nend",
+          "dot": "on deactivateApplication\n  nothing\nend",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "deactivateWindow",
+      "kind": "event",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on deactivateWindow\n  nothing\nend",
+          "dot": "on deactivateWindow\n  nothing\nend",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "DVDeventNotification",
+      "kind": "event",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on DVDeventNotification a, b, c, d, e\n  nothing\nend",
+          "dot": "on DVDeventNotification a, b, c, d, e\n  nothing\nend",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "endSprite",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on endSprite\n  nothing\nend",
+          "dot": "on endSprite\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "enterFrame",
+      "kind": "event",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on enterFrame\n  nothing\nend",
+          "dot": "on enterFrame\n  nothing\nend",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "EvalScript",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on EvalScript a\n  nothing\nend",
+          "dot": "on EvalScript a\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "exitFrame",
+      "kind": "event",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on exitFrame\n  nothing\nend",
+          "dot": "on exitFrame\n  nothing\nend",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getBehaviorDescription",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on getBehaviorDescription\n  nothing\nend",
+          "dot": "on getBehaviorDescription\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getBehaviorTooltip",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on getBehaviorTooltip\n  nothing\nend",
+          "dot": "on getBehaviorTooltip\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "getPropertyDescriptionList",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on getPropertyDescriptionList\n  nothing\nend",
+          "dot": "on getPropertyDescriptionList\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "hyperlinkClicked",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on hyperlinkClicked me, a, b\n  nothing\nend",
+          "dot": "on hyperlinkClicked me, a, b\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "idle",
+      "kind": "event",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on idle\n  nothing\nend",
+          "dot": "on idle\n  nothing\nend",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "isOKToAttach",
+      "kind": "event",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on isOKToAttach me, a, b\n  nothing\nend",
+          "dot": "on isOKToAttach me, a, b\n  nothing\nend",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "keyDown",
+      "kind": "event",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on keyDown\n  nothing\nend",
+          "dot": "on keyDown\n  nothing\nend",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "keyUp",
+      "kind": "event",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on keyUp\n  nothing\nend",
+          "dot": "on keyUp\n  nothing\nend",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mouseDown",
+      "kind": "event",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on mouseDown\n  nothing\nend",
+          "dot": "on mouseDown\n  nothing\nend",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mouseEnter",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on mouseEnter\n  nothing\nend",
+          "dot": "on mouseEnter\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mouseLeave",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on mouseLeave\n  nothing\nend",
+          "dot": "on mouseLeave\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mouseUp",
+      "kind": "event",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on mouseUp\n  nothing\nend",
+          "dot": "on mouseUp\n  nothing\nend",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mouseUpOutside",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on mouseUpOutside me\n  nothing\nend",
+          "canonical_verbose": "on mouseUpOutSide me\n  nothing\nend",
+          "dot": "on mouseUpOutside me\n  nothing\nend",
+          "canonical_dot": "on mouseUpOutSide me\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mouseWithin",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on mouseWithin\n  nothing\nend",
+          "dot": "on mouseWithin\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "moveWindow",
+      "kind": "event",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on moveWindow\n  nothing\nend",
+          "dot": "on moveWindow\n  nothing\nend",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "openWindow",
+      "kind": "event",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on openWindow\n  nothing\nend",
+          "dot": "on openWindow\n  nothing\nend",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "prepareFrame",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on prepareFrame\n  nothing\nend",
+          "dot": "on prepareFrame\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "prepareMovie",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on prepareMovie\n  nothing\nend",
+          "dot": "on prepareMovie\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "resizeWindow",
+      "kind": "event",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on resizeWindow\n  nothing\nend",
+          "dot": "on resizeWindow\n  nothing\nend",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rightMouseDown",
+      "kind": "event",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on rightMousedown\n  nothing\nend",
+          "canonical_verbose": "on rightMouseDown\n  nothing\nend",
+          "dot": "on rightMousedown\n  nothing\nend",
+          "canonical_dot": "on rightMouseDown\n  nothing\nend",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rightMouseUp",
+      "kind": "event",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on rightMouseUp\n  nothing\nend",
+          "dot": "on rightMouseUp\n  nothing\nend",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "runPropertyDialog",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on runPropertyDialog me, a\n  nothing\nend",
+          "dot": "on runPropertyDialog me, a\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "savedLocal",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on savedLocal\n  nothing\nend",
+          "dot": "on savedLocal\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "sendXML",
+      "kind": "event",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "note": "D9 prints the handler line without on",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on sendXML a, b, c\n  nothing\nend",
+          "dot": "on sendXML a, b, c\n  nothing\nend",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "startMovie",
+      "kind": "event",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on startMovie\n  nothing\nend",
+          "dot": "on startMovie\n  nothing\nend",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "stepFrame",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on stepFrame\n  nothing\nend",
+          "dot": "on stepFrame\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "stepMovie",
+      "kind": "event",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on stepMovie\n  nothing\nend",
+          "dot": "on stepMovie\n  nothing\nend",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "stopMovie",
+      "kind": "event",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on stopMovie\n  nothing\nend",
+          "dot": "on stopMovie\n  nothing\nend",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "streamStatus",
+      "kind": "event",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on streamStatus a, b, c, d, e\n  nothing\nend",
+          "dot": "on streamStatus a, b, c, d, e\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "timeOut",
+      "kind": "event",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on timeOut\n  nothing\nend",
+          "canonical_verbose": "on timeout\n  nothing\nend",
+          "dot": "on timeOut\n  nothing\nend",
+          "canonical_dot": "on timeout\n  nothing\nend",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "trayIconMouseDoubleClick",
+      "kind": "event",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on trayIconMouseDoubleClick\n  nothing\nend",
+          "dot": "on trayIconMouseDoubleClick\n  nothing\nend",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "trayIconMouseDown",
+      "kind": "event",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on trayIconMouseDown\n  nothing\nend",
+          "dot": "on trayIconMouseDown\n  nothing\nend",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "trayIconRightMouseDown",
+      "kind": "event",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on trayIconRightMouseDown\n  nothing\nend",
+          "dot": "on trayIconRightMouseDown\n  nothing\nend",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "zoomWindow",
+      "kind": "event",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "on zoomWindow\n  nothing\nend",
+          "dot": "on zoomWindow\n  nothing\nend",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        }
+      ]
+    }
+  ]
+}

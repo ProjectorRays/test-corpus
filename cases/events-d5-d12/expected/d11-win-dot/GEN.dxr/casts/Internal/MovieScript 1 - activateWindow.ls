@@ -1,0 +1,3 @@
+on activateWindow
+  nothing()
+end

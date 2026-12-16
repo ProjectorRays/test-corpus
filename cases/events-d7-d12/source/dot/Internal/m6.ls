@@ -1,0 +1,3 @@
+on getBehaviorTooltip
+  nothing
+end

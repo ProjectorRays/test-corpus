@@ -1,0 +1,3 @@
+on trayIconMouseDoubleClick
+  nothing
+end

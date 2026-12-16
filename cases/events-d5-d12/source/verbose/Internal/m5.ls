@@ -1,0 +1,3 @@
+on openWindow
+  nothing
+end

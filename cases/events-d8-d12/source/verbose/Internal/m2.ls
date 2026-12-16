@@ -1,0 +1,3 @@
+on deactivateApplication
+  nothing
+end

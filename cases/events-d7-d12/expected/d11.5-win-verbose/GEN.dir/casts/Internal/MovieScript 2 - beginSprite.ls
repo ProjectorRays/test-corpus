@@ -1,0 +1,3 @@
+on beginSprite
+  nothing()
+end
