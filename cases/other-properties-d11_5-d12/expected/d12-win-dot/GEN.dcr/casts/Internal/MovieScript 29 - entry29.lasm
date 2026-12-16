@@ -1,0 +1,9 @@
+on test29
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 58 ........................... <x.mostRecentCuePoint>
+  [  4] setlocal 0 .............................. x = x.mostRecentCuePoint
+  [  6] getlocal 0 .............................. <x>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 58 ........................... x.mostRecentCuePoint = x
+  [ 12] ret
+end

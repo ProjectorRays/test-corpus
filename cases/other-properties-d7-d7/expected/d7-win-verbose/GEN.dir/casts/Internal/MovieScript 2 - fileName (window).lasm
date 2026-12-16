@@ -1,0 +1,8 @@
+on test2
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 1 ............................... <window "abc">
+  [  6] getobjprop 5 ............................ <the fileName of window "abc">
+  [  8] setlocal 0 .............................. set x to the fileName of window "abc"
+  [ 10] ret
+end

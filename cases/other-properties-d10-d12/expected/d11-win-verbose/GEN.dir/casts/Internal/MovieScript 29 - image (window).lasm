@@ -1,0 +1,8 @@
+on test29
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 7 ............................... <window "abc">
+  [  6] getobjprop 57 ........................... <the image of window "abc">
+  [  8] setlocal 0 .............................. set x to the image of window "abc"
+  [ 10] ret
+end

@@ -1,0 +1,6 @@
+on test14
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 28 ........................... <x.elapsedTime>
+  [  4] setlocal 0 .............................. x = x.elapsedTime
+  [  6] ret
+end

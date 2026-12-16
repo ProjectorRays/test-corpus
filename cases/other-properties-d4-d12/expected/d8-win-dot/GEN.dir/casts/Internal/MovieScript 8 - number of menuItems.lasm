@@ -1,0 +1,7 @@
+on test8
+  [  0] pushint8 5 .............................. <5>
+  [  3] pushint8 2 .............................. <2>
+  [  6] get 2 ................................... <the number of menuItems of menu 5>
+  [  8] setlocal 0 .............................. x = the number of menuItems of menu 5
+  [ 10] ret
+end

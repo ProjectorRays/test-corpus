@@ -1,0 +1,4 @@
+on test50
+  set x to the volume of x
+  set the volume of x to x
+end

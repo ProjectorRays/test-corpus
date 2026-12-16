@@ -1,0 +1,9 @@
+on test16
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 28 ........................... <the script of x>
+  [  4] setlocal 0 .............................. set x to the script of x
+  [  6] getlocal 0 .............................. <x>
+  [  8] getobjprop 28 ........................... <the script of x>
+  [ 10] setlocal 0 .............................. set x to the script of x
+  [ 12] ret
+end

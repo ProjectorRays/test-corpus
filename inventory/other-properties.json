@@ -1,0 +1,4788 @@
+{
+  "area": "other-properties",
+  "entries": [
+    {
+      "name": "angle",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).angle",
+          "dot": "x = sprite(1).angle",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the angle of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the angle of sprite(1) to x",
+          "dot": "sprite(1).angle = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "angleCount",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).angleCount",
+          "dot": "x = sprite(1).angleCount",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the angleCount of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "appearanceOptions",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to window(\"abc\").appearanceOptions",
+          "dot": "x = window(\"abc\").appearanceOptions",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the appearanceOptions of window \"abc\""
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set window(\"abc\").appearanceOptions to x",
+          "dot": "window(\"abc\").appearanceOptions = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the appearanceOptions of window \"abc\" to x"
+        }
+      ]
+    },
+    {
+      "name": "aspectRatio",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).aspectRatio",
+          "dot": "x = sprite(1).aspectRatio",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the aspectRatio of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "attributeName",
+      "kind": "property",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.attributeName[5]",
+          "dot": "x = x.attributeName[5]",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.attributeName[5] to x",
+          "dot": "x.attributeName[5] = x",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "attributeValue",
+      "kind": "property",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.attributeValue[5]",
+          "dot": "x = x.attributeValue[5]",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.attributeValue[5] to x",
+          "dot": "x.attributeValue[5] = x",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "audio (dvd)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).audio",
+          "dot": "x = sprite(1).audio",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the audio of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the audio of sprite(1) to x",
+          "dot": "sprite(1).audio = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "audio (mp4mediaFlv)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to member(1).audio",
+          "dot": "x = member(1).audio",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the audio of member 1"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set member(1).audio to x",
+          "dot": "member(1).audio = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the audio of member 1 to x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to Sprite(1).audio",
+          "dot": "x = Sprite(1).audio",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the audio of sprite(1)",
+          "canonical_dot": "x = sprite(1).audio"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the audio of Sprite(1) to x",
+          "dot": "Sprite(1).audio = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the audio of sprite(1) to x",
+          "canonical_dot": "sprite(1).audio = x"
+        }
+      ]
+    },
+    {
+      "name": "audio (windowsMedia)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).audio",
+          "dot": "x = sprite(1).audio",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the audio of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the audio of sprite(1) to x",
+          "dot": "sprite(1).audio = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "audioChannelCount",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).audioChannelCount",
+          "dot": "x = sprite(1).audioChannelCount",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the audioChannelCount of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "audioExtension",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).audioExtension",
+          "dot": "x = sprite(1).audioExtension",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the audioExtension of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "audioFormat",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).audioFormat",
+          "dot": "x = sprite(1).audioFormat",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the audioFormat of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "audioSampleRate",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).audioSampleRate",
+          "dot": "x = sprite(1).audioSampleRate",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the audioSampleRate of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "audioStream",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).audioStream",
+          "dot": "x = sprite(1).audioStream",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the audioStream of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the audioStream of sprite(1) to x",
+          "dot": "sprite(1).audioStream = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "audioStreamCount",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).audioStreamCount",
+          "dot": "x = sprite(1).audioStreamCount",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the audioStreamCount of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "bgColor",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to window(\"abc\").bgColor",
+          "dot": "x = window(\"abc\").bgColor",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the bgColor of window \"abc\""
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set window(\"abc\").bgColor to x",
+          "dot": "window(\"abc\").bgColor = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the bgColor of window \"abc\" to x"
+        }
+      ]
+    },
+    {
+      "name": "bitDepth (mixer)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.bitDepth",
+          "dot": "x = x.bitDepth",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the bitDepth of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.bitDepth to x",
+          "dot": "x.bitDepth = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the bitDepth of x to x"
+        }
+      ]
+    },
+    {
+      "name": "bitDepth (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sound(1).bitDepth",
+          "dot": "x = sound(1).bitDepth",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the bitDepth of sound(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the bitDepth of sound(1) to x",
+          "dot": "sound(1).bitDepth = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "bufferSize",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.bufferSize",
+          "dot": "x = x.bufferSize",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the bufferSize of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.bufferSize to x",
+          "dot": "x.bufferSize = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the bufferSize of x to x"
+        }
+      ]
+    },
+    {
+      "name": "buttonCount",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).buttonCount",
+          "dot": "x = sprite(1).buttonCount",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the buttonCount of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "byteArray",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to member(1).byteArray",
+          "dot": "x = member(1).byteArray",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the byteArray of member 1"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set member(1).byteArray to x",
+          "dot": "member(1).byteArray = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the byteArray of member 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "BytesRemaining",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.bytesRemaining",
+          "dot": "x = x.bytesRemaining",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the bytesRemaining of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.bytesRemaining to x",
+          "dot": "x.bytesRemaining = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the bytesRemaining of x to x"
+        }
+      ]
+    },
+    {
+      "name": "channel",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.channel",
+          "dot": "x = x.channel",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the channel of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.channel to x",
+          "dot": "x.channel = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the channel of x to x"
+        }
+      ]
+    },
+    {
+      "name": "channelCount (mixer)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.channelCount",
+          "dot": "x = x.channelCount",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the channelCount of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.channelCount to x",
+          "dot": "x.channelCount = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the channelCount of x to x"
+        }
+      ]
+    },
+    {
+      "name": "channelCount (sound)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sound(1).channelCount",
+          "dot": "x = sound(1).channelCount",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the channelCount of sound(1)"
+        }
+      ]
+    },
+    {
+      "name": "channelCount (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.channelCount",
+          "dot": "x = x.channelCount",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the channelCount of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.channelCount to x",
+          "dot": "x.channelCount = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the channelCount of x to x"
+        }
+      ]
+    },
+    {
+      "name": "chapter",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).chapter",
+          "dot": "x = sprite(1).chapter",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the chapter of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the chapter of sprite(1) to x",
+          "dot": "sprite(1).chapter = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "chapterCount",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).chapterCount",
+          "dot": "x = sprite(1).chapterCount",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the chapterCount of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "checkMark",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the checkMark of menuItem 5 of menu 6",
+          "dot": "x = the checkMark of menuItem 5 of menu 6",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the checkMark of menuItem 5 of menu 6 to x",
+          "dot": "the checkMark of menuItem 5 of menu 6 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "child",
+      "kind": "property",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.child[5]",
+          "dot": "x = x.child[5]",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.child[5] to x",
+          "dot": "x.child[5] = x",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "closedCaptions",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).closedCaptions",
+          "dot": "x = sprite(1).closedCaptions",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the closedCaptions of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the closedCaptions of sprite(1) to x",
+          "dot": "sprite(1).closedCaptions = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "connectionStatus",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.connectionStatus",
+          "dot": "x = x.connectionStatus",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the connectionStatus of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.connectionStatus to x",
+          "dot": "x.connectionStatus = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the connectionStatus of x to x"
+        }
+      ]
+    },
+    {
+      "name": "count",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "note": "no kind in D11.5; a cast library property",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to castLib(1).count",
+          "dot": "x = castLib(1).count",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the count of castLib 1"
+        }
+      ]
+    },
+    {
+      "name": "currentTime (dvd)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).currentTime",
+          "dot": "x = sprite(1).currentTime",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the currentTime of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the currentTime of sprite(1) to x",
+          "dot": "sprite(1).currentTime = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "currentTime (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.currentTime",
+          "dot": "x = x.currentTime",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the currentTime of x"
+        }
+      ]
+    },
+    {
+      "name": "domain",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).domain",
+          "dot": "x = sprite(1).domain",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the domain of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "drawRect",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the drawRect of window \"abc\"",
+          "dot": "x = the drawRect of window \"abc\"",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "x = window(\"abc\").drawRect"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the drawRect of window \"abc\" to x",
+          "dot": "the drawRect of window \"abc\" = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "window(\"abc\").drawRect = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to window \"abc\".drawRect",
+          "dot": "x = window \"abc\".drawRect",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to the drawRect of window \"abc\"",
+          "canonical_dot": "x = window(\"abc\").drawRect"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to window(\"abc\").drawRect",
+          "dot": "x = window(\"abc\").drawRect",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the drawRect of window \"abc\""
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set window(\"abc\").drawRect to x",
+          "dot": "window(\"abc\").drawRect = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the drawRect of window \"abc\" to x"
+        }
+      ]
+    },
+    {
+      "name": "duration",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).duration",
+          "dot": "x = sprite(1).duration",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the duration of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "elapsedTime (mixer)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.elapsedTime",
+          "dot": "x = x.elapsedTime",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the elapsedTime of x"
+        }
+      ]
+    },
+    {
+      "name": "elapsedTime (sound)",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sound(1).elapsedTime",
+          "dot": "x = sound(1).elapsedTime",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the elapsedTime of sound(1)"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the elapsedTime of sound 1",
+          "dot": "x = the elapsedTime of sound 1",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the elapsedTime of sound(1)",
+          "canonical_dot": "x = sound(1).elapsedTime"
+        }
+      ]
+    },
+    {
+      "name": "elapsedTime (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.elapsedTime",
+          "dot": "x = x.elapsedTime",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the elapsedTime of x"
+        }
+      ]
+    },
+    {
+      "name": "enabled (audio)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "note": "no kind in D11.5; enabled is a property in audioFilter()'s property list, so the form is the call",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to audioFilter(#abc, [#enabled: 1])",
+          "dot": "x = audioFilter(#abc, [#enabled: 1])",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "enabled (menu)",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the enabled of menuItem 5 of menu 6",
+          "dot": "x = the enabled of menuItem 5 of menu 6",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the enabled of menuItem 5 of menu 6 to x",
+          "dot": "the enabled of menuItem 5 of menu 6 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "endian",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.endian",
+          "dot": "x = x.endian",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the endian of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.endian to x",
+          "dot": "x.endian = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the endian of x to x"
+        }
+      ]
+    },
+    {
+      "name": "endTime (sound)",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sound(1).endTime",
+          "dot": "x = sound(1).endTime",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the endTime of sound(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the endTime of sound(1) to x",
+          "dot": "sound(1).endTime = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the endTime of sound 1",
+          "dot": "x = the endTime of sound 1",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the endTime of sound(1)",
+          "canonical_dot": "x = sound(1).endTime"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the endTime of sound 1 to x",
+          "dot": "the endTime of sound 1 = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the endTime of sound(1) to x",
+          "canonical_dot": "sound(1).endTime = x"
+        }
+      ]
+    },
+    {
+      "name": "endTime (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.endTime",
+          "dot": "x = x.endTime",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the endTime of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.endTime to x",
+          "dot": "x.endTime = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the endTime of x to x"
+        }
+      ]
+    },
+    {
+      "name": "fileName (castLib)",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "note": "D7 prints castLib whichCast.fileName, which does not compile (Number expected, compile probes, d7 to d12 win verbose and dot); the castLib(whichCast).fileName line gives the form",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the fileName of castLib 1",
+          "dot": "x = the fileName of castLib 1",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "x = castLib(1).fileName"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to castLib(1).fileName",
+          "dot": "x = castLib(1).fileName",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the fileName of castLib 1"
+        }
+      ]
+    },
+    {
+      "name": "fileName (window)",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the fileName of window \"abc\"",
+          "dot": "x = the fileName of window \"abc\"",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "x = window(\"abc\").fileName"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the fileName of window \"abc\" to x",
+          "dot": "the fileName of window \"abc\" = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "window(\"abc\").fileName = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to window \"abc\".fileName",
+          "dot": "x = window \"abc\".fileName",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to the fileName of window \"abc\"",
+          "canonical_dot": "x = window(\"abc\").fileName"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to window(\"abc\").fileName",
+          "dot": "x = window(\"abc\").fileName",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the fileName of window \"abc\""
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set window(\"abc\").fileName to x",
+          "dot": "window(\"abc\").fileName = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the fileName of window \"abc\" to x"
+        }
+      ]
+    },
+    {
+      "name": "filterList (mixer)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.filterList",
+          "dot": "x = x.filterList",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the filterList of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.filterList to x",
+          "dot": "x.filterList = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the filterList of x to x"
+        }
+      ]
+    },
+    {
+      "name": "filterList (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.filterList",
+          "dot": "x = x.filterList",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the filterList of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.filterList to x",
+          "dot": "x.filterList = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the filterList of x to x"
+        }
+      ]
+    },
+    {
+      "name": "folder",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).folder",
+          "dot": "x = sprite(1).folder",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the folder of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the folder of sprite(1) to x",
+          "dot": "sprite(1).folder = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "frameRate",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).frameRate",
+          "dot": "x = sprite(1).frameRate",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the frameRate of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "fullScreen",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).fullScreen",
+          "dot": "x = sprite(1).fullScreen",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the fullscreen of sprite(1)",
+          "canonical_dot": "x = sprite(1).fullscreen"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the fullScreen of sprite(1) to x",
+          "dot": "sprite(1).fullScreen = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the fullscreen of sprite(1) to x",
+          "canonical_dot": "sprite(1).fullscreen = x"
+        }
+      ]
+    },
+    {
+      "name": "height",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to member(1).image.height",
+          "dot": "x = member(1).image.height",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (member 1).image.height"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to member(1).height",
+          "dot": "x = member(1).height",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the height of member 1"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to sprite(1).height",
+          "dot": "x = sprite(1).height",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the height of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "image (image)",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to member(1).image",
+          "dot": "x = member(1).image",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the image of member 1"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set member(1).image to x",
+          "dot": "member(1).image = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the image of member 1 to x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to (the stage).image",
+          "dot": "x = (the stage).image",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the image of the stage"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the image of the stage to x",
+          "dot": "(the stage).image = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to window(\"abc\").image",
+          "dot": "x = window(\"abc\").image",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the image of window \"abc\""
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set window(\"abc\").image to x",
+          "dot": "window(\"abc\").image = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the image of window \"abc\" to x"
+        },
+        {
+          "id": "l4-get",
+          "verbose": "set x to member(1).image.image",
+          "dot": "x = member(1).image.image",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (member 1).image.image"
+        },
+        {
+          "id": "l4-set",
+          "verbose": "set member(1).image.image to x",
+          "dot": "member(1).image.image = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "image (window)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to window(\"abc\").image",
+          "dot": "x = window(\"abc\").image",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the image of window \"abc\""
+        }
+      ]
+    },
+    {
+      "name": "isSaving (mixer)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.isSaving",
+          "dot": "x = x.isSaving",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the isSaving of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.isSaving to x",
+          "dot": "x.isSaving = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the isSaving of x to x"
+        }
+      ]
+    },
+    {
+      "name": "isSaving (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.isSaving",
+          "dot": "x = x.isSaving",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the isSaving of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.isSaving to x",
+          "dot": "x.isSaving = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the isSaving of x to x"
+        }
+      ]
+    },
+    {
+      "name": "length",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.length",
+          "dot": "x = x.length",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the length of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.length to x",
+          "dot": "x.length = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the length of x to x"
+        }
+      ]
+    },
+    {
+      "name": "loop",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).loop",
+          "dot": "x = sprite(1).loop",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the loop of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the loop of sprite(1) to x",
+          "dot": "sprite(1).loop = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "loopCount (sound)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sound(1).loopCount",
+          "dot": "x = sound(1).loopCount",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the loopCount of sound(1)"
+        }
+      ]
+    },
+    {
+      "name": "loopCount (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.loopCount",
+          "dot": "x = x.loopCount",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the loopCount of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.loopCount to x",
+          "dot": "x.loopCount = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the loopCount of x to x"
+        }
+      ]
+    },
+    {
+      "name": "loopEndTime (sound)",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sound(1).loopEndTime",
+          "dot": "x = sound(1).loopEndTime",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the loopEndTime of sound(1)"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the loopEndTime of sound 1",
+          "dot": "x = the loopEndTime of sound 1",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the loopEndTime of sound(1)",
+          "canonical_dot": "x = sound(1).loopEndTime"
+        }
+      ]
+    },
+    {
+      "name": "loopEndTime (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.loopEndTime",
+          "dot": "x = x.loopEndTime",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the loopEndTime of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.loopEndTime to x",
+          "dot": "x.loopEndTime = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the loopEndTime of x to x"
+        }
+      ]
+    },
+    {
+      "name": "loopsRemaining",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.loopsRemaining",
+          "dot": "x = x.loopsRemaining",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the loopsRemaining of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.loopsRemaining to x",
+          "dot": "x.loopsRemaining = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the loopsRemaining of x to x"
+        }
+      ]
+    },
+    {
+      "name": "loopStartTime (sound)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sound(1).loopStartTime",
+          "dot": "x = sound(1).loopStartTime",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the loopStartTime of sound(1)"
+        }
+      ]
+    },
+    {
+      "name": "loopStartTime (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.loopStartTime",
+          "dot": "x = x.loopStartTime",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the loopStartTime of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.loopStartTime to x",
+          "dot": "x.loopStartTime = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the loopStartTime of x to x"
+        }
+      ]
+    },
+    {
+      "name": "mediaStatus",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).mediaStatus",
+          "dot": "x = sprite(1).mediaStatus",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mediaStatus of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "member (castLib)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to castLib(1).member[1]",
+          "dot": "x = castLib(1).member[1]",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (castLib 1).member[1]"
+        }
+      ]
+    },
+    {
+      "name": "member (sound)",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sound(1).member",
+          "dot": "x = sound(1).member",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the member of sound(1)"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the member of sound(1)",
+          "dot": "x = the member of sound(1)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_dot": "x = sound(1).member"
+        }
+      ]
+    },
+    {
+      "name": "member (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.member",
+          "dot": "x = x.member",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the member of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.member to x",
+          "dot": "x.member = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the member of x to x"
+        }
+      ]
+    },
+    {
+      "name": "mixer",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.mixer",
+          "dot": "x = x.mixer",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the Mixer of x",
+          "canonical_dot": "x = x.Mixer"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.mixer to x",
+          "dot": "x.mixer = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the Mixer of x to x",
+          "canonical_dot": "x.Mixer = x"
+        }
+      ]
+    },
+    {
+      "name": "modal",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the modal of window \"abc\"",
+          "dot": "x = the modal of window \"abc\"",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "x = window(\"abc\").modal"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the modal of window \"abc\" to x",
+          "dot": "the modal of window \"abc\" = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "window(\"abc\").modal = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to window \"abc\".modal",
+          "dot": "x = window \"abc\".modal",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to the modal of window \"abc\"",
+          "canonical_dot": "x = window(\"abc\").modal"
+        }
+      ]
+    },
+    {
+      "name": "mostRecentCuePoint (sound)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).mostRecentCuePoint",
+          "dot": "x = sprite(1).mostRecentCuePoint",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mostRecentCuePoint of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the mostRecentCuePoint of sprite(1) to x",
+          "dot": "sprite(1).mostRecentCuePoint = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mostRecentCuePoint (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.mostRecentCuePoint",
+          "dot": "x = x.mostRecentCuePoint",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mostRecentCuePoint of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.mostRecentCuePoint to x",
+          "dot": "x.mostRecentCuePoint = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the mostRecentCuePoint of x to x"
+        }
+      ]
+    },
+    {
+      "name": "movie",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "note": "Corrected min: the D4 to D9 pages are the movie function (movie#function); the window property is D10's windowObjRef.movie",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to window(\"abc\").movie",
+          "dot": "x = window(\"abc\").movie",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the movie of window \"abc\""
+        }
+      ]
+    },
+    {
+      "name": "name (none)",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "note": "no kind in D8; a timeout property",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.name",
+          "dot": "x = x.name",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the name of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.name to x",
+          "dot": "x.name = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the name of x to x"
+        }
+      ]
+    },
+    {
+      "name": "name (property#castLib)",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "note": "D7 prints castLib whichCast.name, which does not compile (Number expected, compile probes, d7 to d12 win verbose and dot); the castLib (whichCast).name line gives the form",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the name of castLib 1",
+          "dot": "x = the name of castLib 1",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "x = castLib(1).name"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the name of castLib 1 to x",
+          "dot": "the name of castLib 1 = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "castLib(1).name = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to castLib(1).name",
+          "dot": "x = castLib(1).name",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the name of castLib 1"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set castLib(1).name to x",
+          "dot": "castLib(1).name = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the name of castLib 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "name (property#menu#2)",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the name of menuItem 5 of menu 6",
+          "dot": "x = the name of menuItem 5 of menu 6",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the name of menuItem 5 of menu 6 to x",
+          "dot": "the name of menuItem 5 of menu 6 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the name of menuItem(5) of menu(6)",
+          "dot": "x = the name of menuItem(5) of menu(6)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the name of menuItem 5 of menu 6",
+          "canonical_dot": "x = the name of menuItem 5 of menu 6"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the name of menuItem(5) of menu(6) to x",
+          "dot": "the name of menuItem(5) of menu(6) = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the name of menuItem 5 of menu 6 to x",
+          "canonical_dot": "the name of menuItem 5 of menu 6 = x"
+        }
+      ]
+    },
+    {
+      "name": "name (property#menu)",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the name of menu 5",
+          "dot": "x = the name of menu 5",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the name of menu(5)",
+          "dot": "x = the name of menu(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the name of menu 5",
+          "canonical_dot": "x = the name of menu 5"
+        }
+      ]
+    },
+    {
+      "name": "name (property#mixer)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.name",
+          "dot": "x = x.name",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the name of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.name to x",
+          "dot": "x.name = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the name of x to x"
+        }
+      ]
+    },
+    {
+      "name": "name (property#soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.name",
+          "dot": "x = x.name",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the name of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.name to x",
+          "dot": "x.name = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the name of x to x"
+        }
+      ]
+    },
+    {
+      "name": "name (property#spriteChannel)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to channel(1).name",
+          "dot": "x = channel(1).name",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the name of channel(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set channel(1).name to x",
+          "dot": "channel(1).name = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the name of channel(1) to x"
+        }
+      ]
+    },
+    {
+      "name": "name (property#window)",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the name of window \"abc\"",
+          "dot": "x = the name of window \"abc\"",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "x = window(\"abc\").name"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the name of window \"abc\" to x",
+          "dot": "the name of window \"abc\" = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "window(\"abc\").name = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to window \"abc\".name",
+          "dot": "x = window \"abc\".name",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to the name of window \"abc\"",
+          "canonical_dot": "x = window(\"abc\").name"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to window(\"abc\").name",
+          "dot": "x = window(\"abc\").name",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the name of window \"abc\""
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set window(\"abc\").name to x",
+          "dot": "window(\"abc\").name = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the name of window \"abc\" to x"
+        }
+      ]
+    },
+    {
+      "name": "name (property#xml)",
+      "kind": "property",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.name",
+          "dot": "x = x.name",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the name of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.name to x",
+          "dot": "x.name = x",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the name of x to x"
+        }
+      ]
+    },
+    {
+      "name": "number (property#castLib)",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the number of castLib 1",
+          "dot": "x = the number of castLib 1",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "x = castLib(1).number"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to castLib(1).number",
+          "dot": "x = castLib(1).number",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the number of castLib 1"
+        }
+      ]
+    },
+    {
+      "name": "number (property#menu#2)",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the number of menuItems of menu 5",
+          "dot": "x = the number of menuItems of menu 5",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "number (property#menu)",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the number of menus",
+          "dot": "x = the number of menus",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "number (property#spriteChannel)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to channel(1).number",
+          "dot": "x = channel(1).number",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the number of channel(1)"
+        }
+      ]
+    },
+    {
+      "name": "number of menuItems",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the number of menuItems of menu 5",
+          "dot": "x = the number of menuItems of menu 5",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "number of menus",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the number of menus",
+          "dot": "x = the number of menus",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "numBuffersToPreload",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.numBuffersToPreload",
+          "dot": "x = x.numBuffersToPreload",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the numBuffersToPreload of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.numBuffersToPreload to x",
+          "dot": "x.numBuffersToPreload = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the numBuffersToPreload of x to x"
+        }
+      ]
+    },
+    {
+      "name": "numColumns",
+      "kind": "property",
+      "versions": {
+        "min": "d11",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.numColumns",
+          "dot": "x = x.numColumns",
+          "versions": {
+            "min": "d11",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the numColumns of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.numColumns to x",
+          "dot": "x.numColumns = x",
+          "versions": {
+            "min": "d11",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the numColumns of x to x"
+        }
+      ]
+    },
+    {
+      "name": "numRows",
+      "kind": "property",
+      "versions": {
+        "min": "d11",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.numRows",
+          "dot": "x = x.numRows",
+          "versions": {
+            "min": "d11",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the numRows of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.numRows to x",
+          "dot": "x.numRows = x",
+          "versions": {
+            "min": "d11",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the numRows of x to x"
+        }
+      ]
+    },
+    {
+      "name": "pan",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sound(1).pan",
+          "dot": "x = sound(1).pan",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the pan of sound(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the pan of sound(1) to x",
+          "dot": "sound(1).pan = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the pan of sound(1)",
+          "dot": "x = the pan of sound(1)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_dot": "x = sound(1).pan"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the pan of sound(1) to x",
+          "dot": "the pan of sound(1) = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_dot": "sound(1).pan = x"
+        }
+      ]
+    },
+    {
+      "name": "panMatrix (mixer)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "note": "no kind in D11.5; mixer properties. The entry prints three properties: toChannels and useMatrix get entries of their own",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.panMatrix",
+          "dot": "x = x.panMatrix",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the panMatrix of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.panMatrix to x",
+          "dot": "x.panMatrix = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the panMatrix of x to x"
+        }
+      ]
+    },
+    {
+      "name": "panMatrix (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "note": "no kind in D11.5; sound object properties. The entry prints three properties: toChannels and useMatrix get entries of their own",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.panMatrix",
+          "dot": "x = x.panMatrix",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the panMatrix of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.panMatrix to x",
+          "dot": "x.panMatrix = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the panMatrix of x to x"
+        }
+      ]
+    },
+    {
+      "name": "percentStreamed",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.percentStreamed",
+          "dot": "x = x.percentStreamed",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the percentStreamed of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.percentStreamed to x",
+          "dot": "x.percentStreamed = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the percentStreamed of x to x"
+        }
+      ]
+    },
+    {
+      "name": "period",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.period",
+          "dot": "x = x.period",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the period of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.period to x",
+          "dot": "x.period = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the period of x to x"
+        }
+      ]
+    },
+    {
+      "name": "persistent",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.persistent",
+          "dot": "x = x.persistent",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the persistent of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.persistent to x",
+          "dot": "x.persistent = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the persistent of x to x"
+        }
+      ]
+    },
+    {
+      "name": "picture",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the stage.picture",
+          "dot": "x = the stage.picture",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the picture of the stage",
+          "canonical_dot": "x = (the stage).picture"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the picture of the stage",
+          "dot": "x = the picture of the stage",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_dot": "x = (the stage).picture"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to window \"abc\".picture",
+          "dot": "x = window \"abc\".picture",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to the picture of window \"abc\"",
+          "canonical_dot": "x = window(\"abc\").picture"
+        },
+        {
+          "id": "l4-get",
+          "verbose": "set x to the picture of window \"abc\"",
+          "dot": "x = the picture of window \"abc\"",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_dot": "x = window(\"abc\").picture"
+        },
+        {
+          "id": "l5-get",
+          "verbose": "set x to window(\"abc\").picture",
+          "dot": "x = window(\"abc\").picture",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the picture of window \"abc\""
+        }
+      ]
+    },
+    {
+      "name": "playRate (dvd)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).playRate",
+          "dot": "x = sprite(1).playRate",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the playRate of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the playRate of sprite(1) to x",
+          "dot": "sprite(1).playRate = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "playRate (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.playRate",
+          "dot": "x = x.playRate",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the playRate of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.playRate to x",
+          "dot": "x.playRate = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the playRate of x to x"
+        }
+      ]
+    },
+    {
+      "name": "playRate (windowsMedia)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).playRate",
+          "dot": "x = sprite(1).playRate",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the playRate of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "position",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.position",
+          "dot": "x = x.position",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the position of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.position to x",
+          "dot": "x.position = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the position of x to x"
+        }
+      ]
+    },
+    {
+      "name": "rect (image)",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.rect",
+          "dot": "x = x.rect",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the rect of x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to member(1).image.rect",
+          "dot": "x = member(1).image.rect",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (member 1).image.rect"
+        }
+      ]
+    },
+    {
+      "name": "rect (window)",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the rect of window \"abc\"",
+          "dot": "x = the rect of window \"abc\"",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "x = window(\"abc\").rect"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the rect of window \"abc\" to x",
+          "dot": "the rect of window \"abc\" = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "window(\"abc\").rect = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to window \"abc\".rect",
+          "dot": "x = window \"abc\".rect",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to the rect of window \"abc\"",
+          "canonical_dot": "x = window(\"abc\").rect"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to window(\"abc\").rect",
+          "dot": "x = window(\"abc\").rect",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the rect of window \"abc\""
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set window(\"abc\").rect to x",
+          "dot": "window(\"abc\").rect = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the rect of window \"abc\" to x"
+        }
+      ]
+    },
+    {
+      "name": "ref",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.ref",
+          "dot": "x = x.ref",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the ref of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x to 1\nset x.ref to x",
+          "dot": "x = 1\nx.ref = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to 1\nset the ref of x to x"
+        }
+      ]
+    },
+    {
+      "name": "resizable",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to window(\"abc\").resizable",
+          "dot": "x = window(\"abc\").resizable",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the resizable of window \"abc\""
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set window(\"abc\").resizable to x",
+          "dot": "window(\"abc\").resizable = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the resizable of window \"abc\" to x"
+        }
+      ]
+    },
+    {
+      "name": "resolution",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).resolution",
+          "dot": "x = sprite(1).resolution",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the resolution of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "sampleCount",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.sampleCount",
+          "dot": "x = x.sampleCount",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the sampleCount of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.sampleCount to x",
+          "dot": "x.sampleCount = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the sampleCount of x to x"
+        }
+      ]
+    },
+    {
+      "name": "sampleRate (mixer)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.sampleRate",
+          "dot": "x = x.sampleRate",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the sampleRate of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.sampleRate to x",
+          "dot": "x.sampleRate = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the sampleRate of x to x"
+        }
+      ]
+    },
+    {
+      "name": "sampleRate (sound)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sound(1).sampleRate",
+          "dot": "x = sound(1).sampleRate",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the sampleRate of sound(1)"
+        }
+      ]
+    },
+    {
+      "name": "sampleRate (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.sampleRate",
+          "dot": "x = x.sampleRate",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the sampleRate of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.sampleRate to x",
+          "dot": "x.sampleRate = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the sampleRate of x to x"
+        }
+      ]
+    },
+    {
+      "name": "script",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the script of menuItem 5 of menu 6",
+          "dot": "x = the script of menuItem 5 of menu 6",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to x.script",
+          "dot": "x = x.script",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the script of x"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to the script of x",
+          "dot": "x = the script of x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_dot": "x = x.script"
+        },
+        {
+          "id": "l4-get",
+          "verbose": "set x to _movie.script[5]",
+          "dot": "x = _movie.script[5]",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "scripted",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to channel(1).scripted",
+          "dot": "x = channel(1).scripted",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the scripted of channel(1)"
+        }
+      ]
+    },
+    {
+      "name": "selectedButton",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).selectedButton",
+          "dot": "x = sprite(1).selectedButton",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the selectedButton of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "selection",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "note": "D5 to D8 print the set lines with unbalanced brackets around the value; the get lines give the same forms. D7 prints castLib whichCast.selection, which does not compile (Number expected, compile probes, d7 to d12 win verbose and dot); castLib(whichCast).selection gives the form",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the selection of castLib 1",
+          "dot": "x = the selection of castLib 1",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "x = castLib(1).selection"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the selection of castLib 1 to x",
+          "dot": "the selection of castLib 1 = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "castLib(1).selection = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to castLib(1).selection",
+          "dot": "x = castLib(1).selection",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the selection of castLib 1"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set castLib(1).selection to x",
+          "dot": "castLib(1).selection = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the selection of castLib 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "sizeState",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to window(\"abc\").sizeState",
+          "dot": "x = window(\"abc\").sizeState",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the sizeState of window \"abc\""
+        }
+      ]
+    },
+    {
+      "name": "soundMixMedia",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the soundMixMedia",
+          "dot": "x = the soundMixMedia",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the soundMixMedia to x",
+          "dot": "the soundMixMedia = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _sound.soundMixMedia",
+          "dot": "x = _sound.soundMixMedia",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _sound.soundMixMedia to x",
+          "dot": "_sound.soundMixMedia = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "soundObjectList",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.soundObjectList",
+          "dot": "x = x.soundObjectList",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the soundObjectList of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.soundObjectList to x",
+          "dot": "x.soundObjectList = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the soundObjectList of x to x"
+        }
+      ]
+    },
+    {
+      "name": "sourceRect",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the sourceRect of window \"abc\"",
+          "dot": "x = the sourceRect of window \"abc\"",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "x = window(\"abc\").sourceRect"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to window \"abc\".sourceRect",
+          "dot": "x = window \"abc\".sourceRect",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to the sourceRect of window \"abc\"",
+          "canonical_dot": "x = window(\"abc\").sourceRect"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to window(\"abc\").sourceRect",
+          "dot": "x = window(\"abc\").sourceRect",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the sourceRect of window \"abc\""
+        }
+      ]
+    },
+    {
+      "name": "sprite",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to channel(1).sprite",
+          "dot": "x = channel(1).sprite",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the sprite of channel(1)"
+        }
+      ]
+    },
+    {
+      "name": "startTime (sound)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sound(1).startTime",
+          "dot": "x = sound(1).startTime",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the startTime of sound(1)"
+        }
+      ]
+    },
+    {
+      "name": "startTime (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.startTime",
+          "dot": "x = x.startTime",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the startTime of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.startTime to x",
+          "dot": "x.startTime = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the startTime of x to x"
+        }
+      ]
+    },
+    {
+      "name": "startTimeList",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).startTimeList",
+          "dot": "x = sprite(1).startTimeList",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the startTimeList of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the startTimeList of sprite(1) to x",
+          "dot": "sprite(1).startTimeList = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "status (audio)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.status",
+          "dot": "x = x.status",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the status of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.status to x",
+          "dot": "x.status = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the status of x to x"
+        }
+      ]
+    },
+    {
+      "name": "status (sound)",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.status",
+          "dot": "x = x.status",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the status of x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the status of x",
+          "dot": "x = the status of x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_dot": "x = x.status"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to sound(1).status",
+          "dot": "x = sound(1).status",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the status of sound(1)"
+        }
+      ]
+    },
+    {
+      "name": "status (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.status",
+          "dot": "x = x.status",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the status of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.status to x",
+          "dot": "x.status = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the status of x to x"
+        }
+      ]
+    },
+    {
+      "name": "stopTimeList",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).stopTimeList",
+          "dot": "x = sprite(1).stopTimeList",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the stopTimeList of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the stopTimeList of sprite(1) to x",
+          "dot": "sprite(1).stopTimeList = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "subPicture",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).subPicture",
+          "dot": "x = sprite(1).subPicture",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the subPicture of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the subPicture of sprite(1) to x",
+          "dot": "sprite(1).subPicture = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "subPictureCount",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).subPictureCount",
+          "dot": "x = sprite(1).subPictureCount",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the subPictureCount of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "target",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.target",
+          "dot": "x = x.target",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the target of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.target to x",
+          "dot": "x.target = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the target of x to x"
+        }
+      ]
+    },
+    {
+      "name": "time",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.time",
+          "dot": "x = x.time",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the time of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.time to x",
+          "dot": "x.time = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the time of x to x"
+        }
+      ]
+    },
+    {
+      "name": "title (dvd)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).title",
+          "dot": "x = sprite(1).title",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the title of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the title of sprite(1) to x",
+          "dot": "sprite(1).title = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "title (window)",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "D8 prints window (whichWindow.title), with the parenthesis closed in the wrong place",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the title of window \"abc\"",
+          "dot": "x = the title of window \"abc\"",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "x = window(\"abc\").title"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the title of window \"abc\" to x",
+          "dot": "the title of window \"abc\" = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "window(\"abc\").title = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to window \"abc\".title",
+          "dot": "x = window \"abc\".title",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to the title of window \"abc\"",
+          "canonical_dot": "x = window(\"abc\").title"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to window(\"abc\").title",
+          "dot": "x = window(\"abc\").title",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the title of window \"abc\""
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set window(\"abc\").title to x",
+          "dot": "window(\"abc\").title = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the title of window \"abc\" to x"
+        }
+      ]
+    },
+    {
+      "name": "titlebarOptions",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to window(\"abc\").titlebarOptions",
+          "dot": "x = window(\"abc\").titlebarOptions",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the titlebarOptions of window \"abc\""
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set window(\"abc\").titlebarOptions to x",
+          "dot": "window(\"abc\").titlebarOptions = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the titlebarOptions of window \"abc\" to x"
+        }
+      ]
+    },
+    {
+      "name": "titleCount",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).titleCount",
+          "dot": "x = sprite(1).titleCount",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the titleCount of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "titleVisible",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "D8 prints window (whichWindow.titleVisible), with the parenthesis closed in the wrong place",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the titleVisible of window \"abc\"",
+          "dot": "x = the titleVisible of window \"abc\"",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "x = window(\"abc\").titleVisible"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the titleVisible of window \"abc\" to x",
+          "dot": "the titleVisible of window \"abc\" = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "window(\"abc\").titleVisible = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to window \"abc\".titleVisible",
+          "dot": "x = window \"abc\".titleVisible",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to the titleVisible of window \"abc\"",
+          "canonical_dot": "x = window(\"abc\").titleVisible"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to window(\"abc\").titleVisible",
+          "dot": "x = window(\"abc\").titleVisible",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the titleVisible of window \"abc\""
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set window(\"abc\").titleVisible to x",
+          "dot": "window(\"abc\").titleVisible = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the titleVisible of window \"abc\" to x"
+        }
+      ]
+    },
+    {
+      "name": "toChannels (mixer)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "note": "D11.5 prints toChannels only in the panMatrix (Mixer) entry",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.toChannels",
+          "dot": "x = x.toChannels",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the toChannels of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.toChannels to x",
+          "dot": "x.toChannels = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the toChannels of x to x"
+        }
+      ]
+    },
+    {
+      "name": "toChannels (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "note": "D11.5 prints toChannels only in the panMatrix (Sound Object) entry",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.toChannels",
+          "dot": "x = x.toChannels",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the toChannels of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.toChannels to x",
+          "dot": "x.toChannels = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the toChannels of x to x"
+        }
+      ]
+    },
+    {
+      "name": "type",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to window(\"abc\").type",
+          "dot": "x = window(\"abc\").type",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the type of window \"abc\""
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set window(\"abc\").type to x",
+          "dot": "window(\"abc\").type = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the type of window \"abc\" to x"
+        }
+      ]
+    },
+    {
+      "name": "useMatrix (mixer)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "note": "D11.5 prints useMatrix only in the panMatrix (Mixer) entry",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.useMatrix",
+          "dot": "x = x.useMatrix",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the useMatrix of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.useMatrix to x",
+          "dot": "x.useMatrix = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the useMatrix of x to x"
+        }
+      ]
+    },
+    {
+      "name": "useMatrix (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "note": "D11.5 prints useMatrix only in the panMatrix (Sound Object) entry",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.useMatrix",
+          "dot": "x = x.useMatrix",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the useMatrix of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.useMatrix to x",
+          "dot": "x.useMatrix = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the useMatrix of x to x"
+        }
+      ]
+    },
+    {
+      "name": "video (andWindowsMedia)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to member(1).video",
+          "dot": "x = member(1).video",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the video of member 1"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set member(1).video to x",
+          "dot": "member(1).video = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the video of member 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "video (realmedia)",
+      "kind": "property",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).video",
+          "dot": "x = sprite(1).video",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the video of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the video of sprite(1) to x",
+          "dot": "sprite(1).video = x",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to member(1).video",
+          "dot": "x = member(1).video",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the video of member 1"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set member(1).video to x",
+          "dot": "member(1).video = x",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the video of member 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "videoFormat",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).videoFormat",
+          "dot": "x = sprite(1).videoFormat",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the videoFormat of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "visible",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the visible of window \"abc\"",
+          "dot": "x = the visible of window \"abc\"",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "x = window(\"abc\").visible"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the visible of window \"abc\" to x",
+          "dot": "the visible of window \"abc\" = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "window(\"abc\").visible = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to window \"abc\".visible",
+          "dot": "x = window \"abc\".visible",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to the visible of window \"abc\"",
+          "canonical_dot": "x = window(\"abc\").visible"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to window(\"abc\").visible",
+          "dot": "x = window(\"abc\").visible",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the visible of window \"abc\""
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set window(\"abc\").visible to x",
+          "dot": "window(\"abc\").visible = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the visible of window \"abc\" to x"
+        }
+      ]
+    },
+    {
+      "name": "volume (dvd)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).volume",
+          "dot": "x = sprite(1).volume",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the volume of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the volume of sprite(1) to x",
+          "dot": "sprite(1).volume = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "volume (mixer)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.volume",
+          "dot": "x = x.volume",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the volume of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.volume to x",
+          "dot": "x.volume = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the volume of x to x"
+        }
+      ]
+    },
+    {
+      "name": "volume (sound)",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the volume of sound 1",
+          "dot": "x = the volume of sound 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the volume of sound 1 to x",
+          "dot": "the volume of sound 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sound(1).volume",
+          "dot": "x = sound(1).volume",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the volume of sound(1) to x",
+          "dot": "sound(1).volume = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the volume of sound 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "volume (soundObject)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.volume",
+          "dot": "x = x.volume",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the volume of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.volume to x",
+          "dot": "x.volume = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the volume of x to x"
+        }
+      ]
+    },
+    {
+      "name": "windowBehind",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to window(\"abc\").windowBehind",
+          "dot": "x = window(\"abc\").windowBehind",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the windowBehind of window \"abc\""
+        }
+      ]
+    },
+    {
+      "name": "windowInFront",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to window(\"abc\").windowInFront",
+          "dot": "x = window(\"abc\").windowInFront",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the windowInFront of window \"abc\""
+        }
+      ]
+    },
+    {
+      "name": "windowType",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the windowType of window \"abc\"",
+          "dot": "x = the windowType of window \"abc\"",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d10": "set x to the windowtype of window \"abc\""
+          },
+          "canonical_dot": {
+            "d7": "x = window(\"abc\").windowType",
+            "d10": "x = window(\"abc\").windowtype"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the windowType of window \"abc\" to x",
+          "dot": "the windowType of window \"abc\" = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d10": "set the windowtype of window \"abc\" to x"
+          },
+          "canonical_dot": {
+            "d7": "window(\"abc\").windowType = x",
+            "d10": "window(\"abc\").windowtype = x"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to window \"abc\".windowType",
+          "dot": "x = window \"abc\".windowType",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to the windowType of window \"abc\"",
+          "canonical_dot": "x = window(\"abc\").windowType"
+        }
+      ]
+    }
+  ]
+}

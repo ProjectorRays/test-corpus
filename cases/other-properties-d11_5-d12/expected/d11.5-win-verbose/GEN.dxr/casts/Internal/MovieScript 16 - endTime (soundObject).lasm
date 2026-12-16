@@ -1,0 +1,9 @@
+on test16
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 35 ........................... <the endTime of x>
+  [  4] setlocal 0 .............................. set x to the endTime of x
+  [  6] getlocal 0 .............................. <x>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 35 ........................... set the endTime of x to x
+  [ 12] ret
+end

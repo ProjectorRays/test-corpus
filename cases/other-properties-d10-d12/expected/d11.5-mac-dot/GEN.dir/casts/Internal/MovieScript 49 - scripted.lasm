@@ -1,0 +1,8 @@
+on test49
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 77 .............................. <channel(1)>
+  [  6] getobjprop 100 .......................... <channel(1).scripted>
+  [  8] setlocal 0 .............................. x = channel(1).scripted
+  [ 10] ret
+end

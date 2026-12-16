@@ -1,0 +1,9 @@
+on test1
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 1 ............................ <the bytesRemaining of x>
+  [  4] setlocal 0 .............................. set x to the bytesRemaining of x
+  [  6] getlocal 0 .............................. <x>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 1 ............................ set the bytesRemaining of x to x
+  [ 12] ret
+end

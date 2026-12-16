@@ -1,0 +1,13 @@
+on test63
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 7 ............................... <window("abc")>
+  [  6] getobjprop 128 .......................... <window("abc").titlebarOptions>
+  [  8] setlocal 0 .............................. x = window("abc").titlebarOptions
+  [ 10] pushcons 0 .............................. <"abc">
+  [ 12] pusharglist 1 ........................... <"abc">
+  [ 14] extcall 7 ............................... <window("abc")>
+  [ 16] getlocal 0 .............................. <x>
+  [ 18] setobjprop 128 .......................... window("abc").titlebarOptions = x
+  [ 20] ret
+end

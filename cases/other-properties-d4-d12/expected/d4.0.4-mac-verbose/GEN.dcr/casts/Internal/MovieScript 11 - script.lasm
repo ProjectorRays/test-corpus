@@ -1,0 +1,8 @@
+on test11
+  [  0] pushint8 5 .............................. <5>
+  [  2] pushint8 6 .............................. <6>
+  [  4] pushint8 4 .............................. <4>
+  [  6] get 3 ................................... <the script of menuItem 5 of menu 6>
+  [  8] setlocal 0 .............................. set x to the script of menuItem 5 of menu 6
+  [ 10] ret
+end

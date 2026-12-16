@@ -1,0 +1,11 @@
+on test15
+  [  0] pushsymb 32 ............................. <#abc>
+  [  2] pushsymb 33 ............................. <#enabled>
+  [  4] pushint8 1 .............................. <1>
+  [  6] pusharglist 2 ........................... <[#enabled: 1]>
+  [  8] pushproplist ............................ <[#enabled: 1]>
+  [  9] pusharglist 2 ........................... <#abc, [#enabled: 1]>
+  [ 11] extcall 31 .............................. <audioFilter(#abc, [#enabled: 1])>
+  [ 13] setlocal 0 .............................. x = audioFilter(#abc, [#enabled: 1])
+  [ 15] ret
+end

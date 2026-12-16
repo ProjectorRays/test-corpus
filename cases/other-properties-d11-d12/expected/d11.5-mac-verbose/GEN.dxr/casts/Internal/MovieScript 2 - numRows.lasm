@@ -1,0 +1,9 @@
+on test2
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 4 ............................ <the numRows of x>
+  [  4] setlocal 0 .............................. set x to the numRows of x
+  [  6] getlocal 0 .............................. <x>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 4 ............................ set the numRows of x to x
+  [ 12] ret
+end

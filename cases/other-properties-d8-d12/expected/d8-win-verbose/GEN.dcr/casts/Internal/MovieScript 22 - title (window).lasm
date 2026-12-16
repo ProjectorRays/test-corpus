@@ -1,0 +1,13 @@
+on test22
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 10 .............................. <window "abc">
+  [  6] getobjprop 37 ........................... <the title of window "abc">
+  [  9] setlocal 0 .............................. set x to the title of window "abc"
+  [ 11] pushcons 8 .............................. <"abc">
+  [ 13] pusharglist 1 ........................... <"abc">
+  [ 15] extcall 10 .............................. <window "abc">
+  [ 17] getlocal 0 .............................. <x>
+  [ 19] setobjprop 37 ........................... set the title of window "abc" to x
+  [ 22] ret
+end

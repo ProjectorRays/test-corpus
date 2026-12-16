@@ -1,0 +1,13 @@
+on test29
+  [  0] pushint8 1 .............................. <1>
+  [  3] pusharglist 1 ........................... <1>
+  [  5] extcall 43 .............................. <castLib 1>
+  [  8] getobjprop 15 ........................... <the name of castLib 1>
+  [ 10] setlocal 0 .............................. set x to the name of castLib 1
+  [ 12] pushint8 1 .............................. <1>
+  [ 15] pusharglist 1 ........................... <1>
+  [ 17] extcall 43 .............................. <castLib 1>
+  [ 20] getlocal 0 .............................. <x>
+  [ 22] setobjprop 15 ........................... set the name of castLib 1 to x
+  [ 24] ret
+end

@@ -1,0 +1,3 @@
+on test8
+  x = the number of menuItems of menu 5
+end

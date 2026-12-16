@@ -1,0 +1,9 @@
+on test28
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 56 ........................... <the Mixer of x>
+  [  4] setlocal 0 .............................. set x to the Mixer of x
+  [  6] getlocal 0 .............................. <x>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 56 ........................... set the Mixer of x to x
+  [ 12] ret
+end

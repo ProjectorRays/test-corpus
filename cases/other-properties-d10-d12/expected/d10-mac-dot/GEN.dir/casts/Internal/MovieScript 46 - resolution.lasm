@@ -1,0 +1,8 @@
+on test46
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 1 ............................... <sprite(1)>
+  [  6] getobjprop 93 ........................... <sprite(1).resolution>
+  [  8] setlocal 0 .............................. x = sprite(1).resolution
+  [ 10] ret
+end

@@ -1,0 +1,15 @@
+on test2
+  [  0] getlocal 0 .............................. <x>
+  [  2] pushsymb 6 .............................. <#attributeValue>
+  [  4] pushint8 5 .............................. <5>
+  [  6] pusharglist 3 ........................... <x, #attributeValue, 5>
+  [  8] objcall 2 ............................... <x.attributeValue[5]>
+  [ 10] setlocal 0 .............................. set x to x.attributeValue[5]
+  [ 12] getlocal 0 .............................. <x>
+  [ 14] pushsymb 6 .............................. <#attributeValue>
+  [ 16] pushint8 5 .............................. <5>
+  [ 18] getlocal 0 .............................. <x>
+  [ 20] pusharglistnoret 4 ...................... <x, #attributeValue, 5, x>
+  [ 22] objcall 3 ............................... set x.attributeValue[5] to x
+  [ 24] ret
+end

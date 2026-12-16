@@ -1,0 +1,9 @@
+on test25
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 51 ........................... <x.loopStartTime>
+  [  4] setlocal 0 .............................. x = x.loopStartTime
+  [  6] getlocal 0 .............................. <x>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 51 ........................... x.loopStartTime = x
+  [ 12] ret
+end

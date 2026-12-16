@@ -1,0 +1,14 @@
+on test9
+  [  0] getmovieprop 4 .......................... <the stage>
+  [  2] getobjprop 5 ............................ <(the stage).picture>
+  [  4] setlocal 0 .............................. x = (the stage).picture
+  [  6] getmovieprop 4 .......................... <the stage>
+  [  8] getobjprop 5 ............................ <(the stage).picture>
+  [ 10] setlocal 0 .............................. x = (the stage).picture
+  [ 12] pushcons 0 .............................. <"abc">
+  [ 14] pusharglist 1 ........................... <"abc">
+  [ 16] extcall 6 ............................... <window("abc")>
+  [ 18] getobjprop 5 ............................ <window("abc").picture>
+  [ 20] setlocal 0 .............................. x = window("abc").picture
+  [ 22] ret
+end

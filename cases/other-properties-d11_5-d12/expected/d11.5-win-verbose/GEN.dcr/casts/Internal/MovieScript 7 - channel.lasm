@@ -1,0 +1,9 @@
+on test7
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 16 ........................... <the channel of x>
+  [  4] setlocal 0 .............................. set x to the channel of x
+  [  6] getlocal 0 .............................. <x>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 16 ........................... set the channel of x to x
+  [ 12] ret
+end

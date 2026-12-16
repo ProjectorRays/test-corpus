@@ -1,0 +1,9 @@
+on test35
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 68 ........................... <the percentStreamed of x>
+  [  4] setlocal 0 .............................. set x to the percentStreamed of x
+  [  6] getlocal 0 .............................. <x>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 68 ........................... set the percentStreamed of x to x
+  [ 12] ret
+end

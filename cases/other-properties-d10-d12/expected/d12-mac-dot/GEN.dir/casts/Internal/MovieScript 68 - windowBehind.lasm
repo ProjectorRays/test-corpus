@@ -1,0 +1,8 @@
+on test68
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 7 ............................... <window("abc")>
+  [  6] getobjprop 138 .......................... <window("abc").windowBehind>
+  [  8] setlocal 0 .............................. x = window("abc").windowBehind
+  [ 10] ret
+end

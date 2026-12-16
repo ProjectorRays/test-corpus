@@ -1,0 +1,8 @@
+on test3
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 1 ............................... <window "abc">
+  [  6] getobjprop 7 ............................ <the modal of window "abc">
+  [  8] setlocal 0 .............................. set x to the modal of window "abc"
+  [ 10] ret
+end

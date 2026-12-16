@@ -1,0 +1,6 @@
+on test9
+  [  0] pushint8 3 .............................. <3>
+  [  3] get 8 ................................... <the number of menus>
+  [  5] setlocal 0 .............................. set x to the number of menus
+  [  7] ret
+end

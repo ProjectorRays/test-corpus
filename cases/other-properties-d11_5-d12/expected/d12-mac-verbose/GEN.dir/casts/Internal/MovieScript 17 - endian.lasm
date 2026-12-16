@@ -1,0 +1,9 @@
+on test17
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 37 ........................... <the endian of x>
+  [  4] setlocal 0 .............................. set x to the endian of x
+  [  6] getlocal 0 .............................. <x>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 37 ........................... set the endian of x to x
+  [ 12] ret
+end

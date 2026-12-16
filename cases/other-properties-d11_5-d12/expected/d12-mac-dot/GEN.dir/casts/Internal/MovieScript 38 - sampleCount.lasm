@@ -1,0 +1,9 @@
+on test38
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 74 ........................... <x.sampleCount>
+  [  4] setlocal 0 .............................. x = x.sampleCount
+  [  6] getlocal 0 .............................. <x>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 74 ........................... x.sampleCount = x
+  [ 12] ret
+end

@@ -1,0 +1,8 @@
+on test36
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 7 ............................... <window("abc")>
+  [  6] getobjprop 75 ........................... <window("abc").movie>
+  [  8] setlocal 0 .............................. x = window("abc").movie
+  [ 10] ret
+end

@@ -1,0 +1,8 @@
+on test12
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 3 ............................... <window "abc">
+  [  6] getobjprop 18 ........................... <the sourceRect of window "abc">
+  [  8] setlocal 0 .............................. set x to the sourceRect of window "abc"
+  [ 10] ret
+end
