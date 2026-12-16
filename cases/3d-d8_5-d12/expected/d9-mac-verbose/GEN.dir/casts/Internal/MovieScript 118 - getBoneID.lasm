@@ -1,0 +1,11 @@
+on test118
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] getchainedprop 37 ....................... <the modelResource of member 1>
+  [  8] pushcons 0 .............................. <"abc">
+  [ 10] pusharglist 2 ........................... <the modelResource of member 1, "abc">
+  [ 12] objcall 283 ............................. <(the modelResource of member 1).getBoneId("abc")>
+  [ 15] setlocal 0 .............................. set x to (the modelResource of member 1).getBoneId("abc")
+  [ 17] ret
+end

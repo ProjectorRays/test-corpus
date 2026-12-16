@@ -1,0 +1,60 @@
+on test139
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member(1), 5>
+  [ 10] objcall 5 ............................... <member(1).model(5)>
+  [ 12] getchainedprop 60 ....................... <member(1).model(5).transform>
+  [ 14] pusharglistnoret 1 ...................... <member(1).model(5).transform>
+  [ 16] objcall 323 ............................. member(1).model(5).transform.invert()
+  [ 19] pushint8 1 .............................. <1>
+  [ 21] pusharglist 1 ........................... <1>
+  [ 23] extcall 4 ............................... <member(1)>
+  [ 25] pushint8 5 .............................. <5>
+  [ 27] pusharglist 2 ........................... <member(1), 5>
+  [ 29] objcall 28 .............................. <member(1).group(5)>
+  [ 31] getchainedprop 60 ....................... <member(1).group(5).transform>
+  [ 33] pusharglistnoret 1 ...................... <member(1).group(5).transform>
+  [ 35] objcall 323 ............................. member(1).group(5).transform.invert()
+  [ 38] pushint8 1 .............................. <1>
+  [ 40] pusharglist 1 ........................... <1>
+  [ 42] extcall 4 ............................... <member(1)>
+  [ 44] pushint8 5 .............................. <5>
+  [ 46] pusharglist 2 ........................... <member(1), 5>
+  [ 48] objcall 13 .............................. <member(1).camera(5)>
+  [ 50] getchainedprop 60 ....................... <member(1).camera(5).transform>
+  [ 52] pusharglistnoret 1 ...................... <member(1).camera(5).transform>
+  [ 54] objcall 323 ............................. member(1).camera(5).transform.invert()
+  [ 57] pushint8 1 .............................. <1>
+  [ 59] pusharglist 1 ........................... <1>
+  [ 61] extcall 12 .............................. <sprite(1)>
+  [ 63] pushint8 5 .............................. <5>
+  [ 65] pusharglist 2 ........................... <sprite(1), 5>
+  [ 67] objcall 13 .............................. <sprite(1).camera(5)>
+  [ 69] getchainedprop 60 ....................... <sprite(1).camera(5).transform>
+  [ 71] pusharglistnoret 1 ...................... <sprite(1).camera(5).transform>
+  [ 73] objcall 323 ............................. sprite(1).camera(5).transform.invert()
+  [ 76] pushint8 1 .............................. <1>
+  [ 78] pusharglist 1 ........................... <1>
+  [ 80] extcall 12 .............................. <sprite(1)>
+  [ 82] getchainedprop 13 ....................... <sprite(1).camera>
+  [ 84] getchainedprop 60 ....................... <sprite(1).camera.transform>
+  [ 86] pusharglistnoret 1 ...................... <sprite(1).camera.transform>
+  [ 88] objcall 323 ............................. sprite(1).camera.transform.invert()
+  [ 91] pushint8 1 .............................. <1>
+  [ 93] pusharglist 1 ........................... <1>
+  [ 95] extcall 4 ............................... <member(1)>
+  [ 97] pushint8 5 .............................. <5>
+  [ 99] pusharglist 2 ........................... <member(1), 5>
+  [101] objcall 29 .............................. <member(1).light(5)>
+  [103] getchainedprop 60 ....................... <member(1).light(5).transform>
+  [105] pusharglistnoret 1 ...................... <member(1).light(5).transform>
+  [107] objcall 323 ............................. member(1).light(5).transform.invert()
+  [110] pushint8 1 .............................. <1>
+  [112] setlocal 0 .............................. x = 1
+  [114] getlocal 0 .............................. <x>
+  [116] pusharglistnoret 1 ...................... <x>
+  [118] objcall 323 ............................. x.invert()
+  [121] ret
+end

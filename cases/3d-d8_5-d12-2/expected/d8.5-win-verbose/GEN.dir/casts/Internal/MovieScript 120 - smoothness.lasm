@@ -1,0 +1,29 @@
+on test120
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 7 ............................... <member 1>
+  [  6] getobjprop 260 .......................... <the smoothness of member 1>
+  [  9] setlocal 0 .............................. set x to the smoothness of member 1
+  [ 11] pushint8 1 .............................. <1>
+  [ 13] pusharglist 1 ........................... <1>
+  [ 15] extcall 7 ............................... <member 1>
+  [ 17] getlocal 0 .............................. <x>
+  [ 19] setobjprop 260 .......................... set the smoothness of member 1 to x
+  [ 22] pushint8 1 .............................. <1>
+  [ 24] pusharglist 1 ........................... <1>
+  [ 26] extcall 7 ............................... <member 1>
+  [ 28] pushint8 5 .............................. <5>
+  [ 30] pusharglist 2 ........................... <member 1, 5>
+  [ 32] objcall 18 .............................. <(member 1).modelResource(5)>
+  [ 34] getobjprop 260 .......................... <the smoothness of (member 1).modelResource(5)>
+  [ 37] setlocal 0 .............................. set x to the smoothness of (member 1).modelResource(5)
+  [ 39] pushint8 1 .............................. <1>
+  [ 41] pusharglist 1 ........................... <1>
+  [ 43] extcall 7 ............................... <member 1>
+  [ 45] pushint8 5 .............................. <5>
+  [ 47] pusharglist 2 ........................... <member 1, 5>
+  [ 49] objcall 18 .............................. <(member 1).modelResource(5)>
+  [ 51] getlocal 0 .............................. <x>
+  [ 53] setobjprop 260 .......................... set the smoothness of (member 1).modelResource(5) to x
+  [ 56] ret
+end

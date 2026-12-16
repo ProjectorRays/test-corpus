@@ -1,0 +1,77 @@
+on test29
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member(1)>
+  [  6] pushcons 0 .............................. <"abc">
+  [  8] pusharglist 2 ........................... <member(1), "abc">
+  [ 10] objcall 15 .............................. <member(1).shader("abc")>
+  [ 12] getobjprop 70 ........................... <member(1).shader("abc").wrapTransform>
+  [ 14] setlocal 0 .............................. x = member(1).shader("abc").wrapTransform
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] pusharglist 1 ........................... <1>
+  [ 20] extcall 4 ............................... <member(1)>
+  [ 22] pushcons 0 .............................. <"abc">
+  [ 24] pusharglist 2 ........................... <member(1), "abc">
+  [ 26] objcall 15 .............................. <member(1).shader("abc")>
+  [ 28] getlocal 0 .............................. <x>
+  [ 30] setobjprop 70 ........................... member(1).shader("abc").wrapTransform = x
+  [ 32] pushint8 1 .............................. <1>
+  [ 34] pusharglist 1 ........................... <1>
+  [ 36] extcall 4 ............................... <member(1)>
+  [ 38] pushsymb 15 ............................. <#shader>
+  [ 40] pushint8 5 .............................. <5>
+  [ 42] pusharglist 3 ........................... <member(1), #shader, 5>
+  [ 44] objcall 10 .............................. <member(1).shader[5]>
+  [ 46] getobjprop 70 ........................... <member(1).shader[5].wrapTransform>
+  [ 48] setlocal 0 .............................. x = member(1).shader[5].wrapTransform
+  [ 50] pushint8 1 .............................. <1>
+  [ 52] pusharglist 1 ........................... <1>
+  [ 54] extcall 4 ............................... <member(1)>
+  [ 56] pushsymb 15 ............................. <#shader>
+  [ 58] pushint8 5 .............................. <5>
+  [ 60] pusharglist 3 ........................... <member(1), #shader, 5>
+  [ 62] objcall 10 .............................. <member(1).shader[5]>
+  [ 64] getlocal 0 .............................. <x>
+  [ 66] setobjprop 70 ........................... member(1).shader[5].wrapTransform = x
+  [ 68] pushint8 1 .............................. <1>
+  [ 70] pusharglist 1 ........................... <1>
+  [ 72] extcall 4 ............................... <member(1)>
+  [ 74] pushsymb 7 .............................. <#model>
+  [ 76] pushcons 0 .............................. <"abc">
+  [ 78] pusharglist 3 ........................... <member(1), #model, "abc">
+  [ 80] objcall 10 .............................. <member(1).model["abc"]>
+  [ 82] getchainedprop 15 ....................... <member(1).model["abc"].shader>
+  [ 84] getobjprop 70 ........................... <member(1).model["abc"].shader.wrapTransform>
+  [ 86] setlocal 0 .............................. x = member(1).model["abc"].shader.wrapTransform
+  [ 88] pushint8 1 .............................. <1>
+  [ 90] pusharglist 1 ........................... <1>
+  [ 92] extcall 4 ............................... <member(1)>
+  [ 94] pushsymb 7 .............................. <#model>
+  [ 96] pushcons 0 .............................. <"abc">
+  [ 98] pusharglist 3 ........................... <member(1), #model, "abc">
+  [100] objcall 10 .............................. <member(1).model["abc"]>
+  [102] getchainedprop 15 ....................... <member(1).model["abc"].shader>
+  [104] getlocal 0 .............................. <x>
+  [106] setobjprop 70 ........................... member(1).model["abc"].shader.wrapTransform = x
+  [108] pushint8 1 .............................. <1>
+  [110] pusharglist 1 ........................... <1>
+  [112] extcall 4 ............................... <member(1)>
+  [114] getchainedprop 7 ........................ <member(1).model>
+  [116] pushsymb 17 ............................. <#shaderList>
+  [118] pushint8 5 .............................. <5>
+  [120] pusharglist 3 ........................... <member(1).model, #shaderList, 5>
+  [122] objcall 10 .............................. <member(1).model.shaderList[5]>
+  [124] getobjprop 70 ........................... <member(1).model.shaderList[5].wrapTransform>
+  [126] setlocal 0 .............................. x = member(1).model.shaderList[5].wrapTransform
+  [128] pushint8 1 .............................. <1>
+  [130] pusharglist 1 ........................... <1>
+  [132] extcall 4 ............................... <member(1)>
+  [134] getchainedprop 7 ........................ <member(1).model>
+  [136] pushsymb 17 ............................. <#shaderList>
+  [138] pushint8 5 .............................. <5>
+  [140] pusharglist 3 ........................... <member(1).model, #shaderList, 5>
+  [142] objcall 10 .............................. <member(1).model.shaderList[5]>
+  [144] getlocal 0 .............................. <x>
+  [146] setobjprop 70 ........................... member(1).model.shaderList[5].wrapTransform = x
+  [148] ret
+end

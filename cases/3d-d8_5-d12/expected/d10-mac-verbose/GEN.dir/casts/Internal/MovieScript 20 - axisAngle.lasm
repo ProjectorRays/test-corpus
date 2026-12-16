@@ -1,0 +1,81 @@
+on test20
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 5 ............................... <(member 1).model(5)>
+  [ 12] getchainedprop 60 ....................... <the transform of (member 1).model(5)>
+  [ 14] getobjprop 61 ........................... <the axisAngle of the transform of (member 1).model(5)>
+  [ 16] setlocal 0 .............................. set x to the axisAngle of the transform of (member 1).model(5)
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pusharglist 1 ........................... <1>
+  [ 22] extcall 4 ............................... <member 1>
+  [ 24] pushint8 5 .............................. <5>
+  [ 26] pusharglist 2 ........................... <member 1, 5>
+  [ 28] objcall 5 ............................... <(member 1).model(5)>
+  [ 30] getchainedprop 60 ....................... <the transform of (member 1).model(5)>
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] setobjprop 61 ........................... set the axisAngle of the transform of (member 1).model(5) to x
+  [ 36] pushint8 1 .............................. <1>
+  [ 38] pusharglist 1 ........................... <1>
+  [ 40] extcall 4 ............................... <member 1>
+  [ 42] pushint8 5 .............................. <5>
+  [ 44] pusharglist 2 ........................... <member 1, 5>
+  [ 46] objcall 13 .............................. <(member 1).camera(5)>
+  [ 48] getchainedprop 60 ....................... <the transform of (member 1).camera(5)>
+  [ 50] getobjprop 61 ........................... <the axisAngle of the transform of (member 1).camera(5)>
+  [ 52] setlocal 0 .............................. set x to the axisAngle of the transform of (member 1).camera(5)
+  [ 54] pushint8 1 .............................. <1>
+  [ 56] pusharglist 1 ........................... <1>
+  [ 58] extcall 4 ............................... <member 1>
+  [ 60] pushint8 5 .............................. <5>
+  [ 62] pusharglist 2 ........................... <member 1, 5>
+  [ 64] objcall 13 .............................. <(member 1).camera(5)>
+  [ 66] getchainedprop 60 ....................... <the transform of (member 1).camera(5)>
+  [ 68] getlocal 0 .............................. <x>
+  [ 70] setobjprop 61 ........................... set the axisAngle of the transform of (member 1).camera(5) to x
+  [ 72] pushint8 1 .............................. <1>
+  [ 74] pusharglist 1 ........................... <1>
+  [ 76] extcall 4 ............................... <member 1>
+  [ 78] pushint8 5 .............................. <5>
+  [ 80] pusharglist 2 ........................... <member 1, 5>
+  [ 82] objcall 29 .............................. <(member 1).light(5)>
+  [ 84] getchainedprop 60 ....................... <the transform of (member 1).light(5)>
+  [ 86] getobjprop 61 ........................... <the axisAngle of the transform of (member 1).light(5)>
+  [ 88] setlocal 0 .............................. set x to the axisAngle of the transform of (member 1).light(5)
+  [ 90] pushint8 1 .............................. <1>
+  [ 92] pusharglist 1 ........................... <1>
+  [ 94] extcall 4 ............................... <member 1>
+  [ 96] pushint8 5 .............................. <5>
+  [ 98] pusharglist 2 ........................... <member 1, 5>
+  [100] objcall 29 .............................. <(member 1).light(5)>
+  [102] getchainedprop 60 ....................... <the transform of (member 1).light(5)>
+  [104] getlocal 0 .............................. <x>
+  [106] setobjprop 61 ........................... set the axisAngle of the transform of (member 1).light(5) to x
+  [108] pushint8 1 .............................. <1>
+  [110] pusharglist 1 ........................... <1>
+  [112] extcall 4 ............................... <member 1>
+  [114] pushint8 5 .............................. <5>
+  [116] pusharglist 2 ........................... <member 1, 5>
+  [118] objcall 28 .............................. <(member 1).group(5)>
+  [120] getchainedprop 60 ....................... <the transform of (member 1).group(5)>
+  [122] getobjprop 61 ........................... <the axisAngle of the transform of (member 1).group(5)>
+  [124] setlocal 0 .............................. set x to the axisAngle of the transform of (member 1).group(5)
+  [126] pushint8 1 .............................. <1>
+  [128] pusharglist 1 ........................... <1>
+  [130] extcall 4 ............................... <member 1>
+  [132] pushint8 5 .............................. <5>
+  [134] pusharglist 2 ........................... <member 1, 5>
+  [136] objcall 28 .............................. <(member 1).group(5)>
+  [138] getchainedprop 60 ....................... <the transform of (member 1).group(5)>
+  [140] getlocal 0 .............................. <x>
+  [142] setobjprop 61 ........................... set the axisAngle of the transform of (member 1).group(5) to x
+  [144] getlocal 0 .............................. <x>
+  [146] getobjprop 61 ........................... <the axisAngle of x>
+  [148] setlocal 0 .............................. set x to the axisAngle of x
+  [150] getlocal 0 .............................. <x>
+  [152] getlocal 0 .............................. <x>
+  [154] setobjprop 61 ........................... set the axisAngle of x to x
+  [156] ret
+end

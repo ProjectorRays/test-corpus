@@ -1,0 +1,39 @@
+on test63
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member(1), 5>
+  [ 10] objcall 37 .............................. <member(1).modelResource(5)>
+  [ 12] getchainedprop 161 ...................... <member(1).modelResource(5).colorRange>
+  [ 14] getobjprop 95 ........................... <member(1).modelResource(5).colorRange.start>
+  [ 16] setlocal 0 .............................. x = member(1).modelResource(5).colorRange.start
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pusharglist 1 ........................... <1>
+  [ 22] extcall 4 ............................... <member(1)>
+  [ 24] pushint8 5 .............................. <5>
+  [ 26] pusharglist 2 ........................... <member(1), 5>
+  [ 28] objcall 37 .............................. <member(1).modelResource(5)>
+  [ 30] getchainedprop 161 ...................... <member(1).modelResource(5).colorRange>
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] setobjprop 95 ........................... member(1).modelResource(5).colorRange.start = x
+  [ 36] pushint8 1 .............................. <1>
+  [ 38] pusharglist 1 ........................... <1>
+  [ 40] extcall 4 ............................... <member(1)>
+  [ 42] pushint8 5 .............................. <5>
+  [ 44] pusharglist 2 ........................... <member(1), 5>
+  [ 46] objcall 37 .............................. <member(1).modelResource(5)>
+  [ 48] getchainedprop 161 ...................... <member(1).modelResource(5).colorRange>
+  [ 50] getobjprop 96 ........................... <member(1).modelResource(5).colorRange.end>
+  [ 52] setlocal 0 .............................. x = member(1).modelResource(5).colorRange.end
+  [ 54] pushint8 1 .............................. <1>
+  [ 56] pusharglist 1 ........................... <1>
+  [ 58] extcall 4 ............................... <member(1)>
+  [ 60] pushint8 5 .............................. <5>
+  [ 62] pusharglist 2 ........................... <member(1), 5>
+  [ 64] objcall 37 .............................. <member(1).modelResource(5)>
+  [ 66] getchainedprop 161 ...................... <member(1).modelResource(5).colorRange>
+  [ 68] getlocal 0 .............................. <x>
+  [ 70] setobjprop 96 ........................... member(1).modelResource(5).colorRange.end = x
+  [ 72] ret
+end

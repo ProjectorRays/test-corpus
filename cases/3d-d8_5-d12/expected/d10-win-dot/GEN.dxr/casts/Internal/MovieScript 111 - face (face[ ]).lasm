@@ -1,0 +1,19 @@
+on test111
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member(1), 5>
+  [ 10] objcall 5 ............................... <member(1).model(5)>
+  [ 12] getchainedprop 6 ........................ <member(1).model(5).meshDeform>
+  [ 14] pushsymb 7 .............................. <#mesh>
+  [ 16] pushint8 6 .............................. <6>
+  [ 18] pusharglist 3 ........................... <member(1).model(5).meshDeform, #mesh, 6>
+  [ 20] objcall 8 ............................... <member(1).model(5).meshDeform.mesh[6]>
+  [ 22] pushsymb 165 ............................ <#face>
+  [ 24] pushint8 7 .............................. <7>
+  [ 26] pusharglist 3 ........................... <member(1).model(5).meshDeform.mesh[6], #face, 7>
+  [ 28] objcall 85 .............................. <member(1).model(5).meshDeform.mesh[6].face[7]>
+  [ 30] setlocal 0 .............................. x = member(1).model(5).meshDeform.mesh[6].face[7]
+  [ 32] ret
+end

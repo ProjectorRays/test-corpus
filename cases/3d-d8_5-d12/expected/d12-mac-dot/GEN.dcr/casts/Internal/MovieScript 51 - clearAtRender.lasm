@@ -1,0 +1,53 @@
+on test51
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member(1), 5>
+  [ 10] objcall 13 .............................. <member(1).camera(5)>
+  [ 12] getchainedprop 135 ...................... <member(1).camera(5).colorBuffer>
+  [ 14] getobjprop 136 .......................... <member(1).camera(5).colorBuffer.clearAtRender>
+  [ 16] setlocal 0 .............................. x = member(1).camera(5).colorBuffer.clearAtRender
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pusharglist 1 ........................... <1>
+  [ 22] extcall 4 ............................... <member(1)>
+  [ 24] pushint8 5 .............................. <5>
+  [ 26] pusharglist 2 ........................... <member(1), 5>
+  [ 28] objcall 13 .............................. <member(1).camera(5)>
+  [ 30] getchainedprop 135 ...................... <member(1).camera(5).colorBuffer>
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] setobjprop 136 .......................... member(1).camera(5).colorBuffer.clearAtRender = x
+  [ 36] pushint8 1 .............................. <1>
+  [ 38] pusharglist 1 ........................... <1>
+  [ 40] extcall 12 .............................. <sprite(1)>
+  [ 42] pushint8 5 .............................. <5>
+  [ 44] pusharglist 2 ........................... <sprite(1), 5>
+  [ 46] objcall 13 .............................. <sprite(1).camera(5)>
+  [ 48] getchainedprop 135 ...................... <sprite(1).camera(5).colorBuffer>
+  [ 50] getobjprop 136 .......................... <sprite(1).camera(5).colorBuffer.clearAtRender>
+  [ 52] setlocal 0 .............................. x = sprite(1).camera(5).colorBuffer.clearAtRender
+  [ 54] pushint8 1 .............................. <1>
+  [ 56] pusharglist 1 ........................... <1>
+  [ 58] extcall 12 .............................. <sprite(1)>
+  [ 60] pushint8 5 .............................. <5>
+  [ 62] pusharglist 2 ........................... <sprite(1), 5>
+  [ 64] objcall 13 .............................. <sprite(1).camera(5)>
+  [ 66] getchainedprop 135 ...................... <sprite(1).camera(5).colorBuffer>
+  [ 68] getlocal 0 .............................. <x>
+  [ 70] setobjprop 136 .......................... sprite(1).camera(5).colorBuffer.clearAtRender = x
+  [ 72] pushint8 1 .............................. <1>
+  [ 74] pusharglist 1 ........................... <1>
+  [ 76] extcall 12 .............................. <sprite(1)>
+  [ 78] getchainedprop 13 ....................... <sprite(1).camera>
+  [ 80] getchainedprop 135 ...................... <sprite(1).camera.colorBuffer>
+  [ 82] getobjprop 136 .......................... <sprite(1).camera.colorBuffer.clearAtRender>
+  [ 84] setlocal 0 .............................. x = sprite(1).camera.colorBuffer.clearAtRender
+  [ 86] pushint8 1 .............................. <1>
+  [ 88] pusharglist 1 ........................... <1>
+  [ 90] extcall 12 .............................. <sprite(1)>
+  [ 92] getchainedprop 13 ....................... <sprite(1).camera>
+  [ 94] getchainedprop 135 ...................... <sprite(1).camera.colorBuffer>
+  [ 96] getlocal 0 .............................. <x>
+  [ 98] setobjprop 136 .......................... sprite(1).camera.colorBuffer.clearAtRender = x
+  [100] ret
+end

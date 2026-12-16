@@ -1,0 +1,240 @@
+on test67
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] pushsymb 29 ............................. <#light>
+  [  8] pusharglist 2 ........................... <member 1, #light>
+  [ 10] objcall 70 .............................. <the count of the light of member 1>
+  [ 12] setlocal 0 .............................. set x to the count of the light of member 1
+  [ 14] pushint8 1 .............................. <1>
+  [ 16] pusharglist 1 ........................... <1>
+  [ 18] extcall 4 ............................... <member 1>
+  [ 20] getchainedprop 29 ....................... <the light of member 1>
+  [ 22] pushsymb 133 ............................ <#child>
+  [ 24] pusharglist 2 ........................... <the light of member 1, #child>
+  [ 26] objcall 70 .............................. <the count of the child of the light of member 1>
+  [ 28] setlocal 0 .............................. set x to the count of the child of the light of member 1
+  [ 30] pushint8 1 .............................. <1>
+  [ 32] pusharglist 1 ........................... <1>
+  [ 34] extcall 4 ............................... <member 1>
+  [ 36] getchainedprop 13 ....................... <the camera of member 1>
+  [ 38] pushsymb 133 ............................ <#child>
+  [ 40] pusharglist 2 ........................... <the camera of member 1, #child>
+  [ 42] objcall 70 .............................. <the count of the child of the camera of member 1>
+  [ 44] setlocal 0 .............................. set x to the count of the child of the camera of member 1
+  [ 46] pushint8 1 .............................. <1>
+  [ 48] pusharglist 1 ........................... <1>
+  [ 50] extcall 4 ............................... <member 1>
+  [ 52] getchainedprop 5 ........................ <the model of member 1>
+  [ 54] pushsymb 133 ............................ <#child>
+  [ 56] pusharglist 2 ........................... <the model of member 1, #child>
+  [ 58] objcall 70 .............................. <the count of the child of the model of member 1>
+  [ 60] setlocal 0 .............................. set x to the count of the child of the model of member 1
+  [ 62] pushint8 1 .............................. <1>
+  [ 64] pusharglist 1 ........................... <1>
+  [ 66] extcall 4 ............................... <member 1>
+  [ 68] getchainedprop 28 ....................... <the group of member 1>
+  [ 70] pushsymb 133 ............................ <#child>
+  [ 72] pusharglist 2 ........................... <the group of member 1, #child>
+  [ 74] objcall 70 .............................. <the count of the child of the group of member 1>
+  [ 76] setlocal 0 .............................. set x to the count of the child of the group of member 1
+  [ 78] pushint8 1 .............................. <1>
+  [ 80] pusharglist 1 ........................... <1>
+  [ 82] extcall 12 .............................. <sprite(1)>
+  [ 84] pushint8 5 .............................. <5>
+  [ 86] pusharglist 2 ........................... <sprite(1), 5>
+  [ 88] objcall 13 .............................. <sprite(1).camera(5)>
+  [ 90] pushsymb 65 ............................. <#backdrop>
+  [ 92] pusharglist 2 ........................... <sprite(1).camera(5), #backdrop>
+  [ 94] objcall 70 .............................. <the count of the backdrop of sprite(1).camera(5)>
+  [ 96] setlocal 0 .............................. set x to the count of the backdrop of sprite(1).camera(5)
+  [ 98] pushint8 1 .............................. <1>
+  [100] pusharglist 1 ........................... <1>
+  [102] extcall 12 .............................. <sprite(1)>
+  [104] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [106] pushsymb 65 ............................. <#backdrop>
+  [108] pusharglist 2 ........................... <the camera of sprite(1), #backdrop>
+  [110] objcall 70 .............................. <the count of the backdrop of the camera of sprite(1)>
+  [112] setlocal 0 .............................. set x to the count of the backdrop of the camera of sprite(1)
+  [114] pushint8 1 .............................. <1>
+  [116] pusharglist 1 ........................... <1>
+  [118] extcall 4 ............................... <member 1>
+  [120] pushint8 5 .............................. <5>
+  [122] pusharglist 2 ........................... <member 1, 5>
+  [124] objcall 13 .............................. <(member 1).camera(5)>
+  [126] pushsymb 65 ............................. <#backdrop>
+  [128] pusharglist 2 ........................... <(member 1).camera(5), #backdrop>
+  [130] objcall 70 .............................. <the count of the backdrop of (member 1).camera(5)>
+  [132] setlocal 0 .............................. set x to the count of the backdrop of (member 1).camera(5)
+  [134] pushint8 1 .............................. <1>
+  [136] pusharglist 1 ........................... <1>
+  [138] extcall 12 .............................. <sprite(1)>
+  [140] pushint8 5 .............................. <5>
+  [142] pusharglist 2 ........................... <sprite(1), 5>
+  [144] objcall 13 .............................. <sprite(1).camera(5)>
+  [146] pushsymb 81 ............................. <#overlay>
+  [148] pusharglist 2 ........................... <sprite(1).camera(5), #overlay>
+  [150] objcall 70 .............................. <the count of the overlay of sprite(1).camera(5)>
+  [152] setlocal 0 .............................. set x to the count of the overlay of sprite(1).camera(5)
+  [154] pushint8 1 .............................. <1>
+  [156] pusharglist 1 ........................... <1>
+  [158] extcall 12 .............................. <sprite(1)>
+  [160] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [162] pushsymb 81 ............................. <#overlay>
+  [164] pusharglist 2 ........................... <the camera of sprite(1), #overlay>
+  [166] objcall 70 .............................. <the count of the overlay of the camera of sprite(1)>
+  [168] setlocal 0 .............................. set x to the count of the overlay of the camera of sprite(1)
+  [170] pushint8 1 .............................. <1>
+  [172] pusharglist 1 ........................... <1>
+  [174] extcall 4 ............................... <member 1>
+  [176] pushint8 5 .............................. <5>
+  [178] pusharglist 2 ........................... <member 1, 5>
+  [180] objcall 13 .............................. <(member 1).camera(5)>
+  [182] pushsymb 81 ............................. <#overlay>
+  [184] pusharglist 2 ........................... <(member 1).camera(5), #overlay>
+  [186] objcall 70 .............................. <the count of the overlay of (member 1).camera(5)>
+  [188] setlocal 0 .............................. set x to the count of the overlay of (member 1).camera(5)
+  [190] pushint8 1 .............................. <1>
+  [192] pusharglist 1 ........................... <1>
+  [194] extcall 4 ............................... <member 1>
+  [196] pushint8 5 .............................. <5>
+  [198] pusharglist 2 ........................... <member 1, 5>
+  [200] objcall 5 ............................... <(member 1).model(5)>
+  [202] pushsymb 171 ............................ <#modifier>
+  [204] pusharglist 2 ........................... <(member 1).model(5), #modifier>
+  [206] objcall 70 .............................. <the count of the modifier of (member 1).model(5)>
+  [208] setlocal 0 .............................. set x to the count of the modifier of (member 1).model(5)
+  [210] pushint8 1 .............................. <1>
+  [212] pusharglist 1 ........................... <1>
+  [214] extcall 4 ............................... <member 1>
+  [216] pushint8 5 .............................. <5>
+  [218] pusharglist 2 ........................... <member 1, 5>
+  [220] objcall 5 ............................... <(member 1).model(5)>
+  [222] getchainedprop 56 ....................... <the keyframePlayer of (member 1).model(5)>
+  [224] pushsymb 172 ............................ <#playList>
+  [226] pusharglist 2 ........................... <the keyframePlayer of (member 1).model(5), #playList>
+  [228] objcall 70 .............................. <the count of the playList of the keyframePlayer of (member 1).model(5)>
+  [230] setlocal 0 .............................. set x to the count of the playList of the keyframePlayer of (member 1).model(5)
+  [232] pushint8 1 .............................. <1>
+  [234] pusharglist 1 ........................... <1>
+  [236] extcall 4 ............................... <member 1>
+  [238] pushsymb 13 ............................. <#camera>
+  [240] pusharglist 2 ........................... <member 1, #camera>
+  [242] objcall 70 .............................. <the count of the camera of member 1>
+  [244] setlocal 0 .............................. set x to the count of the camera of member 1
+  [246] pushint8 1 .............................. <1>
+  [248] pusharglist 1 ........................... <1>
+  [250] extcall 4 ............................... <member 1>
+  [252] pushint8 5 .............................. <5>
+  [254] pusharglist 2 ........................... <member 1, 5>
+  [256] objcall 5 ............................... <(member 1).model(5)>
+  [258] getchainedprop 58 ....................... <the bonesPlayer of (member 1).model(5)>
+  [260] pushsymb 172 ............................ <#playList>
+  [262] pusharglist 2 ........................... <the bonesPlayer of (member 1).model(5), #playList>
+  [264] objcall 70 .............................. <the count of the playList of the bonesPlayer of (member 1).model(5)>
+  [266] setlocal 0 .............................. set x to the count of the playList of the bonesPlayer of (member 1).model(5)
+  [268] pushint8 1 .............................. <1>
+  [270] pusharglist 1 ........................... <1>
+  [272] extcall 4 ............................... <member 1>
+  [274] pushint8 5 .............................. <5>
+  [276] pusharglist 2 ........................... <member 1, 5>
+  [278] objcall 37 .............................. <(member 1).modelResource(5)>
+  [280] pushsymb 165 ............................ <#face>
+  [282] pusharglist 2 ........................... <(member 1).modelResource(5), #face>
+  [284] objcall 70 .............................. <the count of the face of (member 1).modelResource(5)>
+  [286] setlocal 0 .............................. set x to the count of the face of (member 1).modelResource(5)
+  [288] pushint8 1 .............................. <1>
+  [290] pusharglist 1 ........................... <1>
+  [292] extcall 4 ............................... <member 1>
+  [294] pushint8 5 .............................. <5>
+  [296] pusharglist 2 ........................... <member 1, 5>
+  [298] objcall 5 ............................... <(member 1).model(5)>
+  [300] getchainedprop 6 ........................ <the meshDeform of (member 1).model(5)>
+  [302] pushsymb 7 .............................. <#mesh>
+  [304] pushint8 6 .............................. <6>
+  [306] pusharglist 3 ........................... <the meshDeform of (member 1).model(5), #mesh, 6>
+  [308] objcall 8 ............................... <(the meshDeform of (member 1).model(5)).mesh[6]>
+  [310] pushsymb 9 .............................. <#textureLayer>
+  [312] pusharglist 2 ........................... <(the meshDeform of (member 1).model(5)).mesh[6], #textureLayer>
+  [314] objcall 70 .............................. <the count of the textureLayer of (the meshDeform of (member 1).model(5)).mesh[6]>
+  [316] setlocal 0 .............................. set x to the count of the textureLayer of (the meshDeform of (member 1).model(5)).mesh[6]
+  [318] pushint8 1 .............................. <1>
+  [320] pusharglist 1 ........................... <1>
+  [322] extcall 4 ............................... <member 1>
+  [324] pushint8 5 .............................. <5>
+  [326] pusharglist 2 ........................... <member 1, 5>
+  [328] objcall 5 ............................... <(member 1).model(5)>
+  [330] getchainedprop 6 ........................ <the meshDeform of (member 1).model(5)>
+  [332] pushsymb 7 .............................. <#mesh>
+  [334] pusharglist 2 ........................... <the meshDeform of (member 1).model(5), #mesh>
+  [336] objcall 70 .............................. <the count of the mesh of the meshDeform of (member 1).model(5)>
+  [338] setlocal 0 .............................. set x to the count of the mesh of the meshDeform of (member 1).model(5)
+  [340] pushint8 1 .............................. <1>
+  [342] pusharglist 1 ........................... <1>
+  [344] extcall 4 ............................... <member 1>
+  [346] pushint8 5 .............................. <5>
+  [348] pusharglist 2 ........................... <member 1, 5>
+  [350] objcall 5 ............................... <(member 1).model(5)>
+  [352] getchainedprop 6 ........................ <the meshDeform of (member 1).model(5)>
+  [354] pushsymb 7 .............................. <#mesh>
+  [356] pushint8 6 .............................. <6>
+  [358] pusharglist 3 ........................... <the meshDeform of (member 1).model(5), #mesh, 6>
+  [360] objcall 8 ............................... <(the meshDeform of (member 1).model(5)).mesh[6]>
+  [362] pushsymb 165 ............................ <#face>
+  [364] pusharglist 2 ........................... <(the meshDeform of (member 1).model(5)).mesh[6], #face>
+  [366] objcall 70 .............................. <the count of the face of (the meshDeform of (member 1).model(5)).mesh[6]>
+  [368] setlocal 0 .............................. set x to the count of the face of (the meshDeform of (member 1).model(5)).mesh[6]
+  [370] pushint8 1 .............................. <1>
+  [372] pusharglist 1 ........................... <1>
+  [374] extcall 4 ............................... <member 1>
+  [376] pushint8 5 .............................. <5>
+  [378] pusharglist 2 ........................... <member 1, 5>
+  [380] objcall 37 .............................. <(member 1).modelResource(5)>
+  [382] pushsymb 104 ............................ <#bone>
+  [384] pusharglist 2 ........................... <(member 1).modelResource(5), #bone>
+  [386] objcall 70 .............................. <the count of the bone of (member 1).modelResource(5)>
+  [388] setlocal 0 .............................. set x to the count of the bone of (member 1).modelResource(5)
+  [390] pushint8 1 .............................. <1>
+  [392] pusharglist 1 ........................... <1>
+  [394] extcall 4 ............................... <member 1>
+  [396] pushsymb 5 .............................. <#model>
+  [398] pusharglist 2 ........................... <member 1, #model>
+  [400] objcall 70 .............................. <the count of the model of member 1>
+  [402] setlocal 0 .............................. set x to the count of the model of member 1
+  [404] pushint8 1 .............................. <1>
+  [406] pusharglist 1 ........................... <1>
+  [408] extcall 4 ............................... <member 1>
+  [410] pushsymb 28 ............................. <#group>
+  [412] pusharglist 2 ........................... <member 1, #group>
+  [414] objcall 70 .............................. <the count of the group of member 1>
+  [416] setlocal 0 .............................. set x to the count of the group of member 1
+  [418] pushint8 1 .............................. <1>
+  [420] pusharglist 1 ........................... <1>
+  [422] extcall 4 ............................... <member 1>
+  [424] pushsymb 31 ............................. <#shader>
+  [426] pusharglist 2 ........................... <member 1, #shader>
+  [428] objcall 70 .............................. <the count of the shader of member 1>
+  [430] setlocal 0 .............................. set x to the count of the shader of member 1
+  [432] pushint8 1 .............................. <1>
+  [434] pusharglist 1 ........................... <1>
+  [436] extcall 4 ............................... <member 1>
+  [438] pushsymb 168 ............................ <#texture>
+  [440] pusharglist 2 ........................... <member 1, #texture>
+  [442] objcall 70 .............................. <the count of the texture of member 1>
+  [444] setlocal 0 .............................. set x to the count of the texture of member 1
+  [446] pushint8 1 .............................. <1>
+  [448] pusharglist 1 ........................... <1>
+  [450] extcall 4 ............................... <member 1>
+  [452] pushsymb 37 ............................. <#modelResource>
+  [454] pusharglist 2 ........................... <member 1, #modelResource>
+  [456] objcall 70 .............................. <the count of the modelResource of member 1>
+  [458] setlocal 0 .............................. set x to the count of the modelResource of member 1
+  [460] pushint8 1 .............................. <1>
+  [462] pusharglist 1 ........................... <1>
+  [464] extcall 4 ............................... <member 1>
+  [466] pushsymb 173 ............................ <#motion>
+  [468] pusharglist 2 ........................... <member 1, #motion>
+  [470] objcall 70 .............................. <the count of the motion of member 1>
+  [472] setlocal 0 .............................. set x to the count of the motion of member 1
+  [474] ret
+end

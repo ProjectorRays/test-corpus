@@ -1,0 +1,35 @@
+on test40
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 6 ............................... <member(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member(1), 5>
+  [ 10] objcall 17 .............................. <member(1).modelResource(5)>
+  [ 12] getobjprop 100 .......................... <member(1).modelResource(5).normalList>
+  [ 14] setlocal 0 .............................. x = member(1).modelResource(5).normalList
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] pusharglist 1 ........................... <1>
+  [ 20] extcall 6 ............................... <member(1)>
+  [ 22] pushint8 5 .............................. <5>
+  [ 24] pusharglist 2 ........................... <member(1), 5>
+  [ 26] objcall 17 .............................. <member(1).modelResource(5)>
+  [ 28] getlocal 0 .............................. <x>
+  [ 30] setobjprop 100 .......................... member(1).modelResource(5).normalList = x
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] getchainedprop 34 ....................... <x.meshDeform>
+  [ 36] pushsymb 35 ............................. <#mesh>
+  [ 38] pushint8 5 .............................. <5>
+  [ 40] pusharglist 3 ........................... <x.meshDeform, #mesh, 5>
+  [ 42] objcall 4 ............................... <x.meshDeform.mesh[5]>
+  [ 44] getobjprop 100 .......................... <x.meshDeform.mesh[5].normalList>
+  [ 46] setlocal 0 .............................. x = x.meshDeform.mesh[5].normalList
+  [ 48] getlocal 0 .............................. <x>
+  [ 50] getchainedprop 34 ....................... <x.meshDeform>
+  [ 52] pushsymb 35 ............................. <#mesh>
+  [ 54] pushint8 5 .............................. <5>
+  [ 56] pusharglist 3 ........................... <x.meshDeform, #mesh, 5>
+  [ 58] objcall 4 ............................... <x.meshDeform.mesh[5]>
+  [ 60] getlocal 0 .............................. <x>
+  [ 62] setobjprop 100 .......................... x.meshDeform.mesh[5].normalList = x
+  [ 64] ret
+end

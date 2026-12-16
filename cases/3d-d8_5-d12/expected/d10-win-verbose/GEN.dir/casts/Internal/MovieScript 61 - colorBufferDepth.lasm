@@ -1,0 +1,7 @@
+on test61
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 156 ............................. <getRendererServices()>
+  [  4] getobjprop 157 .......................... <the colorBufferDepth of getRendererServices()>
+  [  6] setlocal 0 .............................. set x to the colorBufferDepth of getRendererServices()
+  [  8] ret
+end

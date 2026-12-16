@@ -1,0 +1,15 @@
+on test37
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] getchainedprop 6 ........................ <the transform of member 1>
+  [  8] getobjprop 87 ........................... <the zAxis of the transform of member 1>
+  [ 10] setlocal 0 .............................. set x to the zAxis of the transform of member 1
+  [ 12] pushint8 1 .............................. <1>
+  [ 14] pusharglist 1 ........................... <1>
+  [ 16] extcall 4 ............................... <member 1>
+  [ 18] getchainedprop 6 ........................ <the transform of member 1>
+  [ 20] getlocal 0 .............................. <x>
+  [ 22] setobjprop 87 ........................... set the zAxis of the transform of member 1 to x
+  [ 24] ret
+end

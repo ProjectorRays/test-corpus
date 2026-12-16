@@ -1,0 +1,47 @@
+on test113
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 13 .............................. <(member 1).camera(5)>
+  [ 12] getobjprop 273 .......................... <the fieldOfView of (member 1).camera(5)>
+  [ 15] setlocal 0 .............................. set x to the fieldOfView of (member 1).camera(5)
+  [ 17] pushint8 1 .............................. <1>
+  [ 19] pusharglist 1 ........................... <1>
+  [ 21] extcall 4 ............................... <member 1>
+  [ 23] pushint8 5 .............................. <5>
+  [ 25] pusharglist 2 ........................... <member 1, 5>
+  [ 27] objcall 13 .............................. <(member 1).camera(5)>
+  [ 29] getlocal 0 .............................. <x>
+  [ 31] setobjprop 273 .......................... set the fieldOfView of (member 1).camera(5) to x
+  [ 34] pushint8 1 .............................. <1>
+  [ 36] pusharglist 1 ........................... <1>
+  [ 38] extcall 12 .............................. <sprite(1)>
+  [ 40] pushint8 5 .............................. <5>
+  [ 42] pusharglist 2 ........................... <sprite(1), 5>
+  [ 44] objcall 13 .............................. <sprite(1).camera(5)>
+  [ 46] getobjprop 273 .......................... <the fieldOfView of sprite(1).camera(5)>
+  [ 49] setlocal 0 .............................. set x to the fieldOfView of sprite(1).camera(5)
+  [ 51] pushint8 1 .............................. <1>
+  [ 53] pusharglist 1 ........................... <1>
+  [ 55] extcall 12 .............................. <sprite(1)>
+  [ 57] pushint8 5 .............................. <5>
+  [ 59] pusharglist 2 ........................... <sprite(1), 5>
+  [ 61] objcall 13 .............................. <sprite(1).camera(5)>
+  [ 63] getlocal 0 .............................. <x>
+  [ 65] setobjprop 273 .......................... set the fieldOfView of sprite(1).camera(5) to x
+  [ 68] pushint8 1 .............................. <1>
+  [ 70] pusharglist 1 ........................... <1>
+  [ 72] extcall 12 .............................. <sprite(1)>
+  [ 74] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [ 76] getobjprop 273 .......................... <the fieldOfView of the camera of sprite(1)>
+  [ 79] setlocal 0 .............................. set x to the fieldOfView of the camera of sprite(1)
+  [ 81] pushint8 1 .............................. <1>
+  [ 83] pusharglist 1 ........................... <1>
+  [ 85] extcall 12 .............................. <sprite(1)>
+  [ 87] getobjprop 13 ........................... <the camera of sprite(1)>
+  [ 89] getlocal 0 .............................. <x>
+  [ 91] setobjprop 273 .......................... set the fieldOfView of the camera of sprite(1) to x
+  [ 94] ret
+end

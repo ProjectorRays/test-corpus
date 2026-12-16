@@ -1,0 +1,67 @@
+on test138
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 6 ............................... <member(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member(1), 5>
+  [ 10] objcall 10 .............................. <member(1).model(5)>
+  [ 12] getchainedprop 34 ....................... <member(1).model(5).meshDeform>
+  [ 14] pushsymb 35 ............................. <#mesh>
+  [ 16] pushint8 6 .............................. <6>
+  [ 18] pusharglist 3 ........................... <member(1).model(5).meshDeform, #mesh, 6>
+  [ 20] objcall 4 ............................... <member(1).model(5).meshDeform.mesh[6]>
+  [ 22] pushsymb 294 ............................ <#textureLayer>
+  [ 25] pusharglist 2 ........................... <member(1).model(5).meshDeform.mesh[6], #textureLayer>
+  [ 27] objcall 45 .............................. <member(1).model(5).meshDeform.mesh[6].textureLayer.count>
+  [ 29] setlocal 0 .............................. x = member(1).model(5).meshDeform.mesh[6].textureLayer.count
+  [ 31] pushint8 1 .............................. <1>
+  [ 33] pusharglist 1 ........................... <1>
+  [ 35] extcall 6 ............................... <member(1)>
+  [ 37] pushint8 5 .............................. <5>
+  [ 39] pusharglist 2 ........................... <member(1), 5>
+  [ 41] objcall 10 .............................. <member(1).model(5)>
+  [ 43] getchainedprop 34 ....................... <member(1).model(5).meshDeform>
+  [ 45] pushsymb 35 ............................. <#mesh>
+  [ 47] pushint8 6 .............................. <6>
+  [ 49] pusharglist 3 ........................... <member(1).model(5).meshDeform, #mesh, 6>
+  [ 51] objcall 4 ............................... <member(1).model(5).meshDeform.mesh[6]>
+  [ 53] getchainedprop 294 ...................... <member(1).model(5).meshDeform.mesh[6].textureLayer>
+  [ 56] pusharglist 1 ........................... <member(1).model(5).meshDeform.mesh[6].textureLayer>
+  [ 58] objcall 295 ............................. <member(1).model(5).meshDeform.mesh[6].textureLayer.add()>
+  [ 61] setlocal 0 .............................. x = member(1).model(5).meshDeform.mesh[6].textureLayer.add()
+  [ 63] pushint8 1 .............................. <1>
+  [ 65] pusharglist 1 ........................... <1>
+  [ 67] extcall 6 ............................... <member(1)>
+  [ 69] pushint8 5 .............................. <5>
+  [ 71] pusharglist 2 ........................... <member(1), 5>
+  [ 73] objcall 10 .............................. <member(1).model(5)>
+  [ 75] getchainedprop 34 ....................... <member(1).model(5).meshDeform>
+  [ 77] pushsymb 35 ............................. <#mesh>
+  [ 79] pushint8 6 .............................. <6>
+  [ 81] pusharglist 3 ........................... <member(1).model(5).meshDeform, #mesh, 6>
+  [ 83] objcall 4 ............................... <member(1).model(5).meshDeform.mesh[6]>
+  [ 85] pushsymb 294 ............................ <#textureLayer>
+  [ 88] pushint8 6 .............................. <6>
+  [ 90] pusharglist 3 ........................... <member(1).model(5).meshDeform.mesh[6], #textureLayer, 6>
+  [ 92] objcall 4 ............................... <member(1).model(5).meshDeform.mesh[6].textureLayer[6]>
+  [ 94] getobjprop 290 .......................... <member(1).model(5).meshDeform.mesh[6].textureLayer[6].textureCoordinateList>
+  [ 97] setlocal 0 .............................. x = member(1).model(5).meshDeform.mesh[6].textureLayer[6].textureCoordinateList
+  [ 99] pushint8 1 .............................. <1>
+  [101] pusharglist 1 ........................... <1>
+  [103] extcall 6 ............................... <member(1)>
+  [105] pushint8 5 .............................. <5>
+  [107] pusharglist 2 ........................... <member(1), 5>
+  [109] objcall 10 .............................. <member(1).model(5)>
+  [111] getchainedprop 34 ....................... <member(1).model(5).meshDeform>
+  [113] pushsymb 35 ............................. <#mesh>
+  [115] pushint8 6 .............................. <6>
+  [117] pusharglist 3 ........................... <member(1).model(5).meshDeform, #mesh, 6>
+  [119] objcall 4 ............................... <member(1).model(5).meshDeform.mesh[6]>
+  [121] pushsymb 294 ............................ <#textureLayer>
+  [124] pushint8 6 .............................. <6>
+  [126] pusharglist 3 ........................... <member(1).model(5).meshDeform.mesh[6], #textureLayer, 6>
+  [128] objcall 4 ............................... <member(1).model(5).meshDeform.mesh[6].textureLayer[6]>
+  [130] getlocal 0 .............................. <x>
+  [132] setobjprop 290 .......................... member(1).model(5).meshDeform.mesh[6].textureLayer[6].textureCoordinateList = x
+  [135] ret
+end

@@ -1,0 +1,19 @@
+on test1
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 1 ............................... <member "abc">
+  [  6] pushcons 0 .............................. <"abc">
+  [  8] pusharglist 2 ........................... <member "abc", "abc">
+  [ 10] objcall 2 ............................... <(member "abc").shader("abc")>
+  [ 12] getobjprop 3 ............................ <the alphaSort of (member "abc").shader("abc")>
+  [ 14] setlocal 0 .............................. set x to the alphaSort of (member "abc").shader("abc")
+  [ 16] pushcons 0 .............................. <"abc">
+  [ 18] pusharglist 1 ........................... <"abc">
+  [ 20] extcall 1 ............................... <member "abc">
+  [ 22] pushcons 0 .............................. <"abc">
+  [ 24] pusharglist 2 ........................... <member "abc", "abc">
+  [ 26] objcall 2 ............................... <(member "abc").shader("abc")>
+  [ 28] getlocal 0 .............................. <x>
+  [ 30] setobjprop 3 ............................ set the alphaSort of (member "abc").shader("abc") to x
+  [ 32] ret
+end

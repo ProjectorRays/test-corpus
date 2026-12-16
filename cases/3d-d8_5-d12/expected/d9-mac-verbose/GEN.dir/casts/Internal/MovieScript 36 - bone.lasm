@@ -1,0 +1,65 @@
+on test36
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 37 .............................. <(member 1).modelResource(5)>
+  [ 12] pushsymb 104 ............................ <#bone>
+  [ 14] pusharglist 2 ........................... <(member 1).modelResource(5), #bone>
+  [ 16] objcall 70 .............................. <the count of the bone of (member 1).modelResource(5)>
+  [ 18] setlocal 0 .............................. set x to the count of the bone of (member 1).modelResource(5)
+  [ 20] pushint8 1 .............................. <1>
+  [ 22] pusharglist 1 ........................... <1>
+  [ 24] extcall 4 ............................... <member 1>
+  [ 26] pushint8 5 .............................. <5>
+  [ 28] pusharglist 2 ........................... <member 1, 5>
+  [ 30] objcall 5 ............................... <(member 1).model(5)>
+  [ 32] getchainedprop 58 ....................... <the bonesPlayer of (member 1).model(5)>
+  [ 34] pushsymb 104 ............................ <#bone>
+  [ 36] pushint8 6 .............................. <6>
+  [ 38] pusharglist 3 ........................... <the bonesPlayer of (member 1).model(5), #bone, 6>
+  [ 40] objcall 8 ............................... <(the bonesPlayer of (member 1).model(5)).bone[6]>
+  [ 42] getobjprop 60 ........................... <the transform of (the bonesPlayer of (member 1).model(5)).bone[6]>
+  [ 44] setlocal 0 .............................. set x to the transform of (the bonesPlayer of (member 1).model(5)).bone[6]
+  [ 46] pushint8 1 .............................. <1>
+  [ 48] pusharglist 1 ........................... <1>
+  [ 50] extcall 4 ............................... <member 1>
+  [ 52] pushint8 5 .............................. <5>
+  [ 54] pusharglist 2 ........................... <member 1, 5>
+  [ 56] objcall 5 ............................... <(member 1).model(5)>
+  [ 58] getchainedprop 58 ....................... <the bonesPlayer of (member 1).model(5)>
+  [ 60] pushsymb 104 ............................ <#bone>
+  [ 62] pushint8 6 .............................. <6>
+  [ 64] pusharglist 3 ........................... <the bonesPlayer of (member 1).model(5), #bone, 6>
+  [ 66] objcall 8 ............................... <(the bonesPlayer of (member 1).model(5)).bone[6]>
+  [ 68] getlocal 0 .............................. <x>
+  [ 70] setobjprop 60 ........................... set the transform of (the bonesPlayer of (member 1).model(5)).bone[6] to x
+  [ 72] pushint8 1 .............................. <1>
+  [ 74] pusharglist 1 ........................... <1>
+  [ 76] extcall 4 ............................... <member 1>
+  [ 78] pushint8 5 .............................. <5>
+  [ 80] pusharglist 2 ........................... <member 1, 5>
+  [ 82] objcall 5 ............................... <(member 1).model(5)>
+  [ 84] getchainedprop 58 ....................... <the bonesPlayer of (member 1).model(5)>
+  [ 86] pushsymb 104 ............................ <#bone>
+  [ 88] pushint8 6 .............................. <6>
+  [ 90] pusharglist 3 ........................... <the bonesPlayer of (member 1).model(5), #bone, 6>
+  [ 92] objcall 8 ............................... <(the bonesPlayer of (member 1).model(5)).bone[6]>
+  [ 94] getobjprop 105 .......................... <the worldTransform of (the bonesPlayer of (member 1).model(5)).bone[6]>
+  [ 96] setlocal 0 .............................. set x to the worldTransform of (the bonesPlayer of (member 1).model(5)).bone[6]
+  [ 98] pushint8 1 .............................. <1>
+  [100] pusharglist 1 ........................... <1>
+  [102] extcall 4 ............................... <member 1>
+  [104] pushint8 5 .............................. <5>
+  [106] pusharglist 2 ........................... <member 1, 5>
+  [108] objcall 5 ............................... <(member 1).model(5)>
+  [110] getchainedprop 58 ....................... <the bonesPlayer of (member 1).model(5)>
+  [112] pushsymb 104 ............................ <#bone>
+  [114] pushint8 6 .............................. <6>
+  [116] pusharglist 3 ........................... <the bonesPlayer of (member 1).model(5), #bone, 6>
+  [118] objcall 8 ............................... <(the bonesPlayer of (member 1).model(5)).bone[6]>
+  [120] getlocal 0 .............................. <x>
+  [122] setobjprop 105 .......................... set the worldTransform of (the bonesPlayer of (member 1).model(5)).bone[6] to x
+  [124] ret
+end

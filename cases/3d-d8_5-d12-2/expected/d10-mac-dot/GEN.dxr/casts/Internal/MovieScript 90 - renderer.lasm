@@ -1,0 +1,11 @@
+on test90
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 63 .............................. <getRendererServices()>
+  [  4] getobjprop 201 .......................... <getRendererServices().renderer>
+  [  6] setlocal 0 .............................. x = getRendererServices().renderer
+  [  8] pusharglist 0 ........................... <>
+  [ 10] extcall 63 .............................. <getRendererServices()>
+  [ 12] getlocal 0 .............................. <x>
+  [ 14] setobjprop 201 .......................... getRendererServices().renderer = x
+  [ 16] ret
+end

@@ -1,0 +1,211 @@
+on test26
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 12 .............................. <sprite(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <sprite(1), 5>
+  [ 10] objcall 13 .............................. <sprite(1).camera(5)>
+  [ 12] pushsymb 65 ............................. <#backdrop>
+  [ 14] pushint8 5 .............................. <5>
+  [ 16] pusharglist 3 ........................... <sprite(1).camera(5), #backdrop, 5>
+  [ 18] objcall 8 ............................... <sprite(1).camera(5).backdrop[5]>
+  [ 20] getobjprop 69 ........................... <the blend of sprite(1).camera(5).backdrop[5]>
+  [ 22] setlocal 0 .............................. set x to the blend of sprite(1).camera(5).backdrop[5]
+  [ 24] pushint8 1 .............................. <1>
+  [ 26] pushint8 5 .............................. <5>
+  [ 28] pusharglist 2 ........................... <1, 5>
+  [ 30] objcall 13 .............................. <1.camera(5)>
+  [ 32] pushsymb 65 ............................. <#backdrop>
+  [ 34] pushint8 5 .............................. <5>
+  [ 36] pusharglist 3 ........................... <1.camera(5), #backdrop, 5>
+  [ 38] objcall 67 .............................. <1.camera(5).backdrop[5]>
+  [ 40] getlocal 0 .............................. <x>
+  [ 42] pushint8 28 ............................. <28>
+  [ 44] set 6 ................................... set the blend of sprite 1.camera(5).backdrop[5] to x
+  [ 46] pushint8 1 .............................. <1>
+  [ 48] pusharglist 1 ........................... <1>
+  [ 50] extcall 12 .............................. <sprite(1)>
+  [ 52] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [ 54] pushsymb 65 ............................. <#backdrop>
+  [ 56] pushint8 5 .............................. <5>
+  [ 58] pusharglist 3 ........................... <the camera of sprite(1), #backdrop, 5>
+  [ 60] objcall 8 ............................... <(the camera of sprite(1)).backdrop[5]>
+  [ 62] getobjprop 69 ........................... <the blend of (the camera of sprite(1)).backdrop[5]>
+  [ 64] setlocal 0 .............................. set x to the blend of (the camera of sprite(1)).backdrop[5]
+  [ 66] pushint8 1 .............................. <1>
+  [ 68] getchainedprop 13 ....................... <the camera of 1>
+  [ 70] pushsymb 65 ............................. <#backdrop>
+  [ 72] pushint8 5 .............................. <5>
+  [ 74] pusharglist 3 ........................... <the camera of 1, #backdrop, 5>
+  [ 76] objcall 67 .............................. <(the camera of 1).backdrop[5]>
+  [ 78] getlocal 0 .............................. <x>
+  [ 80] pushint8 28 ............................. <28>
+  [ 82] set 6 ................................... set the blend of sprite (the camera of 1).backdrop[5] to x
+  [ 84] pushint8 1 .............................. <1>
+  [ 86] pusharglist 1 ........................... <1>
+  [ 88] extcall 4 ............................... <member 1>
+  [ 90] pushint8 5 .............................. <5>
+  [ 92] pusharglist 2 ........................... <member 1, 5>
+  [ 94] objcall 13 .............................. <(member 1).camera(5)>
+  [ 96] pushsymb 65 ............................. <#backdrop>
+  [ 98] pushint8 6 .............................. <6>
+  [100] pusharglist 3 ........................... <(member 1).camera(5), #backdrop, 6>
+  [102] objcall 8 ............................... <(member 1).camera(5).backdrop[6]>
+  [104] getobjprop 69 ........................... <the blend of (member 1).camera(5).backdrop[6]>
+  [106] setlocal 0 .............................. set x to the blend of (member 1).camera(5).backdrop[6]
+  [108] pushint8 1 .............................. <1>
+  [110] pusharglist 1 ........................... <1>
+  [112] extcall 4 ............................... <member 1>
+  [114] pushint8 5 .............................. <5>
+  [116] pusharglist 2 ........................... <member 1, 5>
+  [118] objcall 13 .............................. <(member 1).camera(5)>
+  [120] pushsymb 65 ............................. <#backdrop>
+  [122] pushint8 6 .............................. <6>
+  [124] pusharglist 3 ........................... <(member 1).camera(5), #backdrop, 6>
+  [126] objcall 8 ............................... <(member 1).camera(5).backdrop[6]>
+  [128] getlocal 0 .............................. <x>
+  [130] setobjprop 69 ........................... set the blend of (member 1).camera(5).backdrop[6] to x
+  [132] pushint8 1 .............................. <1>
+  [134] pusharglist 1 ........................... <1>
+  [136] extcall 12 .............................. <sprite(1)>
+  [138] pushint8 5 .............................. <5>
+  [140] pusharglist 2 ........................... <sprite(1), 5>
+  [142] objcall 13 .............................. <sprite(1).camera(5)>
+  [144] pushsymb 81 ............................. <#overlay>
+  [146] pushint8 5 .............................. <5>
+  [148] pusharglist 3 ........................... <sprite(1).camera(5), #overlay, 5>
+  [150] objcall 8 ............................... <sprite(1).camera(5).overlay[5]>
+  [152] getobjprop 69 ........................... <the blend of sprite(1).camera(5).overlay[5]>
+  [154] setlocal 0 .............................. set x to the blend of sprite(1).camera(5).overlay[5]
+  [156] pushint8 1 .............................. <1>
+  [158] pushint8 5 .............................. <5>
+  [160] pusharglist 2 ........................... <1, 5>
+  [162] objcall 13 .............................. <1.camera(5)>
+  [164] pushsymb 81 ............................. <#overlay>
+  [166] pushint8 5 .............................. <5>
+  [168] pusharglist 3 ........................... <1.camera(5), #overlay, 5>
+  [170] objcall 67 .............................. <1.camera(5).overlay[5]>
+  [172] getlocal 0 .............................. <x>
+  [174] pushint8 28 ............................. <28>
+  [176] set 6 ................................... set the blend of sprite 1.camera(5).overlay[5] to x
+  [178] pushint8 1 .............................. <1>
+  [180] pusharglist 1 ........................... <1>
+  [182] extcall 12 .............................. <sprite(1)>
+  [184] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [186] pushsymb 81 ............................. <#overlay>
+  [188] pushint8 5 .............................. <5>
+  [190] pusharglist 3 ........................... <the camera of sprite(1), #overlay, 5>
+  [192] objcall 8 ............................... <(the camera of sprite(1)).overlay[5]>
+  [194] getobjprop 69 ........................... <the blend of (the camera of sprite(1)).overlay[5]>
+  [196] setlocal 0 .............................. set x to the blend of (the camera of sprite(1)).overlay[5]
+  [198] pushint8 1 .............................. <1>
+  [200] getchainedprop 13 ....................... <the camera of 1>
+  [202] pushsymb 81 ............................. <#overlay>
+  [204] pushint8 5 .............................. <5>
+  [206] pusharglist 3 ........................... <the camera of 1, #overlay, 5>
+  [208] objcall 67 .............................. <(the camera of 1).overlay[5]>
+  [210] getlocal 0 .............................. <x>
+  [212] pushint8 28 ............................. <28>
+  [214] set 6 ................................... set the blend of sprite (the camera of 1).overlay[5] to x
+  [216] pushint8 1 .............................. <1>
+  [218] pusharglist 1 ........................... <1>
+  [220] extcall 4 ............................... <member 1>
+  [222] pushint8 5 .............................. <5>
+  [224] pusharglist 2 ........................... <member 1, 5>
+  [226] objcall 13 .............................. <(member 1).camera(5)>
+  [228] pushsymb 81 ............................. <#overlay>
+  [230] pushint8 6 .............................. <6>
+  [232] pusharglist 3 ........................... <(member 1).camera(5), #overlay, 6>
+  [234] objcall 8 ............................... <(member 1).camera(5).overlay[6]>
+  [236] getobjprop 69 ........................... <the blend of (member 1).camera(5).overlay[6]>
+  [238] setlocal 0 .............................. set x to the blend of (member 1).camera(5).overlay[6]
+  [240] pushint8 1 .............................. <1>
+  [242] pusharglist 1 ........................... <1>
+  [244] extcall 4 ............................... <member 1>
+  [246] pushint8 5 .............................. <5>
+  [248] pusharglist 2 ........................... <member 1, 5>
+  [250] objcall 13 .............................. <(member 1).camera(5)>
+  [252] pushsymb 81 ............................. <#overlay>
+  [254] pushint8 6 .............................. <6>
+  [256] pusharglist 3 ........................... <(member 1).camera(5), #overlay, 6>
+  [258] objcall 8 ............................... <(member 1).camera(5).overlay[6]>
+  [260] getlocal 0 .............................. <x>
+  [262] setobjprop 69 ........................... set the blend of (member 1).camera(5).overlay[6] to x
+  [264] pushint8 1 .............................. <1>
+  [266] pusharglist 1 ........................... <1>
+  [268] extcall 4 ............................... <member 1>
+  [270] pushint8 5 .............................. <5>
+  [272] pusharglist 2 ........................... <member 1, 5>
+  [274] objcall 31 .............................. <(member 1).shader(5)>
+  [276] getobjprop 69 ........................... <the blend of (member 1).shader(5)>
+  [278] setlocal 0 .............................. set x to the blend of (member 1).shader(5)
+  [280] pushint8 1 .............................. <1>
+  [282] pusharglist 1 ........................... <1>
+  [284] extcall 4 ............................... <member 1>
+  [286] pushint8 5 .............................. <5>
+  [288] pusharglist 2 ........................... <member 1, 5>
+  [290] objcall 31 .............................. <(member 1).shader(5)>
+  [292] getlocal 0 .............................. <x>
+  [294] setobjprop 69 ........................... set the blend of (member 1).shader(5) to x
+  [296] pushint8 1 .............................. <1>
+  [298] pusharglist 1 ........................... <1>
+  [300] extcall 4 ............................... <member 1>
+  [302] pushint8 5 .............................. <5>
+  [304] pusharglist 2 ........................... <member 1, 5>
+  [306] objcall 5 ............................... <(member 1).model(5)>
+  [308] getchainedprop 31 ....................... <the shader of (member 1).model(5)>
+  [310] getobjprop 69 ........................... <the blend of the shader of (member 1).model(5)>
+  [312] setlocal 0 .............................. set x to the blend of the shader of (member 1).model(5)
+  [314] pushint8 1 .............................. <1>
+  [316] pusharglist 1 ........................... <1>
+  [318] extcall 4 ............................... <member 1>
+  [320] pushint8 5 .............................. <5>
+  [322] pusharglist 2 ........................... <member 1, 5>
+  [324] objcall 5 ............................... <(member 1).model(5)>
+  [326] getchainedprop 31 ....................... <the shader of (member 1).model(5)>
+  [328] getlocal 0 .............................. <x>
+  [330] setobjprop 69 ........................... set the blend of the shader of (member 1).model(5) to x
+  [332] pushint8 1 .............................. <1>
+  [334] pusharglist 1 ........................... <1>
+  [336] extcall 4 ............................... <member 1>
+  [338] pushint8 5 .............................. <5>
+  [340] pusharglist 2 ........................... <member 1, 5>
+  [342] objcall 5 ............................... <(member 1).model(5)>
+  [344] pushsymb 33 ............................. <#shaderList>
+  [346] pushint8 6 .............................. <6>
+  [348] pusharglist 3 ........................... <(member 1).model(5), #shaderList, 6>
+  [350] objcall 8 ............................... <(member 1).model(5).shaderList[6]>
+  [352] getobjprop 69 ........................... <the blend of (member 1).model(5).shaderList[6]>
+  [354] setlocal 0 .............................. set x to the blend of (member 1).model(5).shaderList[6]
+  [356] pushint8 1 .............................. <1>
+  [358] pusharglist 1 ........................... <1>
+  [360] extcall 4 ............................... <member 1>
+  [362] pushint8 5 .............................. <5>
+  [364] pusharglist 2 ........................... <member 1, 5>
+  [366] objcall 5 ............................... <(member 1).model(5)>
+  [368] pushsymb 33 ............................. <#shaderList>
+  [370] pushint8 6 .............................. <6>
+  [372] pusharglist 3 ........................... <(member 1).model(5), #shaderList, 6>
+  [374] objcall 8 ............................... <(member 1).model(5).shaderList[6]>
+  [376] getlocal 0 .............................. <x>
+  [378] setobjprop 69 ........................... set the blend of (member 1).model(5).shaderList[6] to x
+  [380] pushint8 1 .............................. <1>
+  [382] pusharglist 1 ........................... <1>
+  [384] extcall 4 ............................... <member 1>
+  [386] pushint8 5 .............................. <5>
+  [388] pusharglist 2 ........................... <member 1, 5>
+  [390] objcall 5 ............................... <(member 1).model(5)>
+  [392] getchainedprop 33 ....................... <the shaderList of (member 1).model(5)>
+  [394] getobjprop 69 ........................... <the blend of the shaderList of (member 1).model(5)>
+  [396] setlocal 0 .............................. set x to the blend of the shaderList of (member 1).model(5)
+  [398] pushint8 1 .............................. <1>
+  [400] pusharglist 1 ........................... <1>
+  [402] extcall 4 ............................... <member 1>
+  [404] pushint8 5 .............................. <5>
+  [406] pusharglist 2 ........................... <member 1, 5>
+  [408] objcall 5 ............................... <(member 1).model(5)>
+  [410] getchainedprop 33 ....................... <the shaderList of (member 1).model(5)>
+  [412] getlocal 0 .............................. <x>
+  [414] setobjprop 69 ........................... set the blend of the shaderList of (member 1).model(5) to x
+  [416] ret
+end

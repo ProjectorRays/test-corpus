@@ -1,0 +1,11 @@
+on test24
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 63 .............................. <getRendererServices()>
+  [  4] getobjprop 64 ........................... <getRendererServices().modifiers>
+  [  6] setlocal 0 .............................. x = getRendererServices().modifiers
+  [  8] pusharglist 0 ........................... <>
+  [ 10] extcall 63 .............................. <getRendererServices()>
+  [ 12] getlocal 0 .............................. <x>
+  [ 14] setobjprop 64 ........................... getRendererServices().modifiers = x
+  [ 16] ret
+end

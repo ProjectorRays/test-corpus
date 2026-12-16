@@ -1,0 +1,265 @@
+on test110
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 37 .............................. <(member 1).modelResource(5)>
+  [ 12] pushsymb 165 ............................ <#face>
+  [ 14] pusharglist 2 ........................... <(member 1).modelResource(5), #face>
+  [ 16] objcall 70 .............................. <the count of the face of (member 1).modelResource(5)>
+  [ 18] setlocal 0 .............................. set x to the count of the face of (member 1).modelResource(5)
+  [ 20] pushint8 1 .............................. <1>
+  [ 22] pusharglist 1 ........................... <1>
+  [ 24] extcall 4 ............................... <member 1>
+  [ 26] pushint8 5 .............................. <5>
+  [ 28] pusharglist 2 ........................... <member 1, 5>
+  [ 30] objcall 5 ............................... <(member 1).model(5)>
+  [ 32] getchainedprop 6 ........................ <the meshDeform of (member 1).model(5)>
+  [ 34] pushsymb 7 .............................. <#mesh>
+  [ 36] pushint8 6 .............................. <6>
+  [ 38] pusharglist 3 ........................... <the meshDeform of (member 1).model(5), #mesh, 6>
+  [ 40] objcall 8 ............................... <(the meshDeform of (member 1).model(5)).mesh[6]>
+  [ 42] pushsymb 165 ............................ <#face>
+  [ 44] pushint8 7 .............................. <7>
+  [ 46] pusharglist 3 ........................... <(the meshDeform of (member 1).model(5)).mesh[6], #face, 7>
+  [ 48] objcall 8 ............................... <(the meshDeform of (member 1).model(5)).mesh[6].face[7]>
+  [ 50] pushsymb 265 ............................ <#neighbor>
+  [ 53] pushint8 8 .............................. <8>
+  [ 55] pusharglist 3 ........................... <(the meshDeform of (member 1).model(5)).mesh[6].face[7], #neighbor, 8>
+  [ 57] objcall 67 .............................. <(the meshDeform of (member 1).model(5)).mesh[6].face[7].neighbor[8]>
+  [ 59] setlocal 0 .............................. set x to (the meshDeform of (member 1).model(5)).mesh[6].face[7].neighbor[8]
+  [ 61] pushint8 1 .............................. <1>
+  [ 63] pusharglist 1 ........................... <1>
+  [ 65] extcall 4 ............................... <member 1>
+  [ 67] pushint8 5 .............................. <5>
+  [ 69] pusharglist 2 ........................... <member 1, 5>
+  [ 71] objcall 5 ............................... <(member 1).model(5)>
+  [ 73] getchainedprop 6 ........................ <the meshDeform of (member 1).model(5)>
+  [ 75] pushsymb 7 .............................. <#mesh>
+  [ 77] pushint8 6 .............................. <6>
+  [ 79] pusharglist 3 ........................... <the meshDeform of (member 1).model(5), #mesh, 6>
+  [ 81] objcall 8 ............................... <(the meshDeform of (member 1).model(5)).mesh[6]>
+  [ 83] pushsymb 165 ............................ <#face>
+  [ 85] pushint8 7 .............................. <7>
+  [ 87] pusharglist 3 ........................... <(the meshDeform of (member 1).model(5)).mesh[6], #face, 7>
+  [ 89] objcall 8 ............................... <(the meshDeform of (member 1).model(5)).mesh[6].face[7]>
+  [ 91] pushsymb 265 ............................ <#neighbor>
+  [ 94] pushint8 8 .............................. <8>
+  [ 96] getlocal 0 .............................. <x>
+  [ 98] pusharglistnoret 4 ...................... <(the meshDeform of (member 1).model(5)).mesh[6].face[7], #neighbor, 8, x>
+  [100] objcall 86 .............................. set (the meshDeform of (member 1).model(5)).mesh[6].face[7].neighbor[8] to x
+  [102] pushint8 1 .............................. <1>
+  [104] pusharglist 1 ........................... <1>
+  [106] extcall 4 ............................... <member 1>
+  [108] pushint8 5 .............................. <5>
+  [110] pusharglist 2 ........................... <member 1, 5>
+  [112] objcall 5 ............................... <(member 1).model(5)>
+  [114] getchainedprop 6 ........................ <the meshDeform of (member 1).model(5)>
+  [116] pushsymb 7 .............................. <#mesh>
+  [118] pushint8 6 .............................. <6>
+  [120] pusharglist 3 ........................... <the meshDeform of (member 1).model(5), #mesh, 6>
+  [122] objcall 8 ............................... <(the meshDeform of (member 1).model(5)).mesh[6]>
+  [124] pushsymb 165 ............................ <#face>
+  [126] pushint8 7 .............................. <7>
+  [128] pusharglist 3 ........................... <(the meshDeform of (member 1).model(5)).mesh[6], #face, 7>
+  [130] objcall 8 ............................... <(the meshDeform of (member 1).model(5)).mesh[6].face[7]>
+  [132] getobjprop 265 .......................... <the neighbor of (the meshDeform of (member 1).model(5)).mesh[6].face[7]>
+  [135] setlocal 0 .............................. set x to the neighbor of (the meshDeform of (member 1).model(5)).mesh[6].face[7]
+  [137] pushint8 1 .............................. <1>
+  [139] pusharglist 1 ........................... <1>
+  [141] extcall 4 ............................... <member 1>
+  [143] pushint8 5 .............................. <5>
+  [145] pusharglist 2 ........................... <member 1, 5>
+  [147] objcall 5 ............................... <(member 1).model(5)>
+  [149] getchainedprop 6 ........................ <the meshDeform of (member 1).model(5)>
+  [151] pushsymb 7 .............................. <#mesh>
+  [153] pushint8 6 .............................. <6>
+  [155] pusharglist 3 ........................... <the meshDeform of (member 1).model(5), #mesh, 6>
+  [157] objcall 8 ............................... <(the meshDeform of (member 1).model(5)).mesh[6]>
+  [159] pushsymb 165 ............................ <#face>
+  [161] pushint8 7 .............................. <7>
+  [163] pusharglist 3 ........................... <(the meshDeform of (member 1).model(5)).mesh[6], #face, 7>
+  [165] objcall 8 ............................... <(the meshDeform of (member 1).model(5)).mesh[6].face[7]>
+  [167] getlocal 0 .............................. <x>
+  [169] setobjprop 265 .......................... set the neighbor of (the meshDeform of (member 1).model(5)).mesh[6].face[7] to x
+  [172] pushint8 1 .............................. <1>
+  [174] pusharglist 1 ........................... <1>
+  [176] extcall 4 ............................... <member 1>
+  [178] pushint8 5 .............................. <5>
+  [180] pusharglist 2 ........................... <member 1, 5>
+  [182] objcall 37 .............................. <(member 1).modelResource(5)>
+  [184] pushsymb 165 ............................ <#face>
+  [186] pushint8 6 .............................. <6>
+  [188] pusharglist 3 ........................... <(member 1).modelResource(5), #face, 6>
+  [190] objcall 8 ............................... <(member 1).modelResource(5).face[6]>
+  [192] getobjprop 166 .......................... <the colors of (member 1).modelResource(5).face[6]>
+  [194] setlocal 0 .............................. set x to the colors of (member 1).modelResource(5).face[6]
+  [196] pushint8 1 .............................. <1>
+  [198] pusharglist 1 ........................... <1>
+  [200] extcall 4 ............................... <member 1>
+  [202] pushint8 5 .............................. <5>
+  [204] pusharglist 2 ........................... <member 1, 5>
+  [206] objcall 37 .............................. <(member 1).modelResource(5)>
+  [208] pushsymb 165 ............................ <#face>
+  [210] pushint8 6 .............................. <6>
+  [212] pusharglist 3 ........................... <(member 1).modelResource(5), #face, 6>
+  [214] objcall 8 ............................... <(member 1).modelResource(5).face[6]>
+  [216] getlocal 0 .............................. <x>
+  [218] setobjprop 166 .......................... set the colors of (member 1).modelResource(5).face[6] to x
+  [220] pushint8 1 .............................. <1>
+  [222] pusharglist 1 ........................... <1>
+  [224] extcall 4 ............................... <member 1>
+  [226] pushint8 5 .............................. <5>
+  [228] pusharglist 2 ........................... <member 1, 5>
+  [230] objcall 37 .............................. <(member 1).modelResource(5)>
+  [232] pushsymb 165 ............................ <#face>
+  [234] pushint8 6 .............................. <6>
+  [236] pusharglist 3 ........................... <(member 1).modelResource(5), #face, 6>
+  [238] objcall 8 ............................... <(member 1).modelResource(5).face[6]>
+  [240] getobjprop 266 .......................... <the normals of (member 1).modelResource(5).face[6]>
+  [243] setlocal 0 .............................. set x to the normals of (member 1).modelResource(5).face[6]
+  [245] pushint8 1 .............................. <1>
+  [247] pusharglist 1 ........................... <1>
+  [249] extcall 4 ............................... <member 1>
+  [251] pushint8 5 .............................. <5>
+  [253] pusharglist 2 ........................... <member 1, 5>
+  [255] objcall 37 .............................. <(member 1).modelResource(5)>
+  [257] pushsymb 165 ............................ <#face>
+  [259] pushint8 6 .............................. <6>
+  [261] pusharglist 3 ........................... <(member 1).modelResource(5), #face, 6>
+  [263] objcall 8 ............................... <(member 1).modelResource(5).face[6]>
+  [265] getlocal 0 .............................. <x>
+  [267] setobjprop 266 .......................... set the normals of (member 1).modelResource(5).face[6] to x
+  [270] pushint8 1 .............................. <1>
+  [272] pusharglist 1 ........................... <1>
+  [274] extcall 4 ............................... <member 1>
+  [276] pushint8 5 .............................. <5>
+  [278] pusharglist 2 ........................... <member 1, 5>
+  [280] objcall 37 .............................. <(member 1).modelResource(5)>
+  [282] pushsymb 165 ............................ <#face>
+  [284] pushint8 6 .............................. <6>
+  [286] pusharglist 3 ........................... <(member 1).modelResource(5), #face, 6>
+  [288] objcall 8 ............................... <(member 1).modelResource(5).face[6]>
+  [290] getobjprop 31 ........................... <the shader of (member 1).modelResource(5).face[6]>
+  [292] setlocal 0 .............................. set x to the shader of (member 1).modelResource(5).face[6]
+  [294] pushint8 1 .............................. <1>
+  [296] pusharglist 1 ........................... <1>
+  [298] extcall 4 ............................... <member 1>
+  [300] pushint8 5 .............................. <5>
+  [302] pusharglist 2 ........................... <member 1, 5>
+  [304] objcall 37 .............................. <(member 1).modelResource(5)>
+  [306] pushsymb 165 ............................ <#face>
+  [308] pushint8 6 .............................. <6>
+  [310] pusharglist 3 ........................... <(member 1).modelResource(5), #face, 6>
+  [312] objcall 8 ............................... <(member 1).modelResource(5).face[6]>
+  [314] getlocal 0 .............................. <x>
+  [316] setobjprop 31 ........................... set the shader of (member 1).modelResource(5).face[6] to x
+  [318] pushint8 1 .............................. <1>
+  [320] pusharglist 1 ........................... <1>
+  [322] extcall 4 ............................... <member 1>
+  [324] pushint8 5 .............................. <5>
+  [326] pusharglist 2 ........................... <member 1, 5>
+  [328] objcall 37 .............................. <(member 1).modelResource(5)>
+  [330] pushsymb 165 ............................ <#face>
+  [332] pushint8 6 .............................. <6>
+  [334] pusharglist 3 ........................... <(member 1).modelResource(5), #face, 6>
+  [336] objcall 8 ............................... <(member 1).modelResource(5).face[6]>
+  [338] getobjprop 267 .......................... <the textureCoordinates of (member 1).modelResource(5).face[6]>
+  [341] setlocal 0 .............................. set x to the textureCoordinates of (member 1).modelResource(5).face[6]
+  [343] pushint8 1 .............................. <1>
+  [345] pusharglist 1 ........................... <1>
+  [347] extcall 4 ............................... <member 1>
+  [349] pushint8 5 .............................. <5>
+  [351] pusharglist 2 ........................... <member 1, 5>
+  [353] objcall 37 .............................. <(member 1).modelResource(5)>
+  [355] pushsymb 165 ............................ <#face>
+  [357] pushint8 6 .............................. <6>
+  [359] pusharglist 3 ........................... <(member 1).modelResource(5), #face, 6>
+  [361] objcall 8 ............................... <(member 1).modelResource(5).face[6]>
+  [363] getlocal 0 .............................. <x>
+  [365] setobjprop 267 .......................... set the textureCoordinates of (member 1).modelResource(5).face[6] to x
+  [368] pushint8 1 .............................. <1>
+  [370] pusharglist 1 ........................... <1>
+  [372] extcall 4 ............................... <member 1>
+  [374] pushint8 5 .............................. <5>
+  [376] pusharglist 2 ........................... <member 1, 5>
+  [378] objcall 37 .............................. <(member 1).modelResource(5)>
+  [380] pushsymb 165 ............................ <#face>
+  [382] pushint8 6 .............................. <6>
+  [384] pusharglist 3 ........................... <(member 1).modelResource(5), #face, 6>
+  [386] objcall 8 ............................... <(member 1).modelResource(5).face[6]>
+  [388] getobjprop 268 .......................... <the vertices of (member 1).modelResource(5).face[6]>
+  [391] setlocal 0 .............................. set x to the vertices of (member 1).modelResource(5).face[6]
+  [393] pushint8 1 .............................. <1>
+  [395] pusharglist 1 ........................... <1>
+  [397] extcall 4 ............................... <member 1>
+  [399] pushint8 5 .............................. <5>
+  [401] pusharglist 2 ........................... <member 1, 5>
+  [403] objcall 37 .............................. <(member 1).modelResource(5)>
+  [405] pushsymb 165 ............................ <#face>
+  [407] pushint8 6 .............................. <6>
+  [409] pusharglist 3 ........................... <(member 1).modelResource(5), #face, 6>
+  [411] objcall 8 ............................... <(member 1).modelResource(5).face[6]>
+  [413] getlocal 0 .............................. <x>
+  [415] setobjprop 268 .......................... set the vertices of (member 1).modelResource(5).face[6] to x
+  [418] pushint8 1 .............................. <1>
+  [420] pusharglist 1 ........................... <1>
+  [422] extcall 4 ............................... <member 1>
+  [424] pushint8 5 .............................. <5>
+  [426] pusharglist 2 ........................... <member 1, 5>
+  [428] objcall 5 ............................... <(member 1).model(5)>
+  [430] getchainedprop 6 ........................ <the meshDeform of (member 1).model(5)>
+  [432] pushsymb 165 ............................ <#face>
+  [434] pusharglist 2 ........................... <the meshDeform of (member 1).model(5), #face>
+  [436] objcall 70 .............................. <the count of the face of the meshDeform of (member 1).model(5)>
+  [438] setlocal 0 .............................. set x to the count of the face of the meshDeform of (member 1).model(5)
+  [440] pushint8 1 .............................. <1>
+  [442] pusharglist 1 ........................... <1>
+  [444] extcall 4 ............................... <member 1>
+  [446] pushint8 5 .............................. <5>
+  [448] pusharglist 2 ........................... <member 1, 5>
+  [450] objcall 5 ............................... <(member 1).model(5)>
+  [452] getchainedprop 6 ........................ <the meshDeform of (member 1).model(5)>
+  [454] pushsymb 7 .............................. <#mesh>
+  [456] pushint8 6 .............................. <6>
+  [458] pusharglist 3 ........................... <the meshDeform of (member 1).model(5), #mesh, 6>
+  [460] objcall 8 ............................... <(the meshDeform of (member 1).model(5)).mesh[6]>
+  [462] pushsymb 165 ............................ <#face>
+  [464] pusharglist 2 ........................... <(the meshDeform of (member 1).model(5)).mesh[6], #face>
+  [466] objcall 70 .............................. <the count of the face of (the meshDeform of (member 1).model(5)).mesh[6]>
+  [468] setlocal 0 .............................. set x to the count of the face of (the meshDeform of (member 1).model(5)).mesh[6]
+  [470] pushint8 1 .............................. <1>
+  [472] pusharglist 1 ........................... <1>
+  [474] extcall 4 ............................... <member 1>
+  [476] pushint8 5 .............................. <5>
+  [478] pusharglist 2 ........................... <member 1, 5>
+  [480] objcall 5 ............................... <(member 1).model(5)>
+  [482] getchainedprop 6 ........................ <the meshDeform of (member 1).model(5)>
+  [484] pushsymb 7 .............................. <#mesh>
+  [486] pushint8 6 .............................. <6>
+  [488] pusharglist 3 ........................... <the meshDeform of (member 1).model(5), #mesh, 6>
+  [490] objcall 8 ............................... <(the meshDeform of (member 1).model(5)).mesh[6]>
+  [492] pushsymb 165 ............................ <#face>
+  [494] pushint8 7 .............................. <7>
+  [496] pusharglist 3 ........................... <(the meshDeform of (member 1).model(5)).mesh[6], #face, 7>
+  [498] objcall 67 .............................. <(the meshDeform of (member 1).model(5)).mesh[6].face[7]>
+  [500] setlocal 0 .............................. set x to (the meshDeform of (member 1).model(5)).mesh[6].face[7]
+  [502] pushint8 1 .............................. <1>
+  [504] pusharglist 1 ........................... <1>
+  [506] extcall 4 ............................... <member 1>
+  [508] pushint8 5 .............................. <5>
+  [510] pusharglist 2 ........................... <member 1, 5>
+  [512] objcall 5 ............................... <(member 1).model(5)>
+  [514] getchainedprop 6 ........................ <the meshDeform of (member 1).model(5)>
+  [516] pushsymb 7 .............................. <#mesh>
+  [518] pushint8 6 .............................. <6>
+  [520] pusharglist 3 ........................... <the meshDeform of (member 1).model(5), #mesh, 6>
+  [522] objcall 8 ............................... <(the meshDeform of (member 1).model(5)).mesh[6]>
+  [524] pushsymb 165 ............................ <#face>
+  [526] pushint8 7 .............................. <7>
+  [528] getlocal 0 .............................. <x>
+  [530] pusharglistnoret 4 ...................... <(the meshDeform of (member 1).model(5)).mesh[6], #face, 7, x>
+  [532] objcall 86 .............................. set (the meshDeform of (member 1).model(5)).mesh[6].face[7] to x
+  [534] ret
+end

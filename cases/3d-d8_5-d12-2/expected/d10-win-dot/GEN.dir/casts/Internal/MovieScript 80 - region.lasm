@@ -1,0 +1,29 @@
+on test80
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 6 ............................... <member(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member(1), 5>
+  [ 10] objcall 17 .............................. <member(1).modelResource(5)>
+  [ 12] getchainedprop 18 ....................... <member(1).modelResource(5).emitter>
+  [ 14] getobjprop 181 .......................... <member(1).modelResource(5).emitter.region>
+  [ 16] setlocal 0 .............................. x = member(1).modelResource(5).emitter.region
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pusharglist 1 ........................... <1>
+  [ 22] extcall 6 ............................... <member(1)>
+  [ 24] pushint8 5 .............................. <5>
+  [ 26] pusharglist 2 ........................... <member(1), 5>
+  [ 28] objcall 17 .............................. <member(1).modelResource(5)>
+  [ 30] getchainedprop 18 ....................... <member(1).modelResource(5).emitter>
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] setobjprop 181 .......................... member(1).modelResource(5).emitter.region = x
+  [ 36] getlocal 0 .............................. <x>
+  [ 38] getchainedprop 18 ....................... <x.emitter>
+  [ 40] getobjprop 181 .......................... <x.emitter.region>
+  [ 42] setlocal 0 .............................. x = x.emitter.region
+  [ 44] getlocal 0 .............................. <x>
+  [ 46] getchainedprop 18 ....................... <x.emitter>
+  [ 48] getlocal 0 .............................. <x>
+  [ 50] setobjprop 181 .......................... x.emitter.region = x
+  [ 52] ret
+end

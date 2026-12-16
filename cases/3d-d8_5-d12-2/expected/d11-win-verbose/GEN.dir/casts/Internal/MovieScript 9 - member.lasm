@@ -1,0 +1,71 @@
+on test9
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 7 ............................... <member 1>
+  [  6] pushcons 0 .............................. <"abc">
+  [  8] pusharglist 2 ........................... <member 1, "abc">
+  [ 10] objcall 30 .............................. <(member 1).texture("abc")>
+  [ 12] getobjprop 7 ............................ <the member of (member 1).texture("abc")>
+  [ 14] setlocal 0 .............................. set x to the member of (member 1).texture("abc")
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] pusharglist 1 ........................... <1>
+  [ 20] extcall 7 ............................... <member 1>
+  [ 22] pushcons 0 .............................. <"abc">
+  [ 24] pusharglist 2 ........................... <member 1, "abc">
+  [ 26] objcall 30 .............................. <(member 1).texture("abc")>
+  [ 28] getlocal 0 .............................. <x>
+  [ 30] setobjprop 7 ............................ set the member of (member 1).texture("abc") to x
+  [ 32] pushint8 1 .............................. <1>
+  [ 34] pusharglist 1 ........................... <1>
+  [ 36] extcall 7 ............................... <member 1>
+  [ 38] pushint8 5 .............................. <5>
+  [ 40] pusharglist 2 ........................... <member 1, 5>
+  [ 42] objcall 11 .............................. <(member 1).model(5)>
+  [ 44] getchainedprop 31 ....................... <the shader of (member 1).model(5)>
+  [ 46] getchainedprop 30 ....................... <the texture of the shader of (member 1).model(5)>
+  [ 48] getobjprop 7 ............................ <the member of the texture of the shader of (member 1).model(5)>
+  [ 50] setlocal 0 .............................. set x to the member of the texture of the shader of (member 1).model(5)
+  [ 52] pushint8 1 .............................. <1>
+  [ 54] pusharglist 1 ........................... <1>
+  [ 56] extcall 7 ............................... <member 1>
+  [ 58] pushint8 5 .............................. <5>
+  [ 60] pusharglist 2 ........................... <member 1, 5>
+  [ 62] objcall 11 .............................. <(member 1).model(5)>
+  [ 64] getchainedprop 31 ....................... <the shader of (member 1).model(5)>
+  [ 66] getchainedprop 30 ....................... <the texture of the shader of (member 1).model(5)>
+  [ 68] getlocal 0 .............................. <x>
+  [ 70] setobjprop 7 ............................ set the member of the texture of the shader of (member 1).model(5) to x
+  [ 72] pushint8 1 .............................. <1>
+  [ 74] pusharglist 1 ........................... <1>
+  [ 76] extcall 7 ............................... <member 1>
+  [ 78] pushint8 5 .............................. <5>
+  [ 80] pusharglist 2 ........................... <member 1, 5>
+  [ 82] objcall 11 .............................. <(member 1).model(5)>
+  [ 84] pushsymb 32 ............................. <#shaderList>
+  [ 86] pushint8 6 .............................. <6>
+  [ 88] pusharglist 3 ........................... <(member 1).model(5), #shaderList, 6>
+  [ 90] objcall 4 ............................... <(member 1).model(5).shaderList[6]>
+  [ 92] pushsymb 33 ............................. <#textureList>
+  [ 94] pushint8 7 .............................. <7>
+  [ 96] pusharglist 3 ........................... <(member 1).model(5).shaderList[6], #textureList, 7>
+  [ 98] objcall 4 ............................... <(member 1).model(5).shaderList[6].textureList[7]>
+  [100] getobjprop 7 ............................ <the member of (member 1).model(5).shaderList[6].textureList[7]>
+  [102] setlocal 0 .............................. set x to the member of (member 1).model(5).shaderList[6].textureList[7]
+  [104] pushint8 1 .............................. <1>
+  [106] pusharglist 1 ........................... <1>
+  [108] extcall 7 ............................... <member 1>
+  [110] pushint8 5 .............................. <5>
+  [112] pusharglist 2 ........................... <member 1, 5>
+  [114] objcall 11 .............................. <(member 1).model(5)>
+  [116] pushsymb 32 ............................. <#shaderList>
+  [118] pushint8 6 .............................. <6>
+  [120] pusharglist 3 ........................... <(member 1).model(5), #shaderList, 6>
+  [122] objcall 4 ............................... <(member 1).model(5).shaderList[6]>
+  [124] pushsymb 33 ............................. <#textureList>
+  [126] pushint8 7 .............................. <7>
+  [128] pusharglist 3 ........................... <(member 1).model(5).shaderList[6], #textureList, 7>
+  [130] objcall 4 ............................... <(member 1).model(5).shaderList[6].textureList[7]>
+  [132] getlocal 0 .............................. <x>
+  [134] setobjprop 7 ............................ set the member of (member 1).model(5).shaderList[6].textureList[7] to x
+  [136] ret
+end

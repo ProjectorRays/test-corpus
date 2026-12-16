@@ -1,0 +1,19 @@
+on test146
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member(1), 5>
+  [ 10] objcall 37 .............................. <member(1).modelResource(5)>
+  [ 12] getobjprop 336 .......................... <member(1).modelResource(5).lifeTime>
+  [ 15] setlocal 0 .............................. x = member(1).modelResource(5).lifeTime
+  [ 17] pushint8 1 .............................. <1>
+  [ 19] pusharglist 1 ........................... <1>
+  [ 21] extcall 4 ............................... <member(1)>
+  [ 23] pushint8 5 .............................. <5>
+  [ 25] pusharglist 2 ........................... <member(1), 5>
+  [ 27] objcall 37 .............................. <member(1).modelResource(5)>
+  [ 29] getlocal 0 .............................. <x>
+  [ 31] setobjprop 336 .......................... member(1).modelResource(5).lifeTime = x
+  [ 34] ret
+end

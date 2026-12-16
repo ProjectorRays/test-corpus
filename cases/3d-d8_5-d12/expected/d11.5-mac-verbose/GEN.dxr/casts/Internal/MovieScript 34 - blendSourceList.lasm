@@ -1,0 +1,115 @@
+on test34
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 31 .............................. <(member 1).shader(5)>
+  [ 12] pushsymb 100 ............................ <#blendSourceList>
+  [ 14] pushint8 6 .............................. <6>
+  [ 16] pusharglist 3 ........................... <(member 1).shader(5), #blendSourceList, 6>
+  [ 18] objcall 67 .............................. <(member 1).shader(5).blendSourceList[6]>
+  [ 20] setlocal 0 .............................. set x to (member 1).shader(5).blendSourceList[6]
+  [ 22] pushint8 1 .............................. <1>
+  [ 24] pusharglist 1 ........................... <1>
+  [ 26] extcall 4 ............................... <member 1>
+  [ 28] pushint8 5 .............................. <5>
+  [ 30] pusharglist 2 ........................... <member 1, 5>
+  [ 32] objcall 31 .............................. <(member 1).shader(5)>
+  [ 34] pushsymb 100 ............................ <#blendSourceList>
+  [ 36] pushint8 6 .............................. <6>
+  [ 38] getlocal 0 .............................. <x>
+  [ 40] pusharglistnoret 4 ...................... <(member 1).shader(5), #blendSourceList, 6, x>
+  [ 42] objcall 86 .............................. set (member 1).shader(5).blendSourceList[6] to x
+  [ 44] pushint8 1 .............................. <1>
+  [ 46] pusharglist 1 ........................... <1>
+  [ 48] extcall 4 ............................... <member 1>
+  [ 50] pushint8 5 .............................. <5>
+  [ 52] pusharglist 2 ........................... <member 1, 5>
+  [ 54] objcall 5 ............................... <(member 1).model(5)>
+  [ 56] getchainedprop 31 ....................... <the shader of (member 1).model(5)>
+  [ 58] pushsymb 100 ............................ <#blendSourceList>
+  [ 60] pushint8 6 .............................. <6>
+  [ 62] pusharglist 3 ........................... <the shader of (member 1).model(5), #blendSourceList, 6>
+  [ 64] objcall 67 .............................. <(the shader of (member 1).model(5)).blendSourceList[6]>
+  [ 66] setlocal 0 .............................. set x to (the shader of (member 1).model(5)).blendSourceList[6]
+  [ 68] pushint8 1 .............................. <1>
+  [ 70] pusharglist 1 ........................... <1>
+  [ 72] extcall 4 ............................... <member 1>
+  [ 74] pushint8 5 .............................. <5>
+  [ 76] pusharglist 2 ........................... <member 1, 5>
+  [ 78] objcall 5 ............................... <(member 1).model(5)>
+  [ 80] getchainedprop 31 ....................... <the shader of (member 1).model(5)>
+  [ 82] pushsymb 100 ............................ <#blendSourceList>
+  [ 84] pushint8 6 .............................. <6>
+  [ 86] getlocal 0 .............................. <x>
+  [ 88] pusharglistnoret 4 ...................... <the shader of (member 1).model(5), #blendSourceList, 6, x>
+  [ 90] objcall 86 .............................. set (the shader of (member 1).model(5)).blendSourceList[6] to x
+  [ 92] pushint8 1 .............................. <1>
+  [ 94] pusharglist 1 ........................... <1>
+  [ 96] extcall 4 ............................... <member 1>
+  [ 98] pushint8 5 .............................. <5>
+  [100] pusharglist 2 ........................... <member 1, 5>
+  [102] objcall 5 ............................... <(member 1).model(5)>
+  [104] getchainedprop 31 ....................... <the shader of (member 1).model(5)>
+  [106] getobjprop 100 .......................... <the blendSourceList of the shader of (member 1).model(5)>
+  [108] setlocal 0 .............................. set x to the blendSourceList of the shader of (member 1).model(5)
+  [110] pushint8 1 .............................. <1>
+  [112] pusharglist 1 ........................... <1>
+  [114] extcall 4 ............................... <member 1>
+  [116] pushint8 5 .............................. <5>
+  [118] pusharglist 2 ........................... <member 1, 5>
+  [120] objcall 5 ............................... <(member 1).model(5)>
+  [122] getchainedprop 31 ....................... <the shader of (member 1).model(5)>
+  [124] getlocal 0 .............................. <x>
+  [126] setobjprop 100 .......................... set the blendSourceList of the shader of (member 1).model(5) to x
+  [128] pushint8 1 .............................. <1>
+  [130] pusharglist 1 ........................... <1>
+  [132] extcall 4 ............................... <member 1>
+  [134] pushint8 5 .............................. <5>
+  [136] pusharglist 2 ........................... <member 1, 5>
+  [138] objcall 5 ............................... <(member 1).model(5)>
+  [140] pushsymb 33 ............................. <#shaderList>
+  [142] pushint8 6 .............................. <6>
+  [144] pusharglist 3 ........................... <(member 1).model(5), #shaderList, 6>
+  [146] objcall 8 ............................... <(member 1).model(5).shaderList[6]>
+  [148] pushsymb 100 ............................ <#blendSourceList>
+  [150] pushint8 6 .............................. <6>
+  [152] pusharglist 3 ........................... <(member 1).model(5).shaderList[6], #blendSourceList, 6>
+  [154] objcall 67 .............................. <(member 1).model(5).shaderList[6].blendSourceList[6]>
+  [156] setlocal 0 .............................. set x to (member 1).model(5).shaderList[6].blendSourceList[6]
+  [158] pushint8 1 .............................. <1>
+  [160] pusharglist 1 ........................... <1>
+  [162] extcall 4 ............................... <member 1>
+  [164] pushint8 5 .............................. <5>
+  [166] pusharglist 2 ........................... <member 1, 5>
+  [168] objcall 5 ............................... <(member 1).model(5)>
+  [170] pushsymb 33 ............................. <#shaderList>
+  [172] pushint8 6 .............................. <6>
+  [174] pusharglist 3 ........................... <(member 1).model(5), #shaderList, 6>
+  [176] objcall 8 ............................... <(member 1).model(5).shaderList[6]>
+  [178] pushsymb 100 ............................ <#blendSourceList>
+  [180] pushint8 6 .............................. <6>
+  [182] getlocal 0 .............................. <x>
+  [184] pusharglistnoret 4 ...................... <(member 1).model(5).shaderList[6], #blendSourceList, 6, x>
+  [186] objcall 86 .............................. set (member 1).model(5).shaderList[6].blendSourceList[6] to x
+  [188] pushint8 1 .............................. <1>
+  [190] pusharglist 1 ........................... <1>
+  [192] extcall 4 ............................... <member 1>
+  [194] pushint8 5 .............................. <5>
+  [196] pusharglist 2 ........................... <member 1, 5>
+  [198] objcall 5 ............................... <(member 1).model(5)>
+  [200] getchainedprop 33 ....................... <the shaderList of (member 1).model(5)>
+  [202] getobjprop 100 .......................... <the blendSourceList of the shaderList of (member 1).model(5)>
+  [204] setlocal 0 .............................. set x to the blendSourceList of the shaderList of (member 1).model(5)
+  [206] pushint8 1 .............................. <1>
+  [208] pusharglist 1 ........................... <1>
+  [210] extcall 4 ............................... <member 1>
+  [212] pushint8 5 .............................. <5>
+  [214] pusharglist 2 ........................... <member 1, 5>
+  [216] objcall 5 ............................... <(member 1).model(5)>
+  [218] getchainedprop 33 ....................... <the shaderList of (member 1).model(5)>
+  [220] getlocal 0 .............................. <x>
+  [222] setobjprop 100 .......................... set the blendSourceList of the shaderList of (member 1).model(5) to x
+  [224] ret
+end

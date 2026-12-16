@@ -1,0 +1,31 @@
+on test101
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 7 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 2 ............................... <(member 1).camera(5)>
+  [ 12] getobjprop 223 .......................... <the rootNode of (member 1).camera(5)>
+  [ 14] setlocal 0 .............................. set x to the rootNode of (member 1).camera(5)
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] pusharglist 1 ........................... <1>
+  [ 20] extcall 7 ............................... <member 1>
+  [ 22] pushint8 5 .............................. <5>
+  [ 24] pusharglist 2 ........................... <member 1, 5>
+  [ 26] objcall 2 ............................... <(member 1).camera(5)>
+  [ 28] getlocal 0 .............................. <x>
+  [ 30] setobjprop 223 .......................... set the rootNode of (member 1).camera(5) to x
+  [ 32] pushint8 1 .............................. <1>
+  [ 34] pusharglist 1 ........................... <1>
+  [ 36] extcall 1 ............................... <sprite(1)>
+  [ 38] getchainedprop 2 ........................ <the camera of sprite(1)>
+  [ 40] getobjprop 223 .......................... <the rootNode of the camera of sprite(1)>
+  [ 42] setlocal 0 .............................. set x to the rootNode of the camera of sprite(1)
+  [ 44] pushint8 1 .............................. <1>
+  [ 46] pusharglist 1 ........................... <1>
+  [ 48] extcall 1 ............................... <sprite(1)>
+  [ 50] getobjprop 2 ............................ <the camera of sprite(1)>
+  [ 52] getlocal 0 .............................. <x>
+  [ 54] setobjprop 223 .......................... set the rootNode of the camera of sprite(1) to x
+  [ 56] ret
+end

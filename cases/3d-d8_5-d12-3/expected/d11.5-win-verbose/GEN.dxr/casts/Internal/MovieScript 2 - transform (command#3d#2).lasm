@@ -1,0 +1,24 @@
+on test2
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 5 ............................... <(member 1).node(5)>
+  [ 12] getobjprop 6 ............................ <the transform of (member 1).node(5)>
+  [ 14] setlocal 0 .............................. set x to the transform of (member 1).node(5)
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] pusharglist 1 ........................... <1>
+  [ 20] extcall 4 ............................... <member 1>
+  [ 22] pushint8 5 .............................. <5>
+  [ 24] pusharglist 2 ........................... <member 1, 5>
+  [ 26] objcall 7 ............................... <(member 1).model(5)>
+  [ 28] getchainedprop 8 ........................ <the bonesPlayer of (member 1).model(5)>
+  [ 30] pushsymb 9 .............................. <#bone>
+  [ 32] pushint8 6 .............................. <6>
+  [ 34] pusharglist 3 ........................... <the bonesPlayer of (member 1).model(5), #bone, 6>
+  [ 36] objcall 10 .............................. <(the bonesPlayer of (member 1).model(5)).bone[6]>
+  [ 38] getobjprop 6 ............................ <the transform of (the bonesPlayer of (member 1).model(5)).bone[6]>
+  [ 40] setlocal 0 .............................. set x to the transform of (the bonesPlayer of (member 1).model(5)).bone[6]
+  [ 42] ret
+end

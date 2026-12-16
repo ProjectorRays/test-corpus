@@ -1,0 +1,55 @@
+on test116
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 6 ............................... <member(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member(1), 5>
+  [ 10] objcall 10 .............................. <member(1).model(5)>
+  [ 12] getchainedprop 246 ...................... <member(1).model(5).toon>
+  [ 14] getobjprop 249 .......................... <member(1).model(5).toon.shadowStrength>
+  [ 16] setlocal 0 .............................. x = member(1).model(5).toon.shadowStrength
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pusharglist 1 ........................... <1>
+  [ 22] extcall 6 ............................... <member(1)>
+  [ 24] pushint8 5 .............................. <5>
+  [ 26] pusharglist 2 ........................... <member(1), 5>
+  [ 28] objcall 10 .............................. <member(1).model(5)>
+  [ 30] getchainedprop 246 ...................... <member(1).model(5).toon>
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] setobjprop 249 .......................... member(1).model(5).toon.shadowStrength = x
+  [ 36] pushint8 1 .............................. <1>
+  [ 38] pusharglist 1 ........................... <1>
+  [ 40] extcall 6 ............................... <member(1)>
+  [ 42] pushint8 5 .............................. <5>
+  [ 44] pusharglist 2 ........................... <member(1), 5>
+  [ 46] objcall 10 .............................. <member(1).model(5)>
+  [ 48] getchainedprop 30 ....................... <member(1).model(5).shader>
+  [ 50] getobjprop 249 .......................... <member(1).model(5).shader.shadowStrength>
+  [ 52] setlocal 0 .............................. x = member(1).model(5).shader.shadowStrength
+  [ 54] pushint8 1 .............................. <1>
+  [ 56] pusharglist 1 ........................... <1>
+  [ 58] extcall 6 ............................... <member(1)>
+  [ 60] pushint8 5 .............................. <5>
+  [ 62] pusharglist 2 ........................... <member(1), 5>
+  [ 64] objcall 10 .............................. <member(1).model(5)>
+  [ 66] getchainedprop 30 ....................... <member(1).model(5).shader>
+  [ 68] getlocal 0 .............................. <x>
+  [ 70] setobjprop 249 .......................... member(1).model(5).shader.shadowStrength = x
+  [ 72] pushint8 1 .............................. <1>
+  [ 74] pusharglist 1 ........................... <1>
+  [ 76] extcall 6 ............................... <member(1)>
+  [ 78] pushint8 5 .............................. <5>
+  [ 80] pusharglist 2 ........................... <member(1), 5>
+  [ 82] objcall 30 .............................. <member(1).shader(5)>
+  [ 84] getobjprop 249 .......................... <member(1).shader(5).shadowStrength>
+  [ 86] setlocal 0 .............................. x = member(1).shader(5).shadowStrength
+  [ 88] pushint8 1 .............................. <1>
+  [ 90] pusharglist 1 ........................... <1>
+  [ 92] extcall 6 ............................... <member(1)>
+  [ 94] pushint8 5 .............................. <5>
+  [ 96] pusharglist 2 ........................... <member(1), 5>
+  [ 98] objcall 30 .............................. <member(1).shader(5)>
+  [100] getlocal 0 .............................. <x>
+  [102] setobjprop 249 .......................... member(1).shader(5).shadowStrength = x
+  [104] ret
+end

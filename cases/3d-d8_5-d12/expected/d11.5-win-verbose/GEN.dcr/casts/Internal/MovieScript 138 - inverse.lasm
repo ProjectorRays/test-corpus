@@ -1,0 +1,60 @@
+on test138
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 5 ............................... <(member 1).model(5)>
+  [ 12] getchainedprop 60 ....................... <the transform of (member 1).model(5)>
+  [ 14] pusharglistnoret 1 ...................... <the transform of (member 1).model(5)>
+  [ 16] objcall 321 ............................. (the transform of (member 1).model(5)).inverse()
+  [ 19] pushint8 1 .............................. <1>
+  [ 21] pusharglist 1 ........................... <1>
+  [ 23] extcall 4 ............................... <member 1>
+  [ 25] pushint8 5 .............................. <5>
+  [ 27] pusharglist 2 ........................... <member 1, 5>
+  [ 29] objcall 28 .............................. <(member 1).group(5)>
+  [ 31] getchainedprop 60 ....................... <the transform of (member 1).group(5)>
+  [ 33] pusharglistnoret 1 ...................... <the transform of (member 1).group(5)>
+  [ 35] objcall 321 ............................. (the transform of (member 1).group(5)).inverse()
+  [ 38] pushint8 1 .............................. <1>
+  [ 40] pusharglist 1 ........................... <1>
+  [ 42] extcall 4 ............................... <member 1>
+  [ 44] pushint8 5 .............................. <5>
+  [ 46] pusharglist 2 ........................... <member 1, 5>
+  [ 48] objcall 13 .............................. <(member 1).camera(5)>
+  [ 50] getchainedprop 60 ....................... <the transform of (member 1).camera(5)>
+  [ 52] pusharglistnoret 1 ...................... <the transform of (member 1).camera(5)>
+  [ 54] objcall 321 ............................. (the transform of (member 1).camera(5)).inverse()
+  [ 57] pushint8 1 .............................. <1>
+  [ 59] pusharglist 1 ........................... <1>
+  [ 61] extcall 12 .............................. <sprite(1)>
+  [ 63] pushint8 5 .............................. <5>
+  [ 65] pusharglist 2 ........................... <sprite(1), 5>
+  [ 67] objcall 13 .............................. <sprite(1).camera(5)>
+  [ 69] getchainedprop 60 ....................... <the transform of sprite(1).camera(5)>
+  [ 71] pusharglistnoret 1 ...................... <the transform of sprite(1).camera(5)>
+  [ 73] objcall 321 ............................. (the transform of sprite(1).camera(5)).inverse()
+  [ 76] pushint8 1 .............................. <1>
+  [ 78] pusharglist 1 ........................... <1>
+  [ 80] extcall 12 .............................. <sprite(1)>
+  [ 82] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [ 84] getchainedprop 60 ....................... <the transform of the camera of sprite(1)>
+  [ 86] pusharglistnoret 1 ...................... <the transform of the camera of sprite(1)>
+  [ 88] objcall 321 ............................. (the transform of the camera of sprite(1)).inverse()
+  [ 91] pushint8 1 .............................. <1>
+  [ 93] pusharglist 1 ........................... <1>
+  [ 95] extcall 4 ............................... <member 1>
+  [ 97] pushint8 5 .............................. <5>
+  [ 99] pusharglist 2 ........................... <member 1, 5>
+  [101] objcall 29 .............................. <(member 1).light(5)>
+  [103] getchainedprop 60 ....................... <the transform of (member 1).light(5)>
+  [105] pusharglistnoret 1 ...................... <the transform of (member 1).light(5)>
+  [107] objcall 321 ............................. (the transform of (member 1).light(5)).inverse()
+  [110] pushint8 1 .............................. <1>
+  [112] setlocal 0 .............................. set x to 1
+  [114] getlocal 0 .............................. <x>
+  [116] pusharglistnoret 1 ...................... <x>
+  [118] objcall 321 ............................. x.inverse()
+  [121] ret
+end

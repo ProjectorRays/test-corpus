@@ -1,0 +1,35 @@
+on test126
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 37 .............................. <(member 1).modelResource(5)>
+  [ 12] getobjprop 298 .......................... <the height of (member 1).modelResource(5)>
+  [ 15] setlocal 0 .............................. set x to the height of (member 1).modelResource(5)
+  [ 17] pushint8 1 .............................. <1>
+  [ 19] pusharglist 1 ........................... <1>
+  [ 21] extcall 4 ............................... <member 1>
+  [ 23] pushint8 5 .............................. <5>
+  [ 25] pusharglist 2 ........................... <member 1, 5>
+  [ 27] objcall 37 .............................. <(member 1).modelResource(5)>
+  [ 29] getlocal 0 .............................. <x>
+  [ 31] setobjprop 298 .......................... set the height of (member 1).modelResource(5) to x
+  [ 34] pushint8 1 .............................. <1>
+  [ 36] pusharglist 1 ........................... <1>
+  [ 38] extcall 4 ............................... <member 1>
+  [ 40] pushcons 0 .............................. <"abc">
+  [ 42] pusharglist 2 ........................... <member 1, "abc">
+  [ 44] objcall 168 ............................. <(member 1).texture("abc")>
+  [ 46] getobjprop 298 .......................... <the height of (member 1).texture("abc")>
+  [ 49] setlocal 0 .............................. set x to the height of (member 1).texture("abc")
+  [ 51] pushint8 1 .............................. <1>
+  [ 53] pusharglist 1 ........................... <1>
+  [ 55] extcall 4 ............................... <member 1>
+  [ 57] pushcons 0 .............................. <"abc">
+  [ 59] pusharglist 2 ........................... <member 1, "abc">
+  [ 61] objcall 168 ............................. <(member 1).texture("abc")>
+  [ 63] getlocal 0 .............................. <x>
+  [ 65] setobjprop 298 .......................... set the height of (member 1).texture("abc") to x
+  [ 68] ret
+end

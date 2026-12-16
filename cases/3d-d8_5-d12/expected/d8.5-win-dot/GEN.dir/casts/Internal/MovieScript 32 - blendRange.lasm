@@ -1,0 +1,29 @@
+on test32
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member(1), 5>
+  [ 10] objcall 37 .............................. <member(1).modelResource(5)>
+  [ 12] getchainedprop 94 ....................... <member(1).modelResource(5).blendRange>
+  [ 14] getobjprop 95 ........................... <member(1).modelResource(5).blendRange.start>
+  [ 16] setlocal 0 .............................. x = member(1).modelResource(5).blendRange.start
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pusharglist 1 ........................... <1>
+  [ 22] extcall 4 ............................... <member(1)>
+  [ 24] pushint8 5 .............................. <5>
+  [ 26] pusharglist 2 ........................... <member(1), 5>
+  [ 28] objcall 37 .............................. <member(1).modelResource(5)>
+  [ 30] getchainedprop 94 ....................... <member(1).modelResource(5).blendRange>
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] setobjprop 95 ........................... member(1).modelResource(5).blendRange.start = x
+  [ 36] getlocal 0 .............................. <x>
+  [ 38] getchainedprop 94 ....................... <x.blendRange>
+  [ 40] getobjprop 96 ........................... <x.blendRange.end>
+  [ 42] setlocal 0 .............................. x = x.blendRange.end
+  [ 44] getlocal 0 .............................. <x>
+  [ 46] getchainedprop 94 ....................... <x.blendRange>
+  [ 48] getlocal 0 .............................. <x>
+  [ 50] setobjprop 96 ........................... x.blendRange.end = x
+  [ 52] ret
+end

@@ -1,0 +1,163 @@
+on test88
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 6 ............................... <member(1)>
+  [  6] pushcons 0 .............................. <"abc">
+  [  8] pusharglist 2 ........................... <member(1), "abc">
+  [ 10] objcall 29 .............................. <member(1).texture("abc")>
+  [ 12] getobjprop 197 .......................... <member(1).texture("abc").renderFormat>
+  [ 14] setlocal 0 .............................. x = member(1).texture("abc").renderFormat
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] pusharglist 1 ........................... <1>
+  [ 20] extcall 6 ............................... <member(1)>
+  [ 22] pushcons 0 .............................. <"abc">
+  [ 24] pusharglist 2 ........................... <member(1), "abc">
+  [ 26] objcall 29 .............................. <member(1).texture("abc")>
+  [ 28] getlocal 0 .............................. <x>
+  [ 30] setobjprop 197 .......................... member(1).texture("abc").renderFormat = x
+  [ 32] pushint8 1 .............................. <1>
+  [ 34] pusharglist 1 ........................... <1>
+  [ 36] extcall 6 ............................... <member(1)>
+  [ 38] pushsymb 29 ............................. <#texture>
+  [ 40] pushint8 5 .............................. <5>
+  [ 42] pusharglist 3 ........................... <member(1), #texture, 5>
+  [ 44] objcall 4 ............................... <member(1).texture[5]>
+  [ 46] getobjprop 197 .......................... <member(1).texture[5].renderFormat>
+  [ 48] setlocal 0 .............................. x = member(1).texture[5].renderFormat
+  [ 50] pushint8 1 .............................. <1>
+  [ 52] pusharglist 1 ........................... <1>
+  [ 54] extcall 6 ............................... <member(1)>
+  [ 56] pushsymb 29 ............................. <#texture>
+  [ 58] pushint8 5 .............................. <5>
+  [ 60] pusharglist 3 ........................... <member(1), #texture, 5>
+  [ 62] objcall 4 ............................... <member(1).texture[5]>
+  [ 64] getlocal 0 .............................. <x>
+  [ 66] setobjprop 197 .......................... member(1).texture[5].renderFormat = x
+  [ 68] pushint8 1 .............................. <1>
+  [ 70] pusharglist 1 ........................... <1>
+  [ 72] extcall 6 ............................... <member(1)>
+  [ 74] pushint8 5 .............................. <5>
+  [ 76] pusharglist 2 ........................... <member(1), 5>
+  [ 78] objcall 30 .............................. <member(1).shader(5)>
+  [ 80] getchainedprop 29 ....................... <member(1).shader(5).texture>
+  [ 82] getobjprop 197 .......................... <member(1).shader(5).texture.renderFormat>
+  [ 84] setlocal 0 .............................. x = member(1).shader(5).texture.renderFormat
+  [ 86] pushint8 1 .............................. <1>
+  [ 88] pusharglist 1 ........................... <1>
+  [ 90] extcall 6 ............................... <member(1)>
+  [ 92] pushint8 5 .............................. <5>
+  [ 94] pusharglist 2 ........................... <member(1), 5>
+  [ 96] objcall 30 .............................. <member(1).shader(5)>
+  [ 98] getchainedprop 29 ....................... <member(1).shader(5).texture>
+  [100] getlocal 0 .............................. <x>
+  [102] setobjprop 197 .......................... member(1).shader(5).texture.renderFormat = x
+  [104] pushint8 1 .............................. <1>
+  [106] pusharglist 1 ........................... <1>
+  [108] extcall 6 ............................... <member(1)>
+  [110] pushint8 5 .............................. <5>
+  [112] pusharglist 2 ........................... <member(1), 5>
+  [114] objcall 10 .............................. <member(1).model(5)>
+  [116] getchainedprop 30 ....................... <member(1).model(5).shader>
+  [118] getchainedprop 29 ....................... <member(1).model(5).shader.texture>
+  [120] getobjprop 197 .......................... <member(1).model(5).shader.texture.renderFormat>
+  [122] setlocal 0 .............................. x = member(1).model(5).shader.texture.renderFormat
+  [124] pushint8 1 .............................. <1>
+  [126] pusharglist 1 ........................... <1>
+  [128] extcall 6 ............................... <member(1)>
+  [130] pushint8 5 .............................. <5>
+  [132] pusharglist 2 ........................... <member(1), 5>
+  [134] objcall 10 .............................. <member(1).model(5)>
+  [136] getchainedprop 30 ....................... <member(1).model(5).shader>
+  [138] getchainedprop 29 ....................... <member(1).model(5).shader.texture>
+  [140] getlocal 0 .............................. <x>
+  [142] setobjprop 197 .......................... member(1).model(5).shader.texture.renderFormat = x
+  [144] pushint8 1 .............................. <1>
+  [146] pusharglist 1 ........................... <1>
+  [148] extcall 6 ............................... <member(1)>
+  [150] pushint8 5 .............................. <5>
+  [152] pusharglist 2 ........................... <member(1), 5>
+  [154] objcall 10 .............................. <member(1).model(5)>
+  [156] getchainedprop 30 ....................... <member(1).model(5).shader>
+  [158] pushsymb 32 ............................. <#textureList>
+  [160] pushint8 6 .............................. <6>
+  [162] pusharglist 3 ........................... <member(1).model(5).shader, #textureList, 6>
+  [164] objcall 4 ............................... <member(1).model(5).shader.textureList[6]>
+  [166] getobjprop 197 .......................... <member(1).model(5).shader.textureList[6].renderFormat>
+  [168] setlocal 0 .............................. x = member(1).model(5).shader.textureList[6].renderFormat
+  [170] pushint8 1 .............................. <1>
+  [172] pusharglist 1 ........................... <1>
+  [174] extcall 6 ............................... <member(1)>
+  [176] pushint8 5 .............................. <5>
+  [178] pusharglist 2 ........................... <member(1), 5>
+  [180] objcall 10 .............................. <member(1).model(5)>
+  [182] getchainedprop 30 ....................... <member(1).model(5).shader>
+  [184] pushsymb 32 ............................. <#textureList>
+  [186] pushint8 6 .............................. <6>
+  [188] pusharglist 3 ........................... <member(1).model(5).shader, #textureList, 6>
+  [190] objcall 4 ............................... <member(1).model(5).shader.textureList[6]>
+  [192] getlocal 0 .............................. <x>
+  [194] setobjprop 197 .......................... member(1).model(5).shader.textureList[6].renderFormat = x
+  [196] pushint8 1 .............................. <1>
+  [198] pusharglist 1 ........................... <1>
+  [200] extcall 6 ............................... <member(1)>
+  [202] pushint8 5 .............................. <5>
+  [204] pusharglist 2 ........................... <member(1), 5>
+  [206] objcall 10 .............................. <member(1).model(5)>
+  [208] pushsymb 31 ............................. <#shaderList>
+  [210] pushint8 6 .............................. <6>
+  [212] pusharglist 3 ........................... <member(1).model(5), #shaderList, 6>
+  [214] objcall 4 ............................... <member(1).model(5).shaderList[6]>
+  [216] pushcons 0 .............................. <"abc">
+  [218] pusharglist 2 ........................... <member(1).model(5).shaderList[6], "abc">
+  [220] objcall 29 .............................. <member(1).model(5).shaderList[6].texture("abc")>
+  [222] getobjprop 197 .......................... <member(1).model(5).shaderList[6].texture("abc").renderFormat>
+  [224] setlocal 0 .............................. x = member(1).model(5).shaderList[6].texture("abc").renderFormat
+  [226] pushint8 1 .............................. <1>
+  [228] pusharglist 1 ........................... <1>
+  [230] extcall 6 ............................... <member(1)>
+  [232] pushint8 5 .............................. <5>
+  [234] pusharglist 2 ........................... <member(1), 5>
+  [236] objcall 10 .............................. <member(1).model(5)>
+  [238] pushsymb 31 ............................. <#shaderList>
+  [240] pushint8 6 .............................. <6>
+  [242] pusharglist 3 ........................... <member(1).model(5), #shaderList, 6>
+  [244] objcall 4 ............................... <member(1).model(5).shaderList[6]>
+  [246] pushcons 0 .............................. <"abc">
+  [248] pusharglist 2 ........................... <member(1).model(5).shaderList[6], "abc">
+  [250] objcall 29 .............................. <member(1).model(5).shaderList[6].texture("abc")>
+  [252] getlocal 0 .............................. <x>
+  [254] setobjprop 197 .......................... member(1).model(5).shaderList[6].texture("abc").renderFormat = x
+  [256] pushint8 1 .............................. <1>
+  [258] pusharglist 1 ........................... <1>
+  [260] extcall 6 ............................... <member(1)>
+  [262] pushint8 5 .............................. <5>
+  [264] pusharglist 2 ........................... <member(1), 5>
+  [266] objcall 10 .............................. <member(1).model(5)>
+  [268] pushsymb 31 ............................. <#shaderList>
+  [270] pushint8 6 .............................. <6>
+  [272] pusharglist 3 ........................... <member(1).model(5), #shaderList, 6>
+  [274] objcall 4 ............................... <member(1).model(5).shaderList[6]>
+  [276] pushsymb 32 ............................. <#textureList>
+  [278] pushint8 6 .............................. <6>
+  [280] pusharglist 3 ........................... <member(1).model(5).shaderList[6], #textureList, 6>
+  [282] objcall 4 ............................... <member(1).model(5).shaderList[6].textureList[6]>
+  [284] getobjprop 197 .......................... <member(1).model(5).shaderList[6].textureList[6].renderFormat>
+  [286] setlocal 0 .............................. x = member(1).model(5).shaderList[6].textureList[6].renderFormat
+  [288] pushint8 1 .............................. <1>
+  [290] pusharglist 1 ........................... <1>
+  [292] extcall 6 ............................... <member(1)>
+  [294] pushint8 5 .............................. <5>
+  [296] pusharglist 2 ........................... <member(1), 5>
+  [298] objcall 10 .............................. <member(1).model(5)>
+  [300] pushsymb 31 ............................. <#shaderList>
+  [302] pushint8 6 .............................. <6>
+  [304] pusharglist 3 ........................... <member(1).model(5), #shaderList, 6>
+  [306] objcall 4 ............................... <member(1).model(5).shaderList[6]>
+  [308] pushsymb 32 ............................. <#textureList>
+  [310] pushint8 6 .............................. <6>
+  [312] pusharglist 3 ........................... <member(1).model(5).shaderList[6], #textureList, 6>
+  [314] objcall 4 ............................... <member(1).model(5).shaderList[6].textureList[6]>
+  [316] getlocal 0 .............................. <x>
+  [318] setobjprop 197 .......................... member(1).model(5).shaderList[6].textureList[6].renderFormat = x
+  [320] ret
+end

@@ -1,0 +1,11 @@
+on test142
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 303 ............................. <getRenderServices()>
+  [  5] getobjprop 304 .......................... <getRenderServices().textureRenderFormat>
+  [  8] setlocal 0 .............................. x = getRenderServices().textureRenderFormat
+  [ 10] pusharglist 0 ........................... <>
+  [ 12] extcall 303 ............................. <getRenderServices()>
+  [ 15] getlocal 0 .............................. <x>
+  [ 17] setobjprop 304 .......................... getRenderServices().textureRenderFormat = x
+  [ 20] ret
+end

@@ -1,0 +1,7 @@
+on test69
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 63 .............................. <getRendererServices()>
+  [  4] getobjprop 160 .......................... <getRendererServices().primitives>
+  [  6] setlocal 0 .............................. x = getRendererServices().primitives
+  [  8] ret
+end

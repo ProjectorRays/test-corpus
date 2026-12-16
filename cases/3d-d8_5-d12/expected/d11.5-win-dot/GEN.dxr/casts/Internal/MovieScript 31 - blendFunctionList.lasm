@@ -1,0 +1,131 @@
+on test31
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member(1), 5>
+  [ 10] objcall 31 .............................. <member(1).shader(5)>
+  [ 12] pushsymb 92 ............................. <#blendFunctionList>
+  [ 14] pushint8 6 .............................. <6>
+  [ 16] pusharglist 3 ........................... <member(1).shader(5), #blendFunctionList, 6>
+  [ 18] objcall 85 .............................. <member(1).shader(5).blendFunctionList[6]>
+  [ 20] setlocal 0 .............................. x = member(1).shader(5).blendFunctionList[6]
+  [ 22] pushint8 1 .............................. <1>
+  [ 24] pusharglist 1 ........................... <1>
+  [ 26] extcall 4 ............................... <member(1)>
+  [ 28] pushint8 5 .............................. <5>
+  [ 30] pusharglist 2 ........................... <member(1), 5>
+  [ 32] objcall 31 .............................. <member(1).shader(5)>
+  [ 34] pushsymb 92 ............................. <#blendFunctionList>
+  [ 36] pushint8 6 .............................. <6>
+  [ 38] getlocal 0 .............................. <x>
+  [ 40] pusharglistnoret 4 ...................... <member(1).shader(5), #blendFunctionList, 6, x>
+  [ 42] objcall 86 .............................. member(1).shader(5).blendFunctionList[6] = x
+  [ 44] pushint8 1 .............................. <1>
+  [ 46] pusharglist 1 ........................... <1>
+  [ 48] extcall 4 ............................... <member(1)>
+  [ 50] pushint8 5 .............................. <5>
+  [ 52] pusharglist 2 ........................... <member(1), 5>
+  [ 54] objcall 31 .............................. <member(1).shader(5)>
+  [ 56] getobjprop 92 ........................... <member(1).shader(5).blendFunctionList>
+  [ 58] setlocal 0 .............................. x = member(1).shader(5).blendFunctionList
+  [ 60] pushint8 1 .............................. <1>
+  [ 62] pusharglist 1 ........................... <1>
+  [ 64] extcall 4 ............................... <member(1)>
+  [ 66] pushint8 5 .............................. <5>
+  [ 68] pusharglist 2 ........................... <member(1), 5>
+  [ 70] objcall 31 .............................. <member(1).shader(5)>
+  [ 72] getlocal 0 .............................. <x>
+  [ 74] setobjprop 92 ........................... member(1).shader(5).blendFunctionList = x
+  [ 76] pushint8 1 .............................. <1>
+  [ 78] pusharglist 1 ........................... <1>
+  [ 80] extcall 4 ............................... <member(1)>
+  [ 82] pushint8 5 .............................. <5>
+  [ 84] pusharglist 2 ........................... <member(1), 5>
+  [ 86] objcall 5 ............................... <member(1).model(5)>
+  [ 88] getchainedprop 31 ....................... <member(1).model(5).shader>
+  [ 90] pushsymb 92 ............................. <#blendFunctionList>
+  [ 92] pushint8 6 .............................. <6>
+  [ 94] pusharglist 3 ........................... <member(1).model(5).shader, #blendFunctionList, 6>
+  [ 96] objcall 85 .............................. <member(1).model(5).shader.blendFunctionList[6]>
+  [ 98] setlocal 0 .............................. x = member(1).model(5).shader.blendFunctionList[6]
+  [100] pushint8 1 .............................. <1>
+  [102] pusharglist 1 ........................... <1>
+  [104] extcall 4 ............................... <member(1)>
+  [106] pushint8 5 .............................. <5>
+  [108] pusharglist 2 ........................... <member(1), 5>
+  [110] objcall 5 ............................... <member(1).model(5)>
+  [112] getchainedprop 31 ....................... <member(1).model(5).shader>
+  [114] pushsymb 92 ............................. <#blendFunctionList>
+  [116] pushint8 6 .............................. <6>
+  [118] getlocal 0 .............................. <x>
+  [120] pusharglistnoret 4 ...................... <member(1).model(5).shader, #blendFunctionList, 6, x>
+  [122] objcall 86 .............................. member(1).model(5).shader.blendFunctionList[6] = x
+  [124] pushint8 1 .............................. <1>
+  [126] pusharglist 1 ........................... <1>
+  [128] extcall 4 ............................... <member(1)>
+  [130] pushint8 5 .............................. <5>
+  [132] pusharglist 2 ........................... <member(1), 5>
+  [134] objcall 5 ............................... <member(1).model(5)>
+  [136] getchainedprop 31 ....................... <member(1).model(5).shader>
+  [138] getobjprop 92 ........................... <member(1).model(5).shader.blendFunctionList>
+  [140] setlocal 0 .............................. x = member(1).model(5).shader.blendFunctionList
+  [142] pushint8 1 .............................. <1>
+  [144] pusharglist 1 ........................... <1>
+  [146] extcall 4 ............................... <member(1)>
+  [148] pushint8 5 .............................. <5>
+  [150] pusharglist 2 ........................... <member(1), 5>
+  [152] objcall 5 ............................... <member(1).model(5)>
+  [154] getchainedprop 31 ....................... <member(1).model(5).shader>
+  [156] getlocal 0 .............................. <x>
+  [158] setobjprop 92 ........................... member(1).model(5).shader.blendFunctionList = x
+  [160] pushint8 1 .............................. <1>
+  [162] pusharglist 1 ........................... <1>
+  [164] extcall 4 ............................... <member(1)>
+  [166] pushint8 5 .............................. <5>
+  [168] pusharglist 2 ........................... <member(1), 5>
+  [170] objcall 5 ............................... <member(1).model(5)>
+  [172] pushsymb 33 ............................. <#shaderList>
+  [174] pushint8 6 .............................. <6>
+  [176] pusharglist 3 ........................... <member(1).model(5), #shaderList, 6>
+  [178] objcall 8 ............................... <member(1).model(5).shaderList[6]>
+  [180] pushsymb 92 ............................. <#blendFunctionList>
+  [182] pushint8 6 .............................. <6>
+  [184] pusharglist 3 ........................... <member(1).model(5).shaderList[6], #blendFunctionList, 6>
+  [186] objcall 85 .............................. <member(1).model(5).shaderList[6].blendFunctionList[6]>
+  [188] setlocal 0 .............................. x = member(1).model(5).shaderList[6].blendFunctionList[6]
+  [190] pushint8 1 .............................. <1>
+  [192] pusharglist 1 ........................... <1>
+  [194] extcall 4 ............................... <member(1)>
+  [196] pushint8 5 .............................. <5>
+  [198] pusharglist 2 ........................... <member(1), 5>
+  [200] objcall 5 ............................... <member(1).model(5)>
+  [202] pushsymb 33 ............................. <#shaderList>
+  [204] pushint8 6 .............................. <6>
+  [206] pusharglist 3 ........................... <member(1).model(5), #shaderList, 6>
+  [208] objcall 8 ............................... <member(1).model(5).shaderList[6]>
+  [210] pushsymb 92 ............................. <#blendFunctionList>
+  [212] pushint8 6 .............................. <6>
+  [214] getlocal 0 .............................. <x>
+  [216] pusharglistnoret 4 ...................... <member(1).model(5).shaderList[6], #blendFunctionList, 6, x>
+  [218] objcall 86 .............................. member(1).model(5).shaderList[6].blendFunctionList[6] = x
+  [220] pushint8 1 .............................. <1>
+  [222] pusharglist 1 ........................... <1>
+  [224] extcall 4 ............................... <member(1)>
+  [226] pushint8 5 .............................. <5>
+  [228] pusharglist 2 ........................... <member(1), 5>
+  [230] objcall 5 ............................... <member(1).model(5)>
+  [232] getchainedprop 33 ....................... <member(1).model(5).shaderList>
+  [234] getobjprop 92 ........................... <member(1).model(5).shaderList.blendFunctionList>
+  [236] setlocal 0 .............................. x = member(1).model(5).shaderList.blendFunctionList
+  [238] pushint8 1 .............................. <1>
+  [240] pusharglist 1 ........................... <1>
+  [242] extcall 4 ............................... <member(1)>
+  [244] pushint8 5 .............................. <5>
+  [246] pusharglist 2 ........................... <member(1), 5>
+  [248] objcall 5 ............................... <member(1).model(5)>
+  [250] getchainedprop 33 ....................... <member(1).model(5).shaderList>
+  [252] getlocal 0 .............................. <x>
+  [254] setobjprop 92 ........................... member(1).model(5).shaderList.blendFunctionList = x
+  [256] ret
+end

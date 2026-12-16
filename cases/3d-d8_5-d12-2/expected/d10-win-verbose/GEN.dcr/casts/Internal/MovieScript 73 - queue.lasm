@@ -1,0 +1,53 @@
+on test73
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 7 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 11 .............................. <(member 1).model(5)>
+  [ 12] getchainedprop 12 ....................... <the bonesPlayer of (member 1).model(5)>
+  [ 14] pushcons 0 .............................. <"abc">
+  [ 16] pushint8 6 .............................. <6>
+  [ 18] pushint8 7 .............................. <7>
+  [ 20] pushint8 8 .............................. <8>
+  [ 22] pushint8 9 .............................. <9>
+  [ 24] pushint8 10 ............................. <10>
+  [ 26] pusharglistnoret 7 ...................... <the bonesPlayer of (member 1).model(5), "abc", 6, 7, 8, 9, 10>
+  [ 28] objcall 168 ............................. (the bonesPlayer of (member 1).model(5)).queue("abc", 6, 7, 8, 9, 10)
+  [ 30] pushint8 1 .............................. <1>
+  [ 32] pusharglist 1 ........................... <1>
+  [ 34] extcall 7 ............................... <member 1>
+  [ 36] pushint8 5 .............................. <5>
+  [ 38] pusharglist 2 ........................... <member 1, 5>
+  [ 40] objcall 11 .............................. <(member 1).model(5)>
+  [ 42] getchainedprop 12 ....................... <the bonesPlayer of (member 1).model(5)>
+  [ 44] pushcons 0 .............................. <"abc">
+  [ 46] pusharglistnoret 2 ...................... <the bonesPlayer of (member 1).model(5), "abc">
+  [ 48] objcall 168 ............................. (the bonesPlayer of (member 1).model(5)).queue("abc")
+  [ 50] pushint8 1 .............................. <1>
+  [ 52] pusharglist 1 ........................... <1>
+  [ 54] extcall 7 ............................... <member 1>
+  [ 56] pushint8 5 .............................. <5>
+  [ 58] pusharglist 2 ........................... <member 1, 5>
+  [ 60] objcall 11 .............................. <(member 1).model(5)>
+  [ 62] getchainedprop 14 ....................... <the keyframePlayer of (member 1).model(5)>
+  [ 64] pushcons 0 .............................. <"abc">
+  [ 66] pushint8 6 .............................. <6>
+  [ 68] pushint8 7 .............................. <7>
+  [ 70] pushint8 8 .............................. <8>
+  [ 72] pushint8 9 .............................. <9>
+  [ 74] pushint8 10 ............................. <10>
+  [ 76] pusharglistnoret 7 ...................... <the keyframePlayer of (member 1).model(5), "abc", 6, 7, 8, 9, 10>
+  [ 78] objcall 168 ............................. (the keyframePlayer of (member 1).model(5)).queue("abc", 6, 7, 8, 9, 10)
+  [ 80] pushint8 1 .............................. <1>
+  [ 82] pusharglist 1 ........................... <1>
+  [ 84] extcall 7 ............................... <member 1>
+  [ 86] pushint8 5 .............................. <5>
+  [ 88] pusharglist 2 ........................... <member 1, 5>
+  [ 90] objcall 11 .............................. <(member 1).model(5)>
+  [ 92] getchainedprop 14 ....................... <the keyframePlayer of (member 1).model(5)>
+  [ 94] pushcons 0 .............................. <"abc">
+  [ 96] pusharglistnoret 2 ...................... <the keyframePlayer of (member 1).model(5), "abc">
+  [ 98] objcall 168 ............................. (the keyframePlayer of (member 1).model(5)).queue("abc")
+  [100] ret
+end

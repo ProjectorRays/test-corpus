@@ -1,0 +1,253 @@
+on test115
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member(1), 5>
+  [ 10] objcall 13 .............................. <member(1).camera(5)>
+  [ 12] getchainedprop 154 ...................... <member(1).camera(5).fog>
+  [ 14] getobjprop 152 .......................... <member(1).camera(5).fog.color>
+  [ 16] setlocal 0 .............................. x = member(1).camera(5).fog.color
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pusharglist 1 ........................... <1>
+  [ 22] extcall 4 ............................... <member(1)>
+  [ 24] pushint8 5 .............................. <5>
+  [ 26] pusharglist 2 ........................... <member(1), 5>
+  [ 28] objcall 13 .............................. <member(1).camera(5)>
+  [ 30] getchainedprop 154 ...................... <member(1).camera(5).fog>
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] setobjprop 152 .......................... member(1).camera(5).fog.color = x
+  [ 36] pushint8 1 .............................. <1>
+  [ 38] pusharglist 1 ........................... <1>
+  [ 40] extcall 12 .............................. <sprite(1)>
+  [ 42] pushint8 5 .............................. <5>
+  [ 44] pusharglist 2 ........................... <sprite(1), 5>
+  [ 46] objcall 13 .............................. <sprite(1).camera(5)>
+  [ 48] getchainedprop 154 ...................... <sprite(1).camera(5).fog>
+  [ 50] getobjprop 277 .......................... <sprite(1).camera(5).fog.near>
+  [ 53] setlocal 0 .............................. x = sprite(1).camera(5).fog.near
+  [ 55] pushint8 1 .............................. <1>
+  [ 57] pusharglist 1 ........................... <1>
+  [ 59] extcall 12 .............................. <sprite(1)>
+  [ 61] pushint8 5 .............................. <5>
+  [ 63] pusharglist 2 ........................... <sprite(1), 5>
+  [ 65] objcall 13 .............................. <sprite(1).camera(5)>
+  [ 67] getchainedprop 154 ...................... <sprite(1).camera(5).fog>
+  [ 69] getlocal 0 .............................. <x>
+  [ 71] setobjprop 277 .......................... sprite(1).camera(5).fog.near = x
+  [ 74] pushint8 1 .............................. <1>
+  [ 76] pusharglist 1 ........................... <1>
+  [ 78] extcall 12 .............................. <sprite(1)>
+  [ 80] getchainedprop 13 ....................... <sprite(1).camera>
+  [ 82] getchainedprop 154 ...................... <sprite(1).camera.fog>
+  [ 84] getobjprop 277 .......................... <sprite(1).camera.fog.near>
+  [ 87] setlocal 0 .............................. x = sprite(1).camera.fog.near
+  [ 89] pushint8 1 .............................. <1>
+  [ 91] pusharglist 1 ........................... <1>
+  [ 93] extcall 12 .............................. <sprite(1)>
+  [ 95] getchainedprop 13 ....................... <sprite(1).camera>
+  [ 97] getchainedprop 154 ...................... <sprite(1).camera.fog>
+  [ 99] getlocal 0 .............................. <x>
+  [101] setobjprop 277 .......................... sprite(1).camera.fog.near = x
+  [104] pushint8 1 .............................. <1>
+  [106] pusharglist 1 ........................... <1>
+  [108] extcall 12 .............................. <sprite(1)>
+  [110] pushint8 5 .............................. <5>
+  [112] pusharglist 2 ........................... <sprite(1), 5>
+  [114] objcall 13 .............................. <sprite(1).camera(5)>
+  [116] getchainedprop 154 ...................... <sprite(1).camera(5).fog>
+  [118] getobjprop 152 .......................... <sprite(1).camera(5).fog.color>
+  [120] setlocal 0 .............................. x = sprite(1).camera(5).fog.color
+  [122] pushint8 1 .............................. <1>
+  [124] pusharglist 1 ........................... <1>
+  [126] extcall 12 .............................. <sprite(1)>
+  [128] pushint8 5 .............................. <5>
+  [130] pusharglist 2 ........................... <sprite(1), 5>
+  [132] objcall 13 .............................. <sprite(1).camera(5)>
+  [134] getchainedprop 154 ...................... <sprite(1).camera(5).fog>
+  [136] getlocal 0 .............................. <x>
+  [138] setobjprop 152 .......................... sprite(1).camera(5).fog.color = x
+  [140] pushint8 1 .............................. <1>
+  [142] pusharglist 1 ........................... <1>
+  [144] extcall 12 .............................. <sprite(1)>
+  [146] getchainedprop 13 ....................... <sprite(1).camera>
+  [148] getchainedprop 154 ...................... <sprite(1).camera.fog>
+  [150] getobjprop 152 .......................... <sprite(1).camera.fog.color>
+  [152] setlocal 0 .............................. x = sprite(1).camera.fog.color
+  [154] pushint8 1 .............................. <1>
+  [156] pusharglist 1 ........................... <1>
+  [158] extcall 12 .............................. <sprite(1)>
+  [160] getchainedprop 13 ....................... <sprite(1).camera>
+  [162] getchainedprop 154 ...................... <sprite(1).camera.fog>
+  [164] getlocal 0 .............................. <x>
+  [166] setobjprop 152 .......................... sprite(1).camera.fog.color = x
+  [168] pushint8 1 .............................. <1>
+  [170] pusharglist 1 ........................... <1>
+  [172] extcall 4 ............................... <member(1)>
+  [174] pushint8 5 .............................. <5>
+  [176] pusharglist 2 ........................... <member(1), 5>
+  [178] objcall 13 .............................. <member(1).camera(5)>
+  [180] getchainedprop 154 ...................... <member(1).camera(5).fog>
+  [182] getobjprop 189 .......................... <member(1).camera(5).fog.decayMode>
+  [184] setlocal 0 .............................. x = member(1).camera(5).fog.decayMode
+  [186] pushint8 1 .............................. <1>
+  [188] pusharglist 1 ........................... <1>
+  [190] extcall 4 ............................... <member(1)>
+  [192] pushint8 5 .............................. <5>
+  [194] pusharglist 2 ........................... <member(1), 5>
+  [196] objcall 13 .............................. <member(1).camera(5)>
+  [198] getchainedprop 154 ...................... <member(1).camera(5).fog>
+  [200] getlocal 0 .............................. <x>
+  [202] setobjprop 189 .......................... member(1).camera(5).fog.decayMode = x
+  [204] pushint8 1 .............................. <1>
+  [206] pusharglist 1 ........................... <1>
+  [208] extcall 12 .............................. <sprite(1)>
+  [210] pushint8 5 .............................. <5>
+  [212] pusharglist 2 ........................... <sprite(1), 5>
+  [214] objcall 13 .............................. <sprite(1).camera(5)>
+  [216] getchainedprop 154 ...................... <sprite(1).camera(5).fog>
+  [218] getobjprop 189 .......................... <sprite(1).camera(5).fog.decayMode>
+  [220] setlocal 0 .............................. x = sprite(1).camera(5).fog.decayMode
+  [222] pushint8 1 .............................. <1>
+  [224] pusharglist 1 ........................... <1>
+  [226] extcall 12 .............................. <sprite(1)>
+  [228] pushint8 5 .............................. <5>
+  [230] pusharglist 2 ........................... <sprite(1), 5>
+  [232] objcall 13 .............................. <sprite(1).camera(5)>
+  [234] getchainedprop 154 ...................... <sprite(1).camera(5).fog>
+  [236] getlocal 0 .............................. <x>
+  [238] setobjprop 189 .......................... sprite(1).camera(5).fog.decayMode = x
+  [240] pushint8 1 .............................. <1>
+  [242] pusharglist 1 ........................... <1>
+  [244] extcall 12 .............................. <sprite(1)>
+  [246] getchainedprop 13 ....................... <sprite(1).camera>
+  [248] getchainedprop 154 ...................... <sprite(1).camera.fog>
+  [250] getobjprop 189 .......................... <sprite(1).camera.fog.decayMode>
+  [252] setlocal 0 .............................. x = sprite(1).camera.fog.decayMode
+  [254] pushint8 1 .............................. <1>
+  [256] pusharglist 1 ........................... <1>
+  [258] extcall 12 .............................. <sprite(1)>
+  [260] getchainedprop 13 ....................... <sprite(1).camera>
+  [262] getchainedprop 154 ...................... <sprite(1).camera.fog>
+  [264] getlocal 0 .............................. <x>
+  [266] setobjprop 189 .......................... sprite(1).camera.fog.decayMode = x
+  [268] pushint8 1 .............................. <1>
+  [270] pusharglist 1 ........................... <1>
+  [272] extcall 4 ............................... <member(1)>
+  [274] pushint8 5 .............................. <5>
+  [276] pusharglist 2 ........................... <member(1), 5>
+  [278] objcall 13 .............................. <member(1).camera(5)>
+  [280] getchainedprop 154 ...................... <member(1).camera(5).fog>
+  [282] getobjprop 255 .......................... <member(1).camera(5).fog.enabled>
+  [284] setlocal 0 .............................. x = member(1).camera(5).fog.enabled
+  [286] pushint8 1 .............................. <1>
+  [288] pusharglist 1 ........................... <1>
+  [290] extcall 4 ............................... <member(1)>
+  [292] pushint8 5 .............................. <5>
+  [294] pusharglist 2 ........................... <member(1), 5>
+  [296] objcall 13 .............................. <member(1).camera(5)>
+  [298] getchainedprop 154 ...................... <member(1).camera(5).fog>
+  [300] getlocal 0 .............................. <x>
+  [302] setobjprop 255 .......................... member(1).camera(5).fog.enabled = x
+  [304] pushint8 1 .............................. <1>
+  [306] pusharglist 1 ........................... <1>
+  [308] extcall 12 .............................. <sprite(1)>
+  [310] pushint8 5 .............................. <5>
+  [312] pusharglist 2 ........................... <sprite(1), 5>
+  [314] objcall 13 .............................. <sprite(1).camera(5)>
+  [316] getchainedprop 154 ...................... <sprite(1).camera(5).fog>
+  [318] getobjprop 255 .......................... <sprite(1).camera(5).fog.enabled>
+  [320] setlocal 0 .............................. x = sprite(1).camera(5).fog.enabled
+  [322] pushint8 1 .............................. <1>
+  [324] pusharglist 1 ........................... <1>
+  [326] extcall 12 .............................. <sprite(1)>
+  [328] pushint8 5 .............................. <5>
+  [330] pusharglist 2 ........................... <sprite(1), 5>
+  [332] objcall 13 .............................. <sprite(1).camera(5)>
+  [334] getchainedprop 154 ...................... <sprite(1).camera(5).fog>
+  [336] getlocal 0 .............................. <x>
+  [338] setobjprop 255 .......................... sprite(1).camera(5).fog.enabled = x
+  [340] pushint8 1 .............................. <1>
+  [342] pusharglist 1 ........................... <1>
+  [344] extcall 12 .............................. <sprite(1)>
+  [346] getchainedprop 13 ....................... <sprite(1).camera>
+  [348] getchainedprop 154 ...................... <sprite(1).camera.fog>
+  [350] getobjprop 255 .......................... <sprite(1).camera.fog.enabled>
+  [352] setlocal 0 .............................. x = sprite(1).camera.fog.enabled
+  [354] pushint8 1 .............................. <1>
+  [356] pusharglist 1 ........................... <1>
+  [358] extcall 12 .............................. <sprite(1)>
+  [360] getchainedprop 13 ....................... <sprite(1).camera>
+  [362] getchainedprop 154 ...................... <sprite(1).camera.fog>
+  [364] getlocal 0 .............................. <x>
+  [366] setobjprop 255 .......................... sprite(1).camera.fog.enabled = x
+  [368] pushint8 1 .............................. <1>
+  [370] pusharglist 1 ........................... <1>
+  [372] extcall 4 ............................... <member(1)>
+  [374] pushint8 5 .............................. <5>
+  [376] pusharglist 2 ........................... <member(1), 5>
+  [378] objcall 13 .............................. <member(1).camera(5)>
+  [380] getchainedprop 154 ...................... <member(1).camera(5).fog>
+  [382] getobjprop 271 .......................... <member(1).camera(5).fog.far>
+  [385] setlocal 0 .............................. x = member(1).camera(5).fog.far
+  [387] pushint8 1 .............................. <1>
+  [389] pusharglist 1 ........................... <1>
+  [391] extcall 4 ............................... <member(1)>
+  [393] pushint8 5 .............................. <5>
+  [395] pusharglist 2 ........................... <member(1), 5>
+  [397] objcall 13 .............................. <member(1).camera(5)>
+  [399] getchainedprop 154 ...................... <member(1).camera(5).fog>
+  [401] getlocal 0 .............................. <x>
+  [403] setobjprop 271 .......................... member(1).camera(5).fog.far = x
+  [406] pushint8 1 .............................. <1>
+  [408] pusharglist 1 ........................... <1>
+  [410] extcall 12 .............................. <sprite(1)>
+  [412] pushint8 5 .............................. <5>
+  [414] pusharglist 2 ........................... <sprite(1), 5>
+  [416] objcall 13 .............................. <sprite(1).camera(5)>
+  [418] getchainedprop 154 ...................... <sprite(1).camera(5).fog>
+  [420] getobjprop 271 .......................... <sprite(1).camera(5).fog.far>
+  [423] setlocal 0 .............................. x = sprite(1).camera(5).fog.far
+  [425] pushint8 1 .............................. <1>
+  [427] pusharglist 1 ........................... <1>
+  [429] extcall 12 .............................. <sprite(1)>
+  [431] pushint8 5 .............................. <5>
+  [433] pusharglist 2 ........................... <sprite(1), 5>
+  [435] objcall 13 .............................. <sprite(1).camera(5)>
+  [437] getchainedprop 154 ...................... <sprite(1).camera(5).fog>
+  [439] getlocal 0 .............................. <x>
+  [441] setobjprop 271 .......................... sprite(1).camera(5).fog.far = x
+  [444] pushint8 1 .............................. <1>
+  [446] pusharglist 1 ........................... <1>
+  [448] extcall 12 .............................. <sprite(1)>
+  [450] getchainedprop 13 ....................... <sprite(1).camera>
+  [452] getchainedprop 154 ...................... <sprite(1).camera.fog>
+  [454] getobjprop 271 .......................... <sprite(1).camera.fog.far>
+  [457] setlocal 0 .............................. x = sprite(1).camera.fog.far
+  [459] pushint8 1 .............................. <1>
+  [461] pusharglist 1 ........................... <1>
+  [463] extcall 12 .............................. <sprite(1)>
+  [465] getchainedprop 13 ....................... <sprite(1).camera>
+  [467] getchainedprop 154 ...................... <sprite(1).camera.fog>
+  [469] getlocal 0 .............................. <x>
+  [471] setobjprop 271 .......................... sprite(1).camera.fog.far = x
+  [474] pushint8 1 .............................. <1>
+  [476] pusharglist 1 ........................... <1>
+  [478] extcall 4 ............................... <member(1)>
+  [480] pushint8 5 .............................. <5>
+  [482] pusharglist 2 ........................... <member(1), 5>
+  [484] objcall 13 .............................. <member(1).camera(5)>
+  [486] getchainedprop 154 ...................... <member(1).camera(5).fog>
+  [488] getobjprop 277 .......................... <member(1).camera(5).fog.near>
+  [491] setlocal 0 .............................. x = member(1).camera(5).fog.near
+  [493] pushint8 1 .............................. <1>
+  [495] pusharglist 1 ........................... <1>
+  [497] extcall 4 ............................... <member(1)>
+  [499] pushint8 5 .............................. <5>
+  [501] pusharglist 2 ........................... <member(1), 5>
+  [503] objcall 13 .............................. <member(1).camera(5)>
+  [505] getchainedprop 154 ...................... <member(1).camera(5).fog>
+  [507] getlocal 0 .............................. <x>
+  [509] setobjprop 277 .......................... member(1).camera(5).fog.near = x
+  [512] ret
+end

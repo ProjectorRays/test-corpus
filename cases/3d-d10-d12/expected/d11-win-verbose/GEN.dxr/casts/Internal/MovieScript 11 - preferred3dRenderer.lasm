@@ -1,0 +1,9 @@
+on test11
+  [  0] gettoplevelprop 1 ....................... <_movie>
+  [  2] getobjprop 29 ........................... <the preferred3dRenderer of _movie>
+  [  4] setlocal 0 .............................. set x to the preferred3dRenderer of _movie
+  [  6] gettoplevelprop 1 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 29 ........................... set the preferred3dRenderer of _movie to x
+  [ 12] ret
+end

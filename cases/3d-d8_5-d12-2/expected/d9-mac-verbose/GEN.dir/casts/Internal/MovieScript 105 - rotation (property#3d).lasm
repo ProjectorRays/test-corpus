@@ -1,0 +1,93 @@
+on test105
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 1 ............................... <sprite(1)>
+  [  6] getchainedprop 2 ........................ <the camera of sprite(1)>
+  [  8] pushsymb 3 .............................. <#backdrop>
+  [ 10] pushint8 5 .............................. <5>
+  [ 12] pusharglist 3 ........................... <the camera of sprite(1), #backdrop, 5>
+  [ 14] objcall 4 ............................... <(the camera of sprite(1)).backdrop[5]>
+  [ 16] getobjprop 227 .......................... <the rotation of (the camera of sprite(1)).backdrop[5]>
+  [ 18] setlocal 0 .............................. set x to the rotation of (the camera of sprite(1)).backdrop[5]
+  [ 20] pushint8 1 .............................. <1>
+  [ 22] pusharglist 1 ........................... <1>
+  [ 24] extcall 1 ............................... <sprite(1)>
+  [ 26] getchainedprop 2 ........................ <the camera of sprite(1)>
+  [ 28] pushsymb 3 .............................. <#backdrop>
+  [ 30] pushint8 5 .............................. <5>
+  [ 32] pusharglist 3 ........................... <the camera of sprite(1), #backdrop, 5>
+  [ 34] objcall 6 ............................... <(the camera of sprite(1)).backdrop[5]>
+  [ 36] getlocal 0 .............................. <x>
+  [ 38] setobjprop 227 .......................... set the rotation of (the camera of sprite(1)).backdrop[5] to x
+  [ 40] pushint8 1 .............................. <1>
+  [ 42] pusharglist 1 ........................... <1>
+  [ 44] extcall 7 ............................... <member 1>
+  [ 46] pushint8 5 .............................. <5>
+  [ 48] pusharglist 2 ........................... <member 1, 5>
+  [ 50] objcall 2 ............................... <(member 1).camera(5)>
+  [ 52] pushsymb 3 .............................. <#backdrop>
+  [ 54] pushint8 6 .............................. <6>
+  [ 56] pusharglist 3 ........................... <(member 1).camera(5), #backdrop, 6>
+  [ 58] objcall 4 ............................... <(member 1).camera(5).backdrop[6]>
+  [ 60] getobjprop 227 .......................... <the rotation of (member 1).camera(5).backdrop[6]>
+  [ 62] setlocal 0 .............................. set x to the rotation of (member 1).camera(5).backdrop[6]
+  [ 64] pushint8 1 .............................. <1>
+  [ 66] pusharglist 1 ........................... <1>
+  [ 68] extcall 7 ............................... <member 1>
+  [ 70] pushint8 5 .............................. <5>
+  [ 72] pusharglist 2 ........................... <member 1, 5>
+  [ 74] objcall 2 ............................... <(member 1).camera(5)>
+  [ 76] pushsymb 3 .............................. <#backdrop>
+  [ 78] pushint8 6 .............................. <6>
+  [ 80] pusharglist 3 ........................... <(member 1).camera(5), #backdrop, 6>
+  [ 82] objcall 4 ............................... <(member 1).camera(5).backdrop[6]>
+  [ 84] getlocal 0 .............................. <x>
+  [ 86] setobjprop 227 .......................... set the rotation of (member 1).camera(5).backdrop[6] to x
+  [ 88] pushint8 1 .............................. <1>
+  [ 90] pusharglist 1 ........................... <1>
+  [ 92] extcall 1 ............................... <sprite(1)>
+  [ 94] getchainedprop 2 ........................ <the camera of sprite(1)>
+  [ 96] pushsymb 8 .............................. <#overlay>
+  [ 98] pushint8 5 .............................. <5>
+  [100] pusharglist 3 ........................... <the camera of sprite(1), #overlay, 5>
+  [102] objcall 4 ............................... <(the camera of sprite(1)).overlay[5]>
+  [104] getobjprop 227 .......................... <the rotation of (the camera of sprite(1)).overlay[5]>
+  [106] setlocal 0 .............................. set x to the rotation of (the camera of sprite(1)).overlay[5]
+  [108] pushint8 1 .............................. <1>
+  [110] pusharglist 1 ........................... <1>
+  [112] extcall 1 ............................... <sprite(1)>
+  [114] getchainedprop 2 ........................ <the camera of sprite(1)>
+  [116] pushsymb 8 .............................. <#overlay>
+  [118] pushint8 5 .............................. <5>
+  [120] pusharglist 3 ........................... <the camera of sprite(1), #overlay, 5>
+  [122] objcall 6 ............................... <(the camera of sprite(1)).overlay[5]>
+  [124] getlocal 0 .............................. <x>
+  [126] setobjprop 227 .......................... set the rotation of (the camera of sprite(1)).overlay[5] to x
+  [128] pushint8 1 .............................. <1>
+  [130] pusharglist 1 ........................... <1>
+  [132] extcall 7 ............................... <member 1>
+  [134] pushsymb 2 .............................. <#camera>
+  [136] pushint8 5 .............................. <5>
+  [138] pusharglist 3 ........................... <member 1, #camera, 5>
+  [140] objcall 4 ............................... <(member 1).camera[5]>
+  [142] pushsymb 8 .............................. <#overlay>
+  [144] pushint8 6 .............................. <6>
+  [146] pusharglist 3 ........................... <(member 1).camera[5], #overlay, 6>
+  [148] objcall 4 ............................... <(member 1).camera[5].overlay[6]>
+  [150] getobjprop 227 .......................... <the rotation of (member 1).camera[5].overlay[6]>
+  [152] setlocal 0 .............................. set x to the rotation of (member 1).camera[5].overlay[6]
+  [154] pushint8 1 .............................. <1>
+  [156] pusharglist 1 ........................... <1>
+  [158] extcall 7 ............................... <member 1>
+  [160] pushsymb 2 .............................. <#camera>
+  [162] pushint8 5 .............................. <5>
+  [164] pusharglist 3 ........................... <member 1, #camera, 5>
+  [166] objcall 4 ............................... <(member 1).camera[5]>
+  [168] pushsymb 8 .............................. <#overlay>
+  [170] pushint8 6 .............................. <6>
+  [172] pusharglist 3 ........................... <(member 1).camera[5], #overlay, 6>
+  [174] objcall 4 ............................... <(member 1).camera[5].overlay[6]>
+  [176] getlocal 0 .............................. <x>
+  [178] setobjprop 227 .......................... set the rotation of (member 1).camera[5].overlay[6] to x
+  [180] ret
+end

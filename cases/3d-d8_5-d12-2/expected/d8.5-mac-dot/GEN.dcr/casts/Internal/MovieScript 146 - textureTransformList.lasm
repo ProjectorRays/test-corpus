@@ -1,0 +1,115 @@
+on test146
+  [  0] getlocal 0 .............................. <x>
+  [  2] pushsymb 312 ............................ <#textureTransformList>
+  [  5] pushint8 5 .............................. <5>
+  [  7] pusharglist 3 ........................... <x, #textureTransformList, 5>
+  [  9] objcall 36 .............................. <x.textureTransformList[5]>
+  [ 11] setlocal 0 .............................. x = x.textureTransformList[5]
+  [ 13] getlocal 0 .............................. <x>
+  [ 15] pushsymb 312 ............................ <#textureTransformList>
+  [ 18] pushint8 5 .............................. <5>
+  [ 20] getlocal 0 .............................. <x>
+  [ 22] pusharglistnoret 4 ...................... <x, #textureTransformList, 5, x>
+  [ 24] objcall 61 .............................. x.textureTransformList[5] = x
+  [ 26] pushint8 1 .............................. <1>
+  [ 28] pusharglist 1 ........................... <1>
+  [ 30] extcall 6 ............................... <member(1)>
+  [ 32] pushcons 0 .............................. <"abc">
+  [ 34] pusharglist 2 ........................... <member(1), "abc">
+  [ 36] objcall 30 .............................. <member(1).shader("abc")>
+  [ 38] pushsymb 312 ............................ <#textureTransformList>
+  [ 41] pushint8 5 .............................. <5>
+  [ 43] pusharglist 3 ........................... <member(1).shader("abc"), #textureTransformList, 5>
+  [ 45] objcall 36 .............................. <member(1).shader("abc").textureTransformList[5]>
+  [ 47] setlocal 0 .............................. x = member(1).shader("abc").textureTransformList[5]
+  [ 49] pushint8 1 .............................. <1>
+  [ 51] pusharglist 1 ........................... <1>
+  [ 53] extcall 6 ............................... <member(1)>
+  [ 55] pushcons 0 .............................. <"abc">
+  [ 57] pusharglist 2 ........................... <member(1), "abc">
+  [ 59] objcall 30 .............................. <member(1).shader("abc")>
+  [ 61] pushsymb 312 ............................ <#textureTransformList>
+  [ 64] pushint8 5 .............................. <5>
+  [ 66] getlocal 0 .............................. <x>
+  [ 68] pusharglistnoret 4 ...................... <member(1).shader("abc"), #textureTransformList, 5, x>
+  [ 70] objcall 61 .............................. member(1).shader("abc").textureTransformList[5] = x
+  [ 72] pushint8 1 .............................. <1>
+  [ 74] pusharglist 1 ........................... <1>
+  [ 76] extcall 6 ............................... <member(1)>
+  [ 78] pushsymb 30 ............................. <#shader>
+  [ 80] pushint8 5 .............................. <5>
+  [ 82] pusharglist 3 ........................... <member(1), #shader, 5>
+  [ 84] objcall 4 ............................... <member(1).shader[5]>
+  [ 86] pushsymb 312 ............................ <#textureTransformList>
+  [ 89] pushint8 6 .............................. <6>
+  [ 91] pusharglist 3 ........................... <member(1).shader[5], #textureTransformList, 6>
+  [ 93] objcall 36 .............................. <member(1).shader[5].textureTransformList[6]>
+  [ 95] setlocal 0 .............................. x = member(1).shader[5].textureTransformList[6]
+  [ 97] pushint8 1 .............................. <1>
+  [ 99] pusharglist 1 ........................... <1>
+  [101] extcall 6 ............................... <member(1)>
+  [103] pushsymb 30 ............................. <#shader>
+  [105] pushint8 5 .............................. <5>
+  [107] pusharglist 3 ........................... <member(1), #shader, 5>
+  [109] objcall 4 ............................... <member(1).shader[5]>
+  [111] pushsymb 312 ............................ <#textureTransformList>
+  [114] pushint8 6 .............................. <6>
+  [116] getlocal 0 .............................. <x>
+  [118] pusharglistnoret 4 ...................... <member(1).shader[5], #textureTransformList, 6, x>
+  [120] objcall 61 .............................. member(1).shader[5].textureTransformList[6] = x
+  [122] pushint8 1 .............................. <1>
+  [124] pusharglist 1 ........................... <1>
+  [126] extcall 6 ............................... <member(1)>
+  [128] pushcons 0 .............................. <"abc">
+  [130] pusharglist 2 ........................... <member(1), "abc">
+  [132] objcall 10 .............................. <member(1).model("abc")>
+  [134] getchainedprop 30 ....................... <member(1).model("abc").shader>
+  [136] pushsymb 312 ............................ <#textureTransformList>
+  [139] pushint8 5 .............................. <5>
+  [141] pusharglist 3 ........................... <member(1).model("abc").shader, #textureTransformList, 5>
+  [143] objcall 36 .............................. <member(1).model("abc").shader.textureTransformList[5]>
+  [145] setlocal 0 .............................. x = member(1).model("abc").shader.textureTransformList[5]
+  [147] pushint8 1 .............................. <1>
+  [149] pusharglist 1 ........................... <1>
+  [151] extcall 6 ............................... <member(1)>
+  [153] pushcons 0 .............................. <"abc">
+  [155] pusharglist 2 ........................... <member(1), "abc">
+  [157] objcall 10 .............................. <member(1).model("abc")>
+  [159] getchainedprop 30 ....................... <member(1).model("abc").shader>
+  [161] pushsymb 312 ............................ <#textureTransformList>
+  [164] pushint8 5 .............................. <5>
+  [166] getlocal 0 .............................. <x>
+  [168] pusharglistnoret 4 ...................... <member(1).model("abc").shader, #textureTransformList, 5, x>
+  [170] objcall 61 .............................. member(1).model("abc").shader.textureTransformList[5] = x
+  [172] pushint8 1 .............................. <1>
+  [174] pusharglist 1 ........................... <1>
+  [176] extcall 6 ............................... <member(1)>
+  [178] pushcons 0 .............................. <"abc">
+  [180] pusharglist 2 ........................... <member(1), "abc">
+  [182] objcall 10 .............................. <member(1).model("abc")>
+  [184] pushsymb 31 ............................. <#shaderList>
+  [186] pushint8 5 .............................. <5>
+  [188] pusharglist 3 ........................... <member(1).model("abc"), #shaderList, 5>
+  [190] objcall 4 ............................... <member(1).model("abc").shaderList[5]>
+  [192] pushsymb 312 ............................ <#textureTransformList>
+  [195] pushint8 6 .............................. <6>
+  [197] pusharglist 3 ........................... <member(1).model("abc").shaderList[5], #textureTransformList, 6>
+  [199] objcall 36 .............................. <member(1).model("abc").shaderList[5].textureTransformList[6]>
+  [201] setlocal 0 .............................. x = member(1).model("abc").shaderList[5].textureTransformList[6]
+  [203] pushint8 1 .............................. <1>
+  [205] pusharglist 1 ........................... <1>
+  [207] extcall 6 ............................... <member(1)>
+  [209] pushcons 0 .............................. <"abc">
+  [211] pusharglist 2 ........................... <member(1), "abc">
+  [213] objcall 10 .............................. <member(1).model("abc")>
+  [215] pushsymb 31 ............................. <#shaderList>
+  [217] pushint8 5 .............................. <5>
+  [219] pusharglist 3 ........................... <member(1).model("abc"), #shaderList, 5>
+  [221] objcall 4 ............................... <member(1).model("abc").shaderList[5]>
+  [223] pushsymb 312 ............................ <#textureTransformList>
+  [226] pushint8 6 .............................. <6>
+  [228] getlocal 0 .............................. <x>
+  [230] pusharglistnoret 4 ...................... <member(1).model("abc").shaderList[5], #textureTransformList, 6, x>
+  [232] objcall 61 .............................. member(1).model("abc").shaderList[5].textureTransformList[6] = x
+  [234] ret
+end

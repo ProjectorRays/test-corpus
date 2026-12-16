@@ -1,0 +1,5 @@
+on test121
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 156 ............................. getRendererServices()
+  [  4] ret
+end

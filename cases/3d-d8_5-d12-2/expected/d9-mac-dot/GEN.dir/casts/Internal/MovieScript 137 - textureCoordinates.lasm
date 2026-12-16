@@ -1,0 +1,41 @@
+on test137
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 6 ............................... <member(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member(1), 5>
+  [ 10] objcall 17 .............................. <member(1).modelResource(5)>
+  [ 12] pushsymb 78 ............................. <#face>
+  [ 14] pushint8 6 .............................. <6>
+  [ 16] pusharglist 3 ........................... <member(1).modelResource(5), #face, 6>
+  [ 18] objcall 4 ............................... <member(1).modelResource(5).face[6]>
+  [ 20] getobjprop 292 .......................... <member(1).modelResource(5).face[6].textureCoordinates>
+  [ 23] setlocal 0 .............................. x = member(1).modelResource(5).face[6].textureCoordinates
+  [ 25] pushint8 1 .............................. <1>
+  [ 27] pusharglist 1 ........................... <1>
+  [ 29] extcall 6 ............................... <member(1)>
+  [ 31] pushint8 5 .............................. <5>
+  [ 33] pusharglist 2 ........................... <member(1), 5>
+  [ 35] objcall 17 .............................. <member(1).modelResource(5)>
+  [ 37] pushsymb 78 ............................. <#face>
+  [ 39] pushint8 6 .............................. <6>
+  [ 41] pusharglist 3 ........................... <member(1).modelResource(5), #face, 6>
+  [ 43] objcall 4 ............................... <member(1).modelResource(5).face[6]>
+  [ 45] getlocal 0 .............................. <x>
+  [ 47] setobjprop 292 .......................... member(1).modelResource(5).face[6].textureCoordinates = x
+  [ 50] getlocal 0 .............................. <x>
+  [ 52] pushsymb 78 ............................. <#face>
+  [ 54] pushint8 5 .............................. <5>
+  [ 56] pusharglist 3 ........................... <x, #face, 5>
+  [ 58] objcall 4 ............................... <x.face[5]>
+  [ 60] getobjprop 292 .......................... <x.face[5].textureCoordinates>
+  [ 63] setlocal 0 .............................. x = x.face[5].textureCoordinates
+  [ 65] getlocal 0 .............................. <x>
+  [ 67] pushsymb 78 ............................. <#face>
+  [ 69] pushint8 5 .............................. <5>
+  [ 71] pusharglist 3 ........................... <x, #face, 5>
+  [ 73] objcall 4 ............................... <x.face[5]>
+  [ 75] getlocal 0 .............................. <x>
+  [ 77] setobjprop 292 .......................... x.face[5].textureCoordinates = x
+  [ 80] ret
+end

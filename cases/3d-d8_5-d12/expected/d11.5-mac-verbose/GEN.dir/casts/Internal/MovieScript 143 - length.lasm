@@ -1,0 +1,25 @@
+on test143
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 37 .............................. <(member 1).modelResource(5)>
+  [ 12] getobjprop 330 .......................... <the length of (member 1).modelResource(5)>
+  [ 15] setlocal 0 .............................. set x to the length of (member 1).modelResource(5)
+  [ 17] pushint8 1 .............................. <1>
+  [ 19] pusharglist 1 ........................... <1>
+  [ 21] extcall 4 ............................... <member 1>
+  [ 23] pushint8 5 .............................. <5>
+  [ 25] pusharglist 2 ........................... <member 1, 5>
+  [ 27] objcall 37 .............................. <(member 1).modelResource(5)>
+  [ 29] getlocal 0 .............................. <x>
+  [ 31] setobjprop 330 .......................... set the length of (member 1).modelResource(5) to x
+  [ 34] getlocal 0 .............................. <x>
+  [ 36] getobjprop 330 .......................... <the length of x>
+  [ 39] setlocal 0 .............................. set x to the length of x
+  [ 41] getlocal 0 .............................. <x>
+  [ 43] getlocal 0 .............................. <x>
+  [ 45] setobjprop 330 .......................... set the length of x to x
+  [ 48] ret
+end

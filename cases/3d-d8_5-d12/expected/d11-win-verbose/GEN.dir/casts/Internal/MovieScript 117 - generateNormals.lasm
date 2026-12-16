@@ -1,0 +1,12 @@
+on test117
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 37 .............................. <(member 1).modelResource(5)>
+  [ 12] pushint8 6 .............................. <6>
+  [ 14] pusharglistnoret 2 ...................... <(member 1).modelResource(5), 6>
+  [ 16] objcall 281 ............................. (member 1).modelResource(5).generateNormals(6)
+  [ 19] ret
+end

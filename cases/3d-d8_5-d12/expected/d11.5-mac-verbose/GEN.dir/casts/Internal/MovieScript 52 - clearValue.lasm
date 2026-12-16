@@ -1,0 +1,53 @@
+on test52
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 13 .............................. <(member 1).camera(5)>
+  [ 12] getchainedprop 135 ...................... <the colorBuffer of (member 1).camera(5)>
+  [ 14] getobjprop 138 .......................... <the clearValue of the colorBuffer of (member 1).camera(5)>
+  [ 16] setlocal 0 .............................. set x to the clearValue of the colorBuffer of (member 1).camera(5)
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pusharglist 1 ........................... <1>
+  [ 22] extcall 4 ............................... <member 1>
+  [ 24] pushint8 5 .............................. <5>
+  [ 26] pusharglist 2 ........................... <member 1, 5>
+  [ 28] objcall 13 .............................. <(member 1).camera(5)>
+  [ 30] getchainedprop 135 ...................... <the colorBuffer of (member 1).camera(5)>
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] setobjprop 138 .......................... set the clearValue of the colorBuffer of (member 1).camera(5) to x
+  [ 36] pushint8 1 .............................. <1>
+  [ 38] pusharglist 1 ........................... <1>
+  [ 40] extcall 12 .............................. <sprite(1)>
+  [ 42] pushint8 5 .............................. <5>
+  [ 44] pusharglist 2 ........................... <sprite(1), 5>
+  [ 46] objcall 13 .............................. <sprite(1).camera(5)>
+  [ 48] getchainedprop 135 ...................... <the colorBuffer of sprite(1).camera(5)>
+  [ 50] getobjprop 138 .......................... <the clearValue of the colorBuffer of sprite(1).camera(5)>
+  [ 52] setlocal 0 .............................. set x to the clearValue of the colorBuffer of sprite(1).camera(5)
+  [ 54] pushint8 1 .............................. <1>
+  [ 56] pusharglist 1 ........................... <1>
+  [ 58] extcall 12 .............................. <sprite(1)>
+  [ 60] pushint8 5 .............................. <5>
+  [ 62] pusharglist 2 ........................... <sprite(1), 5>
+  [ 64] objcall 13 .............................. <sprite(1).camera(5)>
+  [ 66] getobjprop 135 .......................... <the colorBuffer of sprite(1).camera(5)>
+  [ 68] getlocal 0 .............................. <x>
+  [ 70] setobjprop 138 .......................... set the clearValue of the colorBuffer of sprite(1).camera(5) to x
+  [ 72] pushint8 1 .............................. <1>
+  [ 74] pusharglist 1 ........................... <1>
+  [ 76] extcall 12 .............................. <sprite(1)>
+  [ 78] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [ 80] getchainedprop 135 ...................... <the colorBuffer of the camera of sprite(1)>
+  [ 82] getobjprop 138 .......................... <the clearValue of the colorBuffer of the camera of sprite(1)>
+  [ 84] setlocal 0 .............................. set x to the clearValue of the colorBuffer of the camera of sprite(1)
+  [ 86] pushint8 1 .............................. <1>
+  [ 88] pusharglist 1 ........................... <1>
+  [ 90] extcall 12 .............................. <sprite(1)>
+  [ 92] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [ 94] getobjprop 135 .......................... <the colorBuffer of the camera of sprite(1)>
+  [ 96] getlocal 0 .............................. <x>
+  [ 98] setobjprop 138 .......................... set the clearValue of the colorBuffer of the camera of sprite(1) to x
+  [100] ret
+end

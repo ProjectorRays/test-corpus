@@ -1,0 +1,55 @@
+on test119
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 7 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 18 .............................. <(member 1).modelResource(5)>
+  [ 12] getchainedprop 256 ...................... <the sizeRange of (member 1).modelResource(5)>
+  [ 15] getobjprop 257 .......................... <the start of the sizeRange of (member 1).modelResource(5)>
+  [ 18] setlocal 0 .............................. set x to the start of the sizeRange of (member 1).modelResource(5)
+  [ 20] pushint8 1 .............................. <1>
+  [ 22] pusharglist 1 ........................... <1>
+  [ 24] extcall 7 ............................... <member 1>
+  [ 26] pushint8 5 .............................. <5>
+  [ 28] pusharglist 2 ........................... <member 1, 5>
+  [ 30] objcall 18 .............................. <(member 1).modelResource(5)>
+  [ 32] getchainedprop 256 ...................... <the sizeRange of (member 1).modelResource(5)>
+  [ 35] getlocal 0 .............................. <x>
+  [ 37] setobjprop 257 .......................... set the start of the sizeRange of (member 1).modelResource(5) to x
+  [ 40] getlocal 0 .............................. <x>
+  [ 42] getchainedprop 256 ...................... <the sizeRange of x>
+  [ 45] getobjprop 257 .......................... <the start of the sizeRange of x>
+  [ 48] setlocal 0 .............................. set x to the start of the sizeRange of x
+  [ 50] getlocal 0 .............................. <x>
+  [ 52] getchainedprop 256 ...................... <the sizeRange of x>
+  [ 55] getlocal 0 .............................. <x>
+  [ 57] setobjprop 257 .......................... set the start of the sizeRange of x to x
+  [ 60] pushint8 1 .............................. <1>
+  [ 62] pusharglist 1 ........................... <1>
+  [ 64] extcall 7 ............................... <member 1>
+  [ 66] pushint8 5 .............................. <5>
+  [ 68] pusharglist 2 ........................... <member 1, 5>
+  [ 70] objcall 18 .............................. <(member 1).modelResource(5)>
+  [ 72] getchainedprop 256 ...................... <the sizeRange of (member 1).modelResource(5)>
+  [ 75] getobjprop 258 .......................... <the end of the sizeRange of (member 1).modelResource(5)>
+  [ 78] setlocal 0 .............................. set x to the end of the sizeRange of (member 1).modelResource(5)
+  [ 80] pushint8 1 .............................. <1>
+  [ 82] pusharglist 1 ........................... <1>
+  [ 84] extcall 7 ............................... <member 1>
+  [ 86] pushint8 5 .............................. <5>
+  [ 88] pusharglist 2 ........................... <member 1, 5>
+  [ 90] objcall 18 .............................. <(member 1).modelResource(5)>
+  [ 92] getchainedprop 256 ...................... <the sizeRange of (member 1).modelResource(5)>
+  [ 95] getlocal 0 .............................. <x>
+  [ 97] setobjprop 258 .......................... set the end of the sizeRange of (member 1).modelResource(5) to x
+  [100] getlocal 0 .............................. <x>
+  [102] getchainedprop 256 ...................... <the sizeRange of x>
+  [105] getobjprop 258 .......................... <the end of the sizeRange of x>
+  [108] setlocal 0 .............................. set x to the end of the sizeRange of x
+  [110] getlocal 0 .............................. <x>
+  [112] getchainedprop 256 ...................... <the sizeRange of x>
+  [115] getlocal 0 .............................. <x>
+  [117] setobjprop 258 .......................... set the end of the sizeRange of x to x
+  [120] ret
+end

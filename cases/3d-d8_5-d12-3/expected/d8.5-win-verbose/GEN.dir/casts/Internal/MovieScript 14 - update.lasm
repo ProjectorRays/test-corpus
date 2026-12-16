@@ -1,0 +1,11 @@
+on test14
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 7 ............................... <(member 1).model(5)>
+  [ 12] getobjprop 34 ........................... <the update of (member 1).model(5)>
+  [ 14] setlocal 0 .............................. set x to the update of (member 1).model(5)
+  [ 16] ret
+end

@@ -1,0 +1,19 @@
+on test128
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 1 ............................... <sprite(1)>
+  [  6] getchainedprop 2 ........................ <the camera of sprite(1)>
+  [  8] pushint8 5 .............................. <5>
+  [ 10] pusharglistnoret 2 ...................... <the camera of sprite(1), 5>
+  [ 12] objcall 275 ............................. (the camera of sprite(1)).spriteSpaceToWorldSpace(5)
+  [ 15] pushint8 1 .............................. <1>
+  [ 17] pusharglist 1 ........................... <1>
+  [ 19] extcall 1 ............................... <sprite(1)>
+  [ 21] pushint8 5 .............................. <5>
+  [ 23] pusharglist 2 ........................... <sprite(1), 5>
+  [ 25] objcall 2 ............................... <sprite(1).camera(5)>
+  [ 27] pushint8 6 .............................. <6>
+  [ 29] pusharglistnoret 2 ...................... <sprite(1).camera(5), 6>
+  [ 31] objcall 275 ............................. sprite(1).camera(5).spriteSpaceToWorldSpace(6)
+  [ 34] ret
+end

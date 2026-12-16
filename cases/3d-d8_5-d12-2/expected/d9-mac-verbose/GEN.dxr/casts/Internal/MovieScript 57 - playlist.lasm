@@ -1,0 +1,21 @@
+on test57
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 7 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 11 .............................. <(member 1).model(5)>
+  [ 12] getchainedprop 14 ....................... <the keyframePlayer of (member 1).model(5)>
+  [ 14] getobjprop 133 .......................... <the playList of the keyframePlayer of (member 1).model(5)>
+  [ 16] setlocal 0 .............................. set x to the playList of the keyframePlayer of (member 1).model(5)
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pusharglist 1 ........................... <1>
+  [ 22] extcall 7 ............................... <member 1>
+  [ 24] pushint8 5 .............................. <5>
+  [ 26] pusharglist 2 ........................... <member 1, 5>
+  [ 28] objcall 11 .............................. <(member 1).model(5)>
+  [ 30] getchainedprop 12 ....................... <the bonesPlayer of (member 1).model(5)>
+  [ 32] getobjprop 133 .......................... <the playList of the bonesPlayer of (member 1).model(5)>
+  [ 34] setlocal 0 .............................. set x to the playList of the bonesPlayer of (member 1).model(5)
+  [ 36] ret
+end

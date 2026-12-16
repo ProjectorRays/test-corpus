@@ -1,0 +1,8 @@
+on test2
+  set x to member(1).camera(5)
+  set x to member(1).camera[5]
+  set member(1).camera[5] to x
+  set x to sprite(1).camera(5)
+  set x to sprite(1).camera
+  set the camera of sprite(1) to x
+end

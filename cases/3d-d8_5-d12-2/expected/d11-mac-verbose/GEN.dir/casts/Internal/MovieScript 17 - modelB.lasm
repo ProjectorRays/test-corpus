@@ -1,0 +1,6 @@
+on test17
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 49 ........................... <the modelB of x>
+  [  4] setlocal 0 .............................. set x to the modelB of x
+  [  6] ret
+end

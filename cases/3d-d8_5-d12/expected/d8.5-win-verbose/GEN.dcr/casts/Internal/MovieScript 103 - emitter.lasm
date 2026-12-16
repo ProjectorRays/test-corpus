@@ -1,0 +1,201 @@
+on test103
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 37 .............................. <(member 1).modelResource(5)>
+  [ 12] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [ 14] getobjprop 246 .......................... <the numParticles of the emitter of (member 1).modelResource(5)>
+  [ 16] setlocal 0 .............................. set x to the numParticles of the emitter of (member 1).modelResource(5)
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pusharglist 1 ........................... <1>
+  [ 22] extcall 4 ............................... <member 1>
+  [ 24] pushint8 5 .............................. <5>
+  [ 26] pusharglist 2 ........................... <member 1, 5>
+  [ 28] objcall 37 .............................. <(member 1).modelResource(5)>
+  [ 30] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] setobjprop 246 .......................... set the numParticles of the emitter of (member 1).modelResource(5) to x
+  [ 36] pushint8 1 .............................. <1>
+  [ 38] pusharglist 1 ........................... <1>
+  [ 40] extcall 4 ............................... <member 1>
+  [ 42] pushint8 5 .............................. <5>
+  [ 44] pusharglist 2 ........................... <member 1, 5>
+  [ 46] objcall 37 .............................. <(member 1).modelResource(5)>
+  [ 48] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [ 50] getobjprop 247 .......................... <the minSpeed of the emitter of (member 1).modelResource(5)>
+  [ 52] setlocal 0 .............................. set x to the minSpeed of the emitter of (member 1).modelResource(5)
+  [ 54] pushint8 1 .............................. <1>
+  [ 56] pusharglist 1 ........................... <1>
+  [ 58] extcall 4 ............................... <member 1>
+  [ 60] pushint8 5 .............................. <5>
+  [ 62] pusharglist 2 ........................... <member 1, 5>
+  [ 64] objcall 37 .............................. <(member 1).modelResource(5)>
+  [ 66] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [ 68] getlocal 0 .............................. <x>
+  [ 70] setobjprop 247 .......................... set the minSpeed of the emitter of (member 1).modelResource(5) to x
+  [ 72] pushint8 1 .............................. <1>
+  [ 74] pusharglist 1 ........................... <1>
+  [ 76] extcall 4 ............................... <member 1>
+  [ 78] pushint8 5 .............................. <5>
+  [ 80] pusharglist 2 ........................... <member 1, 5>
+  [ 82] objcall 37 .............................. <(member 1).modelResource(5)>
+  [ 84] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [ 86] getobjprop 248 .......................... <the maxSpeed of the emitter of (member 1).modelResource(5)>
+  [ 88] setlocal 0 .............................. set x to the maxSpeed of the emitter of (member 1).modelResource(5)
+  [ 90] pushint8 1 .............................. <1>
+  [ 92] pusharglist 1 ........................... <1>
+  [ 94] extcall 4 ............................... <member 1>
+  [ 96] pushint8 5 .............................. <5>
+  [ 98] pusharglist 2 ........................... <member 1, 5>
+  [100] objcall 37 .............................. <(member 1).modelResource(5)>
+  [102] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [104] getlocal 0 .............................. <x>
+  [106] setobjprop 248 .......................... set the maxSpeed of the emitter of (member 1).modelResource(5) to x
+  [108] pushint8 1 .............................. <1>
+  [110] pusharglist 1 ........................... <1>
+  [112] extcall 4 ............................... <member 1>
+  [114] pushint8 5 .............................. <5>
+  [116] pusharglist 2 ........................... <member 1, 5>
+  [118] objcall 37 .............................. <(member 1).modelResource(5)>
+  [120] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [122] getobjprop 249 .......................... <the mode of the emitter of (member 1).modelResource(5)>
+  [124] setlocal 0 .............................. set x to the mode of the emitter of (member 1).modelResource(5)
+  [126] pushint8 1 .............................. <1>
+  [128] pusharglist 1 ........................... <1>
+  [130] extcall 4 ............................... <member 1>
+  [132] pushint8 5 .............................. <5>
+  [134] pusharglist 2 ........................... <member 1, 5>
+  [136] objcall 37 .............................. <(member 1).modelResource(5)>
+  [138] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [140] getlocal 0 .............................. <x>
+  [142] setobjprop 249 .......................... set the mode of the emitter of (member 1).modelResource(5) to x
+  [144] pushint8 1 .............................. <1>
+  [146] pusharglist 1 ........................... <1>
+  [148] extcall 4 ............................... <member 1>
+  [150] pushint8 5 .............................. <5>
+  [152] pusharglist 2 ........................... <member 1, 5>
+  [154] objcall 37 .............................. <(member 1).modelResource(5)>
+  [156] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [158] getobjprop 250 .......................... <the loop of the emitter of (member 1).modelResource(5)>
+  [160] setlocal 0 .............................. set x to the loop of the emitter of (member 1).modelResource(5)
+  [162] pushint8 1 .............................. <1>
+  [164] pusharglist 1 ........................... <1>
+  [166] extcall 4 ............................... <member 1>
+  [168] pushint8 5 .............................. <5>
+  [170] pusharglist 2 ........................... <member 1, 5>
+  [172] objcall 37 .............................. <(member 1).modelResource(5)>
+  [174] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [176] getlocal 0 .............................. <x>
+  [178] setobjprop 250 .......................... set the loop of the emitter of (member 1).modelResource(5) to x
+  [180] pushint8 1 .............................. <1>
+  [182] pusharglist 1 ........................... <1>
+  [184] extcall 4 ............................... <member 1>
+  [186] pushint8 5 .............................. <5>
+  [188] pusharglist 2 ........................... <member 1, 5>
+  [190] objcall 37 .............................. <(member 1).modelResource(5)>
+  [192] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [194] getobjprop 222 .......................... <the direction of the emitter of (member 1).modelResource(5)>
+  [196] setlocal 0 .............................. set x to the direction of the emitter of (member 1).modelResource(5)
+  [198] pushint8 1 .............................. <1>
+  [200] pusharglist 1 ........................... <1>
+  [202] extcall 4 ............................... <member 1>
+  [204] pushint8 5 .............................. <5>
+  [206] pusharglist 2 ........................... <member 1, 5>
+  [208] objcall 37 .............................. <(member 1).modelResource(5)>
+  [210] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [212] getlocal 0 .............................. <x>
+  [214] setobjprop 222 .......................... set the direction of the emitter of (member 1).modelResource(5) to x
+  [216] pushint8 1 .............................. <1>
+  [218] pusharglist 1 ........................... <1>
+  [220] extcall 4 ............................... <member 1>
+  [222] pushint8 5 .............................. <5>
+  [224] pusharglist 2 ........................... <member 1, 5>
+  [226] objcall 37 .............................. <(member 1).modelResource(5)>
+  [228] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [230] getobjprop 251 .......................... <the region of the emitter of (member 1).modelResource(5)>
+  [232] setlocal 0 .............................. set x to the region of the emitter of (member 1).modelResource(5)
+  [234] pushint8 1 .............................. <1>
+  [236] pusharglist 1 ........................... <1>
+  [238] extcall 4 ............................... <member 1>
+  [240] pushint8 5 .............................. <5>
+  [242] pusharglist 2 ........................... <member 1, 5>
+  [244] objcall 37 .............................. <(member 1).modelResource(5)>
+  [246] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [248] getlocal 0 .............................. <x>
+  [250] setobjprop 251 .......................... set the region of the emitter of (member 1).modelResource(5) to x
+  [252] pushint8 1 .............................. <1>
+  [254] pusharglist 1 ........................... <1>
+  [256] extcall 4 ............................... <member 1>
+  [258] pushint8 5 .............................. <5>
+  [260] pusharglist 2 ........................... <member 1, 5>
+  [262] objcall 37 .............................. <(member 1).modelResource(5)>
+  [264] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [266] getobjprop 232 .......................... <the distribution of the emitter of (member 1).modelResource(5)>
+  [268] setlocal 0 .............................. set x to the distribution of the emitter of (member 1).modelResource(5)
+  [270] pushint8 1 .............................. <1>
+  [272] pusharglist 1 ........................... <1>
+  [274] extcall 4 ............................... <member 1>
+  [276] pushint8 5 .............................. <5>
+  [278] pusharglist 2 ........................... <member 1, 5>
+  [280] objcall 37 .............................. <(member 1).modelResource(5)>
+  [282] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [284] getlocal 0 .............................. <x>
+  [286] setobjprop 232 .......................... set the distribution of the emitter of (member 1).modelResource(5) to x
+  [288] pushint8 1 .............................. <1>
+  [290] pusharglist 1 ........................... <1>
+  [292] extcall 4 ............................... <member 1>
+  [294] pushint8 5 .............................. <5>
+  [296] pusharglist 2 ........................... <member 1, 5>
+  [298] objcall 37 .............................. <(member 1).modelResource(5)>
+  [300] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [302] getobjprop 39 ........................... <the angle of the emitter of (member 1).modelResource(5)>
+  [304] setlocal 0 .............................. set x to the angle of the emitter of (member 1).modelResource(5)
+  [306] pushint8 1 .............................. <1>
+  [308] pusharglist 1 ........................... <1>
+  [310] extcall 4 ............................... <member 1>
+  [312] pushint8 5 .............................. <5>
+  [314] pusharglist 2 ........................... <member 1, 5>
+  [316] objcall 37 .............................. <(member 1).modelResource(5)>
+  [318] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [320] getlocal 0 .............................. <x>
+  [322] setobjprop 39 ........................... set the angle of the emitter of (member 1).modelResource(5) to x
+  [324] pushint8 1 .............................. <1>
+  [326] pusharglist 1 ........................... <1>
+  [328] extcall 4 ............................... <member 1>
+  [330] pushint8 5 .............................. <5>
+  [332] pusharglist 2 ........................... <member 1, 5>
+  [334] objcall 37 .............................. <(member 1).modelResource(5)>
+  [336] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [338] getobjprop 252 .......................... <the path of the emitter of (member 1).modelResource(5)>
+  [340] setlocal 0 .............................. set x to the path of the emitter of (member 1).modelResource(5)
+  [342] pushint8 1 .............................. <1>
+  [344] pusharglist 1 ........................... <1>
+  [346] extcall 4 ............................... <member 1>
+  [348] pushint8 5 .............................. <5>
+  [350] pusharglist 2 ........................... <member 1, 5>
+  [352] objcall 37 .............................. <(member 1).modelResource(5)>
+  [354] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [356] getlocal 0 .............................. <x>
+  [358] setobjprop 252 .......................... set the path of the emitter of (member 1).modelResource(5) to x
+  [360] pushint8 1 .............................. <1>
+  [362] pusharglist 1 ........................... <1>
+  [364] extcall 4 ............................... <member 1>
+  [366] pushint8 5 .............................. <5>
+  [368] pusharglist 2 ........................... <member 1, 5>
+  [370] objcall 37 .............................. <(member 1).modelResource(5)>
+  [372] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [374] getobjprop 253 .......................... <the pathStrength of the emitter of (member 1).modelResource(5)>
+  [376] setlocal 0 .............................. set x to the pathStrength of the emitter of (member 1).modelResource(5)
+  [378] pushint8 1 .............................. <1>
+  [380] pusharglist 1 ........................... <1>
+  [382] extcall 4 ............................... <member 1>
+  [384] pushint8 5 .............................. <5>
+  [386] pusharglist 2 ........................... <member 1, 5>
+  [388] objcall 37 .............................. <(member 1).modelResource(5)>
+  [390] getchainedprop 38 ....................... <the emitter of (member 1).modelResource(5)>
+  [392] getlocal 0 .............................. <x>
+  [394] setobjprop 253 .......................... set the pathStrength of the emitter of (member 1).modelResource(5) to x
+  [396] ret
+end

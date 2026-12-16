@@ -1,0 +1,6 @@
+on test1
+  [  0] gettoplevelprop 1 ....................... <_movie>
+  [  2] getobjprop 2 ............................ <_movie.active3dRenderer>
+  [  4] setlocal 0 .............................. x = _movie.active3dRenderer
+  [  6] ret
+end

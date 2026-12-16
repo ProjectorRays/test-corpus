@@ -1,0 +1,55 @@
+on test119
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 6 ............................... <member(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member(1), 5>
+  [ 10] objcall 17 .............................. <member(1).modelResource(5)>
+  [ 12] getchainedprop 256 ...................... <member(1).modelResource(5).sizeRange>
+  [ 15] getobjprop 257 .......................... <member(1).modelResource(5).sizeRange.start>
+  [ 18] setlocal 0 .............................. x = member(1).modelResource(5).sizeRange.start
+  [ 20] pushint8 1 .............................. <1>
+  [ 22] pusharglist 1 ........................... <1>
+  [ 24] extcall 6 ............................... <member(1)>
+  [ 26] pushint8 5 .............................. <5>
+  [ 28] pusharglist 2 ........................... <member(1), 5>
+  [ 30] objcall 17 .............................. <member(1).modelResource(5)>
+  [ 32] getchainedprop 256 ...................... <member(1).modelResource(5).sizeRange>
+  [ 35] getlocal 0 .............................. <x>
+  [ 37] setobjprop 257 .......................... member(1).modelResource(5).sizeRange.start = x
+  [ 40] getlocal 0 .............................. <x>
+  [ 42] getchainedprop 256 ...................... <x.sizeRange>
+  [ 45] getobjprop 257 .......................... <x.sizeRange.start>
+  [ 48] setlocal 0 .............................. x = x.sizeRange.start
+  [ 50] getlocal 0 .............................. <x>
+  [ 52] getchainedprop 256 ...................... <x.sizeRange>
+  [ 55] getlocal 0 .............................. <x>
+  [ 57] setobjprop 257 .......................... x.sizeRange.start = x
+  [ 60] pushint8 1 .............................. <1>
+  [ 62] pusharglist 1 ........................... <1>
+  [ 64] extcall 6 ............................... <member(1)>
+  [ 66] pushint8 5 .............................. <5>
+  [ 68] pusharglist 2 ........................... <member(1), 5>
+  [ 70] objcall 17 .............................. <member(1).modelResource(5)>
+  [ 72] getchainedprop 256 ...................... <member(1).modelResource(5).sizeRange>
+  [ 75] getobjprop 258 .......................... <member(1).modelResource(5).sizeRange.end>
+  [ 78] setlocal 0 .............................. x = member(1).modelResource(5).sizeRange.end
+  [ 80] pushint8 1 .............................. <1>
+  [ 82] pusharglist 1 ........................... <1>
+  [ 84] extcall 6 ............................... <member(1)>
+  [ 86] pushint8 5 .............................. <5>
+  [ 88] pusharglist 2 ........................... <member(1), 5>
+  [ 90] objcall 17 .............................. <member(1).modelResource(5)>
+  [ 92] getchainedprop 256 ...................... <member(1).modelResource(5).sizeRange>
+  [ 95] getlocal 0 .............................. <x>
+  [ 97] setobjprop 258 .......................... member(1).modelResource(5).sizeRange.end = x
+  [100] getlocal 0 .............................. <x>
+  [102] getchainedprop 256 ...................... <x.sizeRange>
+  [105] getobjprop 258 .......................... <x.sizeRange.end>
+  [108] setlocal 0 .............................. x = x.sizeRange.end
+  [110] getlocal 0 .............................. <x>
+  [112] getchainedprop 256 ...................... <x.sizeRange>
+  [115] getlocal 0 .............................. <x>
+  [117] setobjprop 258 .......................... x.sizeRange.end = x
+  [120] ret
+end

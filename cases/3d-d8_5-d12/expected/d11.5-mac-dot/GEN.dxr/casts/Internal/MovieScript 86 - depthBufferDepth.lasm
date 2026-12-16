@@ -1,0 +1,11 @@
+on test86
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 156 ............................. <getRendererServices()>
+  [  4] getobjprop 212 .......................... <getRendererServices().depthBufferDepth>
+  [  6] setlocal 0 .............................. x = getRendererServices().depthBufferDepth
+  [  8] pusharglist 0 ........................... <>
+  [ 10] extcall 156 ............................. <getRendererServices()>
+  [ 12] getlocal 0 .............................. <x>
+  [ 14] setobjprop 212 .......................... getRendererServices().depthBufferDepth = x
+  [ 16] ret
+end

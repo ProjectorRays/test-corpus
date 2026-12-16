@@ -1,0 +1,53 @@
+on test112
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 13 .............................. <(member 1).camera(5)>
+  [ 12] getchainedprop 154 ...................... <the fog of (member 1).camera(5)>
+  [ 14] getobjprop 271 .......................... <the far of the fog of (member 1).camera(5)>
+  [ 17] setlocal 0 .............................. set x to the far of the fog of (member 1).camera(5)
+  [ 19] pushint8 1 .............................. <1>
+  [ 21] pusharglist 1 ........................... <1>
+  [ 23] extcall 4 ............................... <member 1>
+  [ 25] pushint8 5 .............................. <5>
+  [ 27] pusharglist 2 ........................... <member 1, 5>
+  [ 29] objcall 13 .............................. <(member 1).camera(5)>
+  [ 31] getchainedprop 154 ...................... <the fog of (member 1).camera(5)>
+  [ 33] getlocal 0 .............................. <x>
+  [ 35] setobjprop 271 .......................... set the far of the fog of (member 1).camera(5) to x
+  [ 38] pushint8 1 .............................. <1>
+  [ 40] pusharglist 1 ........................... <1>
+  [ 42] extcall 12 .............................. <sprite(1)>
+  [ 44] pushint8 5 .............................. <5>
+  [ 46] pusharglist 2 ........................... <sprite(1), 5>
+  [ 48] objcall 13 .............................. <sprite(1).camera(5)>
+  [ 50] getchainedprop 154 ...................... <the fog of sprite(1).camera(5)>
+  [ 52] getobjprop 271 .......................... <the far of the fog of sprite(1).camera(5)>
+  [ 55] setlocal 0 .............................. set x to the far of the fog of sprite(1).camera(5)
+  [ 57] pushint8 1 .............................. <1>
+  [ 59] pusharglist 1 ........................... <1>
+  [ 61] extcall 12 .............................. <sprite(1)>
+  [ 63] pushint8 5 .............................. <5>
+  [ 65] pusharglist 2 ........................... <sprite(1), 5>
+  [ 67] objcall 13 .............................. <sprite(1).camera(5)>
+  [ 69] getobjprop 154 .......................... <the fog of sprite(1).camera(5)>
+  [ 71] getlocal 0 .............................. <x>
+  [ 73] setobjprop 271 .......................... set the far of the fog of sprite(1).camera(5) to x
+  [ 76] pushint8 1 .............................. <1>
+  [ 78] pusharglist 1 ........................... <1>
+  [ 80] extcall 12 .............................. <sprite(1)>
+  [ 82] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [ 84] getchainedprop 154 ...................... <the fog of the camera of sprite(1)>
+  [ 86] getobjprop 271 .......................... <the far of the fog of the camera of sprite(1)>
+  [ 89] setlocal 0 .............................. set x to the far of the fog of the camera of sprite(1)
+  [ 91] pushint8 1 .............................. <1>
+  [ 93] pusharglist 1 ........................... <1>
+  [ 95] extcall 12 .............................. <sprite(1)>
+  [ 97] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [ 99] getobjprop 154 .......................... <the fog of the camera of sprite(1)>
+  [101] getlocal 0 .............................. <x>
+  [103] setobjprop 271 .......................... set the far of the fog of the camera of sprite(1) to x
+  [106] ret
+end

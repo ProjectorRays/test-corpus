@@ -1,0 +1,13 @@
+on test130
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 7 ............................... <member 1>
+  [  6] getobjprop 279 .......................... <the state of member 1>
+  [  9] setlocal 0 .............................. set x to the state of member 1
+  [ 11] pushint8 1 .............................. <1>
+  [ 13] pusharglist 1 ........................... <1>
+  [ 15] extcall 7 ............................... <member 1>
+  [ 17] getlocal 0 .............................. <x>
+  [ 19] setobjprop 279 .......................... set the state of member 1 to x
+  [ 22] ret
+end

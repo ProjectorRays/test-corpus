@@ -1,0 +1,9 @@
+on test149
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 317 .......................... <the top of x>
+  [  5] setlocal 0 .............................. set x to the top of x
+  [  7] getlocal 0 .............................. <x>
+  [  9] getlocal 0 .............................. <x>
+  [ 11] setobjprop 317 .......................... set the top of x to x
+  [ 14] ret
+end

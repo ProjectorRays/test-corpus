@@ -1,0 +1,7 @@
+on test91
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 63 .............................. <getRendererServices()>
+  [  4] getobjprop 203 .......................... <the rendererDeviceList of getRendererServices()>
+  [  6] setlocal 0 .............................. set x to the rendererDeviceList of getRendererServices()
+  [  8] ret
+end

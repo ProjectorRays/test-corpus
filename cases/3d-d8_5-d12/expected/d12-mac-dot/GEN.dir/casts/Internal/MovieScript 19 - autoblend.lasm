@@ -1,0 +1,39 @@
+on test19
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member(1), 5>
+  [ 10] objcall 5 ............................... <member(1).model(5)>
+  [ 12] getchainedprop 56 ....................... <member(1).model(5).keyframePlayer>
+  [ 14] getobjprop 57 ........................... <member(1).model(5).keyframePlayer.autoBlend>
+  [ 16] setlocal 0 .............................. x = member(1).model(5).keyframePlayer.autoBlend
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pusharglist 1 ........................... <1>
+  [ 22] extcall 4 ............................... <member(1)>
+  [ 24] pushint8 5 .............................. <5>
+  [ 26] pusharglist 2 ........................... <member(1), 5>
+  [ 28] objcall 5 ............................... <member(1).model(5)>
+  [ 30] getchainedprop 56 ....................... <member(1).model(5).keyframePlayer>
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] setobjprop 57 ........................... member(1).model(5).keyframePlayer.autoBlend = x
+  [ 36] pushint8 1 .............................. <1>
+  [ 38] pusharglist 1 ........................... <1>
+  [ 40] extcall 4 ............................... <member(1)>
+  [ 42] pushint8 5 .............................. <5>
+  [ 44] pusharglist 2 ........................... <member(1), 5>
+  [ 46] objcall 5 ............................... <member(1).model(5)>
+  [ 48] getchainedprop 58 ....................... <member(1).model(5).bonesPlayer>
+  [ 50] getobjprop 57 ........................... <member(1).model(5).bonesPlayer.autoBlend>
+  [ 52] setlocal 0 .............................. x = member(1).model(5).bonesPlayer.autoBlend
+  [ 54] pushint8 1 .............................. <1>
+  [ 56] pusharglist 1 ........................... <1>
+  [ 58] extcall 4 ............................... <member(1)>
+  [ 60] pushint8 5 .............................. <5>
+  [ 62] pusharglist 2 ........................... <member(1), 5>
+  [ 64] objcall 5 ............................... <member(1).model(5)>
+  [ 66] getchainedprop 58 ....................... <member(1).model(5).bonesPlayer>
+  [ 68] getlocal 0 .............................. <x>
+  [ 70] setobjprop 57 ........................... member(1).model(5).bonesPlayer.autoBlend = x
+  [ 72] ret
+end

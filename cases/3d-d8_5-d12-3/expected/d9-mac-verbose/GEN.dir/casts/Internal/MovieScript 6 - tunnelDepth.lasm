@@ -1,0 +1,29 @@
+on test6
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] getobjprop 19 ........................... <the tunnelDepth of member 1>
+  [  8] setlocal 0 .............................. set x to the tunnelDepth of member 1
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglist 1 ........................... <1>
+  [ 14] extcall 4 ............................... <member 1>
+  [ 16] getlocal 0 .............................. <x>
+  [ 18] setobjprop 19 ........................... set the tunnelDepth of member 1 to x
+  [ 20] pushint8 1 .............................. <1>
+  [ 22] pusharglist 1 ........................... <1>
+  [ 24] extcall 4 ............................... <member 1>
+  [ 26] pushint8 5 .............................. <5>
+  [ 28] pusharglist 2 ........................... <member 1, 5>
+  [ 30] objcall 20 .............................. <(member 1).modelResource(5)>
+  [ 32] getobjprop 19 ........................... <the tunnelDepth of (member 1).modelResource(5)>
+  [ 34] setlocal 0 .............................. set x to the tunnelDepth of (member 1).modelResource(5)
+  [ 36] pushint8 1 .............................. <1>
+  [ 38] pusharglist 1 ........................... <1>
+  [ 40] extcall 4 ............................... <member 1>
+  [ 42] pushint8 5 .............................. <5>
+  [ 44] pusharglist 2 ........................... <member 1, 5>
+  [ 46] objcall 20 .............................. <(member 1).modelResource(5)>
+  [ 48] getlocal 0 .............................. <x>
+  [ 50] setobjprop 19 ........................... set the tunnelDepth of (member 1).modelResource(5) to x
+  [ 52] ret
+end

@@ -1,0 +1,99 @@
+on test62
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member(1), 5>
+  [ 10] objcall 37 .............................. <member(1).modelResource(5)>
+  [ 12] getobjprop 159 .......................... <member(1).modelResource(5).colorList>
+  [ 14] setlocal 0 .............................. x = member(1).modelResource(5).colorList
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] pusharglist 1 ........................... <1>
+  [ 20] extcall 4 ............................... <member(1)>
+  [ 22] pushint8 5 .............................. <5>
+  [ 24] pusharglist 2 ........................... <member(1), 5>
+  [ 26] objcall 37 .............................. <member(1).modelResource(5)>
+  [ 28] getlocal 0 .............................. <x>
+  [ 30] setobjprop 159 .......................... member(1).modelResource(5).colorList = x
+  [ 32] pushint8 1 .............................. <1>
+  [ 34] pusharglist 1 ........................... <1>
+  [ 36] extcall 4 ............................... <member(1)>
+  [ 38] pushint8 5 .............................. <5>
+  [ 40] pusharglist 2 ........................... <member(1), 5>
+  [ 42] objcall 37 .............................. <member(1).modelResource(5)>
+  [ 44] pushsymb 159 ............................ <#colorList>
+  [ 46] pushint8 6 .............................. <6>
+  [ 48] pusharglist 3 ........................... <member(1).modelResource(5), #colorList, 6>
+  [ 50] objcall 85 .............................. <member(1).modelResource(5).colorList[6]>
+  [ 52] setlocal 0 .............................. x = member(1).modelResource(5).colorList[6]
+  [ 54] pushint8 1 .............................. <1>
+  [ 56] pusharglist 1 ........................... <1>
+  [ 58] extcall 4 ............................... <member(1)>
+  [ 60] pushint8 5 .............................. <5>
+  [ 62] pusharglist 2 ........................... <member(1), 5>
+  [ 64] objcall 37 .............................. <member(1).modelResource(5)>
+  [ 66] pushsymb 159 ............................ <#colorList>
+  [ 68] pushint8 6 .............................. <6>
+  [ 70] getlocal 0 .............................. <x>
+  [ 72] pusharglistnoret 4 ...................... <member(1).modelResource(5), #colorList, 6, x>
+  [ 74] objcall 86 .............................. member(1).modelResource(5).colorList[6] = x
+  [ 76] pushint8 1 .............................. <1>
+  [ 78] pusharglist 1 ........................... <1>
+  [ 80] extcall 4 ............................... <member(1)>
+  [ 82] pushint8 5 .............................. <5>
+  [ 84] pusharglist 2 ........................... <member(1), 5>
+  [ 86] objcall 5 ............................... <member(1).model(5)>
+  [ 88] getchainedprop 6 ........................ <member(1).model(5).meshDeform>
+  [ 90] pushsymb 7 .............................. <#mesh>
+  [ 92] pushint8 6 .............................. <6>
+  [ 94] pusharglist 3 ........................... <member(1).model(5).meshDeform, #mesh, 6>
+  [ 96] objcall 8 ............................... <member(1).model(5).meshDeform.mesh[6]>
+  [ 98] getobjprop 159 .......................... <member(1).model(5).meshDeform.mesh[6].colorList>
+  [100] setlocal 0 .............................. x = member(1).model(5).meshDeform.mesh[6].colorList
+  [102] pushint8 1 .............................. <1>
+  [104] pusharglist 1 ........................... <1>
+  [106] extcall 4 ............................... <member(1)>
+  [108] pushint8 5 .............................. <5>
+  [110] pusharglist 2 ........................... <member(1), 5>
+  [112] objcall 5 ............................... <member(1).model(5)>
+  [114] getchainedprop 6 ........................ <member(1).model(5).meshDeform>
+  [116] pushsymb 7 .............................. <#mesh>
+  [118] pushint8 6 .............................. <6>
+  [120] pusharglist 3 ........................... <member(1).model(5).meshDeform, #mesh, 6>
+  [122] objcall 8 ............................... <member(1).model(5).meshDeform.mesh[6]>
+  [124] getlocal 0 .............................. <x>
+  [126] setobjprop 159 .......................... member(1).model(5).meshDeform.mesh[6].colorList = x
+  [128] pushint8 1 .............................. <1>
+  [130] pusharglist 1 ........................... <1>
+  [132] extcall 4 ............................... <member(1)>
+  [134] pushint8 5 .............................. <5>
+  [136] pusharglist 2 ........................... <member(1), 5>
+  [138] objcall 5 ............................... <member(1).model(5)>
+  [140] getchainedprop 6 ........................ <member(1).model(5).meshDeform>
+  [142] pushsymb 7 .............................. <#mesh>
+  [144] pushint8 6 .............................. <6>
+  [146] pusharglist 3 ........................... <member(1).model(5).meshDeform, #mesh, 6>
+  [148] objcall 8 ............................... <member(1).model(5).meshDeform.mesh[6]>
+  [150] pushsymb 159 ............................ <#colorList>
+  [152] pushint8 7 .............................. <7>
+  [154] pusharglist 3 ........................... <member(1).model(5).meshDeform.mesh[6], #colorList, 7>
+  [156] objcall 85 .............................. <member(1).model(5).meshDeform.mesh[6].colorList[7]>
+  [158] setlocal 0 .............................. x = member(1).model(5).meshDeform.mesh[6].colorList[7]
+  [160] pushint8 1 .............................. <1>
+  [162] pusharglist 1 ........................... <1>
+  [164] extcall 4 ............................... <member(1)>
+  [166] pushint8 5 .............................. <5>
+  [168] pusharglist 2 ........................... <member(1), 5>
+  [170] objcall 5 ............................... <member(1).model(5)>
+  [172] getchainedprop 6 ........................ <member(1).model(5).meshDeform>
+  [174] pushsymb 7 .............................. <#mesh>
+  [176] pushint8 6 .............................. <6>
+  [178] pusharglist 3 ........................... <member(1).model(5).meshDeform, #mesh, 6>
+  [180] objcall 8 ............................... <member(1).model(5).meshDeform.mesh[6]>
+  [182] pushsymb 159 ............................ <#colorList>
+  [184] pushint8 7 .............................. <7>
+  [186] getlocal 0 .............................. <x>
+  [188] pusharglistnoret 4 ...................... <member(1).model(5).meshDeform.mesh[6], #colorList, 7, x>
+  [190] objcall 86 .............................. member(1).model(5).meshDeform.mesh[6].colorList[7] = x
+  [192] ret
+end

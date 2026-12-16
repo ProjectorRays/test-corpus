@@ -1,0 +1,55 @@
+on test132
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 7 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 11 .............................. <(member 1).model(5)>
+  [ 12] getchainedprop 246 ...................... <the toon of (member 1).model(5)>
+  [ 14] getobjprop 283 .......................... <the style of the toon of (member 1).model(5)>
+  [ 17] setlocal 0 .............................. set x to the style of the toon of (member 1).model(5)
+  [ 19] pushint8 1 .............................. <1>
+  [ 21] pusharglist 1 ........................... <1>
+  [ 23] extcall 7 ............................... <member 1>
+  [ 25] pushint8 5 .............................. <5>
+  [ 27] pusharglist 2 ........................... <member 1, 5>
+  [ 29] objcall 11 .............................. <(member 1).model(5)>
+  [ 31] getchainedprop 246 ...................... <the toon of (member 1).model(5)>
+  [ 33] getlocal 0 .............................. <x>
+  [ 35] setobjprop 283 .......................... set the style of the toon of (member 1).model(5) to x
+  [ 38] pushint8 1 .............................. <1>
+  [ 40] pusharglist 1 ........................... <1>
+  [ 42] extcall 7 ............................... <member 1>
+  [ 44] pushint8 5 .............................. <5>
+  [ 46] pusharglist 2 ........................... <member 1, 5>
+  [ 48] objcall 11 .............................. <(member 1).model(5)>
+  [ 50] getchainedprop 31 ....................... <the shader of (member 1).model(5)>
+  [ 52] getobjprop 283 .......................... <the style of the shader of (member 1).model(5)>
+  [ 55] setlocal 0 .............................. set x to the style of the shader of (member 1).model(5)
+  [ 57] pushint8 1 .............................. <1>
+  [ 59] pusharglist 1 ........................... <1>
+  [ 61] extcall 7 ............................... <member 1>
+  [ 63] pushint8 5 .............................. <5>
+  [ 65] pusharglist 2 ........................... <member 1, 5>
+  [ 67] objcall 11 .............................. <(member 1).model(5)>
+  [ 69] getchainedprop 31 ....................... <the shader of (member 1).model(5)>
+  [ 71] getlocal 0 .............................. <x>
+  [ 73] setobjprop 283 .......................... set the style of the shader of (member 1).model(5) to x
+  [ 76] pushint8 1 .............................. <1>
+  [ 78] pusharglist 1 ........................... <1>
+  [ 80] extcall 7 ............................... <member 1>
+  [ 82] pushint8 5 .............................. <5>
+  [ 84] pusharglist 2 ........................... <member 1, 5>
+  [ 86] objcall 31 .............................. <(member 1).shader(5)>
+  [ 88] getobjprop 283 .......................... <the style of (member 1).shader(5)>
+  [ 91] setlocal 0 .............................. set x to the style of (member 1).shader(5)
+  [ 93] pushint8 1 .............................. <1>
+  [ 95] pusharglist 1 ........................... <1>
+  [ 97] extcall 7 ............................... <member 1>
+  [ 99] pushint8 5 .............................. <5>
+  [101] pusharglist 2 ........................... <member 1, 5>
+  [103] objcall 31 .............................. <(member 1).shader(5)>
+  [105] getlocal 0 .............................. <x>
+  [107] setobjprop 283 .......................... set the style of (member 1).shader(5) to x
+  [110] ret
+end

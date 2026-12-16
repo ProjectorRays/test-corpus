@@ -1,0 +1,21 @@
+on test134
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 7 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 11 .............................. <(member 1).model(5)>
+  [ 12] getchainedprop 237 ...................... <the sds of (member 1).model(5)>
+  [ 14] getobjprop 287 .......................... <the tension of the sds of (member 1).model(5)>
+  [ 17] setlocal 0 .............................. set x to the tension of the sds of (member 1).model(5)
+  [ 19] pushint8 1 .............................. <1>
+  [ 21] pusharglist 1 ........................... <1>
+  [ 23] extcall 7 ............................... <member 1>
+  [ 25] pushint8 5 .............................. <5>
+  [ 27] pusharglist 2 ........................... <member 1, 5>
+  [ 29] objcall 11 .............................. <(member 1).model(5)>
+  [ 31] getchainedprop 237 ...................... <the sds of (member 1).model(5)>
+  [ 33] getlocal 0 .............................. <x>
+  [ 35] setobjprop 287 .......................... set the tension of the sds of (member 1).model(5) to x
+  [ 38] ret
+end

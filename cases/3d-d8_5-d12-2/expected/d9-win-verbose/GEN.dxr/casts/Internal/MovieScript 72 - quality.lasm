@@ -1,0 +1,153 @@
+on test72
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 7 ............................... <member 1>
+  [  6] pushcons 0 .............................. <"abc">
+  [  8] pusharglist 2 ........................... <member 1, "abc">
+  [ 10] objcall 30 .............................. <(member 1).texture("abc")>
+  [ 12] getobjprop 166 .......................... <the quality of (member 1).texture("abc")>
+  [ 14] setlocal 0 .............................. set x to the quality of (member 1).texture("abc")
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] pusharglist 1 ........................... <1>
+  [ 20] extcall 7 ............................... <member 1>
+  [ 22] pushcons 0 .............................. <"abc">
+  [ 24] pusharglist 2 ........................... <member 1, "abc">
+  [ 26] objcall 30 .............................. <(member 1).texture("abc")>
+  [ 28] getlocal 0 .............................. <x>
+  [ 30] setobjprop 166 .......................... set the quality of (member 1).texture("abc") to x
+  [ 32] pushint8 1 .............................. <1>
+  [ 34] pusharglist 1 ........................... <1>
+  [ 36] extcall 7 ............................... <member 1>
+  [ 38] pushint8 5 .............................. <5>
+  [ 40] pusharglist 2 ........................... <member 1, 5>
+  [ 42] objcall 31 .............................. <(member 1).shader(5)>
+  [ 44] pushcons 0 .............................. <"abc">
+  [ 46] pusharglist 2 ........................... <(member 1).shader(5), "abc">
+  [ 48] objcall 30 .............................. <(member 1).shader(5).texture("abc")>
+  [ 50] getobjprop 166 .......................... <the quality of (member 1).shader(5).texture("abc")>
+  [ 52] setlocal 0 .............................. set x to the quality of (member 1).shader(5).texture("abc")
+  [ 54] pushint8 1 .............................. <1>
+  [ 56] pusharglist 1 ........................... <1>
+  [ 58] extcall 7 ............................... <member 1>
+  [ 60] pushint8 5 .............................. <5>
+  [ 62] pusharglist 2 ........................... <member 1, 5>
+  [ 64] objcall 31 .............................. <(member 1).shader(5)>
+  [ 66] pushcons 0 .............................. <"abc">
+  [ 68] pusharglist 2 ........................... <(member 1).shader(5), "abc">
+  [ 70] objcall 30 .............................. <(member 1).shader(5).texture("abc")>
+  [ 72] getlocal 0 .............................. <x>
+  [ 74] setobjprop 166 .......................... set the quality of (member 1).shader(5).texture("abc") to x
+  [ 76] pushint8 1 .............................. <1>
+  [ 78] pusharglist 1 ........................... <1>
+  [ 80] extcall 7 ............................... <member 1>
+  [ 82] pushint8 5 .............................. <5>
+  [ 84] pusharglist 2 ........................... <member 1, 5>
+  [ 86] objcall 11 .............................. <(member 1).model(5)>
+  [ 88] getchainedprop 31 ....................... <the shader of (member 1).model(5)>
+  [ 90] pushcons 0 .............................. <"abc">
+  [ 92] pusharglist 2 ........................... <the shader of (member 1).model(5), "abc">
+  [ 94] objcall 30 .............................. <(the shader of (member 1).model(5)).texture("abc")>
+  [ 96] getobjprop 166 .......................... <the quality of (the shader of (member 1).model(5)).texture("abc")>
+  [ 98] setlocal 0 .............................. set x to the quality of (the shader of (member 1).model(5)).texture("abc")
+  [100] pushint8 1 .............................. <1>
+  [102] pusharglist 1 ........................... <1>
+  [104] extcall 7 ............................... <member 1>
+  [106] pushint8 5 .............................. <5>
+  [108] pusharglist 2 ........................... <member 1, 5>
+  [110] objcall 11 .............................. <(member 1).model(5)>
+  [112] getchainedprop 31 ....................... <the shader of (member 1).model(5)>
+  [114] pushcons 0 .............................. <"abc">
+  [116] pusharglist 2 ........................... <the shader of (member 1).model(5), "abc">
+  [118] objcall 30 .............................. <(the shader of (member 1).model(5)).texture("abc")>
+  [120] getlocal 0 .............................. <x>
+  [122] setobjprop 166 .......................... set the quality of (the shader of (member 1).model(5)).texture("abc") to x
+  [124] pushint8 1 .............................. <1>
+  [126] pusharglist 1 ........................... <1>
+  [128] extcall 7 ............................... <member 1>
+  [130] pushint8 5 .............................. <5>
+  [132] pusharglist 2 ........................... <member 1, 5>
+  [134] objcall 11 .............................. <(member 1).model(5)>
+  [136] getchainedprop 31 ....................... <the shader of (member 1).model(5)>
+  [138] pushsymb 33 ............................. <#textureList>
+  [140] pushint8 6 .............................. <6>
+  [142] pusharglist 3 ........................... <the shader of (member 1).model(5), #textureList, 6>
+  [144] objcall 4 ............................... <(the shader of (member 1).model(5)).textureList[6]>
+  [146] getobjprop 166 .......................... <the quality of (the shader of (member 1).model(5)).textureList[6]>
+  [148] setlocal 0 .............................. set x to the quality of (the shader of (member 1).model(5)).textureList[6]
+  [150] pushint8 1 .............................. <1>
+  [152] pusharglist 1 ........................... <1>
+  [154] extcall 7 ............................... <member 1>
+  [156] pushint8 5 .............................. <5>
+  [158] pusharglist 2 ........................... <member 1, 5>
+  [160] objcall 11 .............................. <(member 1).model(5)>
+  [162] getchainedprop 31 ....................... <the shader of (member 1).model(5)>
+  [164] pushsymb 33 ............................. <#textureList>
+  [166] pushint8 6 .............................. <6>
+  [168] pusharglist 3 ........................... <the shader of (member 1).model(5), #textureList, 6>
+  [170] objcall 4 ............................... <(the shader of (member 1).model(5)).textureList[6]>
+  [172] getlocal 0 .............................. <x>
+  [174] setobjprop 166 .......................... set the quality of (the shader of (member 1).model(5)).textureList[6] to x
+  [176] pushint8 1 .............................. <1>
+  [178] pusharglist 1 ........................... <1>
+  [180] extcall 7 ............................... <member 1>
+  [182] pushint8 5 .............................. <5>
+  [184] pusharglist 2 ........................... <member 1, 5>
+  [186] objcall 11 .............................. <(member 1).model(5)>
+  [188] pushsymb 32 ............................. <#shaderList>
+  [190] pushint8 6 .............................. <6>
+  [192] pusharglist 3 ........................... <(member 1).model(5), #shaderList, 6>
+  [194] objcall 4 ............................... <(member 1).model(5).shaderList[6]>
+  [196] pushcons 0 .............................. <"abc">
+  [198] pusharglist 2 ........................... <(member 1).model(5).shaderList[6], "abc">
+  [200] objcall 30 .............................. <(member 1).model(5).shaderList[6].texture("abc")>
+  [202] getobjprop 166 .......................... <the quality of (member 1).model(5).shaderList[6].texture("abc")>
+  [204] setlocal 0 .............................. set x to the quality of (member 1).model(5).shaderList[6].texture("abc")
+  [206] pushint8 1 .............................. <1>
+  [208] pusharglist 1 ........................... <1>
+  [210] extcall 7 ............................... <member 1>
+  [212] pushint8 5 .............................. <5>
+  [214] pusharglist 2 ........................... <member 1, 5>
+  [216] objcall 11 .............................. <(member 1).model(5)>
+  [218] pushsymb 32 ............................. <#shaderList>
+  [220] pushint8 6 .............................. <6>
+  [222] pusharglist 3 ........................... <(member 1).model(5), #shaderList, 6>
+  [224] objcall 4 ............................... <(member 1).model(5).shaderList[6]>
+  [226] pushcons 0 .............................. <"abc">
+  [228] pusharglist 2 ........................... <(member 1).model(5).shaderList[6], "abc">
+  [230] objcall 30 .............................. <(member 1).model(5).shaderList[6].texture("abc")>
+  [232] getlocal 0 .............................. <x>
+  [234] setobjprop 166 .......................... set the quality of (member 1).model(5).shaderList[6].texture("abc") to x
+  [236] pushint8 1 .............................. <1>
+  [238] pusharglist 1 ........................... <1>
+  [240] extcall 7 ............................... <member 1>
+  [242] pushint8 5 .............................. <5>
+  [244] pusharglist 2 ........................... <member 1, 5>
+  [246] objcall 11 .............................. <(member 1).model(5)>
+  [248] pushsymb 32 ............................. <#shaderList>
+  [250] pushint8 6 .............................. <6>
+  [252] pusharglist 3 ........................... <(member 1).model(5), #shaderList, 6>
+  [254] objcall 4 ............................... <(member 1).model(5).shaderList[6]>
+  [256] pushsymb 33 ............................. <#textureList>
+  [258] pushint8 7 .............................. <7>
+  [260] pusharglist 3 ........................... <(member 1).model(5).shaderList[6], #textureList, 7>
+  [262] objcall 4 ............................... <(member 1).model(5).shaderList[6].textureList[7]>
+  [264] getobjprop 166 .......................... <the quality of (member 1).model(5).shaderList[6].textureList[7]>
+  [266] setlocal 0 .............................. set x to the quality of (member 1).model(5).shaderList[6].textureList[7]
+  [268] pushint8 1 .............................. <1>
+  [270] pusharglist 1 ........................... <1>
+  [272] extcall 7 ............................... <member 1>
+  [274] pushint8 5 .............................. <5>
+  [276] pusharglist 2 ........................... <member 1, 5>
+  [278] objcall 11 .............................. <(member 1).model(5)>
+  [280] pushsymb 32 ............................. <#shaderList>
+  [282] pushint8 6 .............................. <6>
+  [284] pusharglist 3 ........................... <(member 1).model(5), #shaderList, 6>
+  [286] objcall 4 ............................... <(member 1).model(5).shaderList[6]>
+  [288] pushsymb 33 ............................. <#textureList>
+  [290] pushint8 7 .............................. <7>
+  [292] pusharglist 3 ........................... <(member 1).model(5).shaderList[6], #textureList, 7>
+  [294] objcall 4 ............................... <(member 1).model(5).shaderList[6].textureList[7]>
+  [296] getlocal 0 .............................. <x>
+  [298] setobjprop 166 .......................... set the quality of (member 1).model(5).shaderList[6].textureList[7] to x
+  [300] ret
+end

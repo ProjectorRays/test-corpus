@@ -1,0 +1,41 @@
+on test122
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 18 .............................. <(member 1).node(5)>
+  [ 12] pusharglistnoret 1 ...................... <(member 1).node(5)>
+  [ 14] objcall 290 ............................. (member 1).node(5).getWorldTransform()
+  [ 17] pushint8 1 .............................. <1>
+  [ 19] pusharglist 1 ........................... <1>
+  [ 21] extcall 4 ............................... <member 1>
+  [ 23] pushint8 5 .............................. <5>
+  [ 25] pusharglist 2 ........................... <member 1, 5>
+  [ 27] objcall 18 .............................. <(member 1).node(5)>
+  [ 29] pusharglist 1 ........................... <(member 1).node(5)>
+  [ 31] objcall 290 ............................. <(member 1).node(5).getWorldTransform()>
+  [ 34] getobjprop 291 .......................... <the position of (member 1).node(5).getWorldTransform()>
+  [ 37] setlocal 0 .............................. set x to the position of (member 1).node(5).getWorldTransform()
+  [ 39] pushint8 1 .............................. <1>
+  [ 41] pusharglist 1 ........................... <1>
+  [ 43] extcall 4 ............................... <member 1>
+  [ 45] pushint8 5 .............................. <5>
+  [ 47] pusharglist 2 ........................... <member 1, 5>
+  [ 49] objcall 18 .............................. <(member 1).node(5)>
+  [ 51] pusharglist 1 ........................... <(member 1).node(5)>
+  [ 53] objcall 290 ............................. <(member 1).node(5).getWorldTransform()>
+  [ 56] getobjprop 73 ........................... <the rotation of (member 1).node(5).getWorldTransform()>
+  [ 58] setlocal 0 .............................. set x to the rotation of (member 1).node(5).getWorldTransform()
+  [ 60] pushint8 1 .............................. <1>
+  [ 62] pusharglist 1 ........................... <1>
+  [ 64] extcall 4 ............................... <member 1>
+  [ 66] pushint8 5 .............................. <5>
+  [ 68] pusharglist 2 ........................... <member 1, 5>
+  [ 70] objcall 18 .............................. <(member 1).node(5)>
+  [ 72] pusharglist 1 ........................... <(member 1).node(5)>
+  [ 74] objcall 290 ............................. <(member 1).node(5).getWorldTransform()>
+  [ 77] getobjprop 72 ........................... <the scale of (member 1).node(5).getWorldTransform()>
+  [ 79] setlocal 0 .............................. set x to the scale of (member 1).node(5).getWorldTransform()
+  [ 81] ret
+end

@@ -1,0 +1,49 @@
+on test45
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 7 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 2 ............................... <(member 1).camera(5)>
+  [ 12] getobjprop 110 .......................... <the orthoHeight of (member 1).camera(5)>
+  [ 14] setlocal 0 .............................. set x to the orthoHeight of (member 1).camera(5)
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] pusharglist 1 ........................... <1>
+  [ 20] extcall 7 ............................... <member 1>
+  [ 22] pushint8 5 .............................. <5>
+  [ 24] pusharglist 2 ........................... <member 1, 5>
+  [ 26] objcall 2 ............................... <(member 1).camera(5)>
+  [ 28] getlocal 0 .............................. <x>
+  [ 30] setobjprop 110 .......................... set the orthoHeight of (member 1).camera(5) to x
+  [ 32] pushint8 1 .............................. <1>
+  [ 34] pusharglist 1 ........................... <1>
+  [ 36] extcall 7 ............................... <member 1>
+  [ 38] pushsymb 2 .............................. <#camera>
+  [ 40] pushint8 5 .............................. <5>
+  [ 42] pusharglist 3 ........................... <member 1, #camera, 5>
+  [ 44] objcall 4 ............................... <(member 1).camera[5]>
+  [ 46] getobjprop 110 .......................... <the orthoHeight of (member 1).camera[5]>
+  [ 48] setlocal 0 .............................. set x to the orthoHeight of (member 1).camera[5]
+  [ 50] pushint8 1 .............................. <1>
+  [ 52] pusharglist 1 ........................... <1>
+  [ 54] extcall 7 ............................... <member 1>
+  [ 56] pushsymb 2 .............................. <#camera>
+  [ 58] pushint8 5 .............................. <5>
+  [ 60] pusharglist 3 ........................... <member 1, #camera, 5>
+  [ 62] objcall 4 ............................... <(member 1).camera[5]>
+  [ 64] getlocal 0 .............................. <x>
+  [ 66] setobjprop 110 .......................... set the orthoHeight of (member 1).camera[5] to x
+  [ 68] pushint8 1 .............................. <1>
+  [ 70] pusharglist 1 ........................... <1>
+  [ 72] extcall 1 ............................... <sprite(1)>
+  [ 74] getchainedprop 2 ........................ <the camera of sprite(1)>
+  [ 76] getobjprop 110 .......................... <the orthoHeight of the camera of sprite(1)>
+  [ 78] setlocal 0 .............................. set x to the orthoHeight of the camera of sprite(1)
+  [ 80] pushint8 1 .............................. <1>
+  [ 82] pusharglist 1 ........................... <1>
+  [ 84] extcall 1 ............................... <sprite(1)>
+  [ 86] getobjprop 2 ............................ <the camera of sprite(1)>
+  [ 88] getlocal 0 .............................. <x>
+  [ 90] setobjprop 110 .......................... set the orthoHeight of the camera of sprite(1) to x
+  [ 92] ret
+end

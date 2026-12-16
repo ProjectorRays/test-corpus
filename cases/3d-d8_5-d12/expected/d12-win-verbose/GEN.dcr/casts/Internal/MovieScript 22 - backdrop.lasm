@@ -1,0 +1,435 @@
+on test22
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 12 .............................. <sprite(1)>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <sprite(1), 5>
+  [ 10] objcall 13 .............................. <sprite(1).camera(5)>
+  [ 12] pushsymb 65 ............................. <#backdrop>
+  [ 14] pushint8 5 .............................. <5>
+  [ 16] pusharglist 3 ........................... <sprite(1).camera(5), #backdrop, 5>
+  [ 18] objcall 8 ............................... <sprite(1).camera(5).backdrop[5]>
+  [ 20] getobjprop 66 ........................... <the loc of sprite(1).camera(5).backdrop[5]>
+  [ 22] setlocal 0 .............................. set x to the loc of sprite(1).camera(5).backdrop[5]
+  [ 24] pushint8 1 .............................. <1>
+  [ 26] pushint8 5 .............................. <5>
+  [ 28] pusharglist 2 ........................... <1, 5>
+  [ 30] objcall 13 .............................. <1.camera(5)>
+  [ 32] pushsymb 65 ............................. <#backdrop>
+  [ 34] pushint8 5 .............................. <5>
+  [ 36] pusharglist 3 ........................... <1.camera(5), #backdrop, 5>
+  [ 38] objcall 67 .............................. <1.camera(5).backdrop[5]>
+  [ 40] getlocal 0 .............................. <x>
+  [ 42] pushint8 33 ............................. <33>
+  [ 44] set 6 ................................... set the loc of sprite 1.camera(5).backdrop[5] to x
+  [ 46] pushint8 1 .............................. <1>
+  [ 48] pusharglist 1 ........................... <1>
+  [ 50] extcall 12 .............................. <sprite(1)>
+  [ 52] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [ 54] pushsymb 65 ............................. <#backdrop>
+  [ 56] pushint8 5 .............................. <5>
+  [ 58] pusharglist 3 ........................... <the camera of sprite(1), #backdrop, 5>
+  [ 60] objcall 8 ............................... <(the camera of sprite(1)).backdrop[5]>
+  [ 62] getobjprop 66 ........................... <the loc of (the camera of sprite(1)).backdrop[5]>
+  [ 64] setlocal 0 .............................. set x to the loc of (the camera of sprite(1)).backdrop[5]
+  [ 66] pushint8 1 .............................. <1>
+  [ 68] getchainedprop 13 ....................... <the camera of 1>
+  [ 70] pushsymb 65 ............................. <#backdrop>
+  [ 72] pushint8 5 .............................. <5>
+  [ 74] pusharglist 3 ........................... <the camera of 1, #backdrop, 5>
+  [ 76] objcall 67 .............................. <(the camera of 1).backdrop[5]>
+  [ 78] getlocal 0 .............................. <x>
+  [ 80] pushint8 33 ............................. <33>
+  [ 82] set 6 ................................... set the loc of sprite (the camera of 1).backdrop[5] to x
+  [ 84] pushint8 1 .............................. <1>
+  [ 86] pusharglist 1 ........................... <1>
+  [ 88] extcall 4 ............................... <member 1>
+  [ 90] pushint8 5 .............................. <5>
+  [ 92] pusharglist 2 ........................... <member 1, 5>
+  [ 94] objcall 13 .............................. <(member 1).camera(5)>
+  [ 96] pushsymb 65 ............................. <#backdrop>
+  [ 98] pushint8 6 .............................. <6>
+  [100] pusharglist 3 ........................... <(member 1).camera(5), #backdrop, 6>
+  [102] objcall 8 ............................... <(member 1).camera(5).backdrop[6]>
+  [104] getobjprop 68 ........................... <the regPoint of (member 1).camera(5).backdrop[6]>
+  [106] setlocal 0 .............................. set x to the regPoint of (member 1).camera(5).backdrop[6]
+  [108] pushint8 1 .............................. <1>
+  [110] pusharglist 1 ........................... <1>
+  [112] extcall 4 ............................... <member 1>
+  [114] pushint8 5 .............................. <5>
+  [116] pusharglist 2 ........................... <member 1, 5>
+  [118] objcall 13 .............................. <(member 1).camera(5)>
+  [120] pushsymb 65 ............................. <#backdrop>
+  [122] pushint8 6 .............................. <6>
+  [124] pusharglist 3 ........................... <(member 1).camera(5), #backdrop, 6>
+  [126] objcall 8 ............................... <(member 1).camera(5).backdrop[6]>
+  [128] getlocal 0 .............................. <x>
+  [130] setobjprop 68 ........................... set the regPoint of (member 1).camera(5).backdrop[6] to x
+  [132] pushint8 1 .............................. <1>
+  [134] pusharglist 1 ........................... <1>
+  [136] extcall 12 .............................. <sprite(1)>
+  [138] pushint8 5 .............................. <5>
+  [140] pusharglist 2 ........................... <sprite(1), 5>
+  [142] objcall 13 .............................. <sprite(1).camera(5)>
+  [144] pushsymb 65 ............................. <#backdrop>
+  [146] pushint8 5 .............................. <5>
+  [148] pusharglist 3 ........................... <sprite(1).camera(5), #backdrop, 5>
+  [150] objcall 8 ............................... <sprite(1).camera(5).backdrop[5]>
+  [152] getobjprop 69 ........................... <the blend of sprite(1).camera(5).backdrop[5]>
+  [154] setlocal 0 .............................. set x to the blend of sprite(1).camera(5).backdrop[5]
+  [156] pushint8 1 .............................. <1>
+  [158] pushint8 5 .............................. <5>
+  [160] pusharglist 2 ........................... <1, 5>
+  [162] objcall 13 .............................. <1.camera(5)>
+  [164] pushsymb 65 ............................. <#backdrop>
+  [166] pushint8 5 .............................. <5>
+  [168] pusharglist 3 ........................... <1.camera(5), #backdrop, 5>
+  [170] objcall 67 .............................. <1.camera(5).backdrop[5]>
+  [172] getlocal 0 .............................. <x>
+  [174] pushint8 28 ............................. <28>
+  [176] set 6 ................................... set the blend of sprite 1.camera(5).backdrop[5] to x
+  [178] pushint8 1 .............................. <1>
+  [180] pusharglist 1 ........................... <1>
+  [182] extcall 12 .............................. <sprite(1)>
+  [184] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [186] pushsymb 65 ............................. <#backdrop>
+  [188] pushint8 5 .............................. <5>
+  [190] pusharglist 3 ........................... <the camera of sprite(1), #backdrop, 5>
+  [192] objcall 8 ............................... <(the camera of sprite(1)).backdrop[5]>
+  [194] getobjprop 69 ........................... <the blend of (the camera of sprite(1)).backdrop[5]>
+  [196] setlocal 0 .............................. set x to the blend of (the camera of sprite(1)).backdrop[5]
+  [198] pushint8 1 .............................. <1>
+  [200] getchainedprop 13 ....................... <the camera of 1>
+  [202] pushsymb 65 ............................. <#backdrop>
+  [204] pushint8 5 .............................. <5>
+  [206] pusharglist 3 ........................... <the camera of 1, #backdrop, 5>
+  [208] objcall 67 .............................. <(the camera of 1).backdrop[5]>
+  [210] getlocal 0 .............................. <x>
+  [212] pushint8 28 ............................. <28>
+  [214] set 6 ................................... set the blend of sprite (the camera of 1).backdrop[5] to x
+  [216] pushint8 1 .............................. <1>
+  [218] pusharglist 1 ........................... <1>
+  [220] extcall 4 ............................... <member 1>
+  [222] pushint8 5 .............................. <5>
+  [224] pusharglist 2 ........................... <member 1, 5>
+  [226] objcall 13 .............................. <(member 1).camera(5)>
+  [228] pushsymb 65 ............................. <#backdrop>
+  [230] pushint8 6 .............................. <6>
+  [232] pusharglist 3 ........................... <(member 1).camera(5), #backdrop, 6>
+  [234] objcall 8 ............................... <(member 1).camera(5).backdrop[6]>
+  [236] getobjprop 69 ........................... <the blend of (member 1).camera(5).backdrop[6]>
+  [238] setlocal 0 .............................. set x to the blend of (member 1).camera(5).backdrop[6]
+  [240] pushint8 1 .............................. <1>
+  [242] pusharglist 1 ........................... <1>
+  [244] extcall 4 ............................... <member 1>
+  [246] pushint8 5 .............................. <5>
+  [248] pusharglist 2 ........................... <member 1, 5>
+  [250] objcall 13 .............................. <(member 1).camera(5)>
+  [252] pushsymb 65 ............................. <#backdrop>
+  [254] pushint8 6 .............................. <6>
+  [256] pusharglist 3 ........................... <(member 1).camera(5), #backdrop, 6>
+  [258] objcall 8 ............................... <(member 1).camera(5).backdrop[6]>
+  [260] getlocal 0 .............................. <x>
+  [262] setobjprop 69 ........................... set the blend of (member 1).camera(5).backdrop[6] to x
+  [264] pushint8 1 .............................. <1>
+  [266] pusharglist 1 ........................... <1>
+  [268] extcall 12 .............................. <sprite(1)>
+  [270] pushint8 5 .............................. <5>
+  [272] pusharglist 2 ........................... <sprite(1), 5>
+  [274] objcall 13 .............................. <sprite(1).camera(5)>
+  [276] pushsymb 65 ............................. <#backdrop>
+  [278] pusharglist 2 ........................... <sprite(1).camera(5), #backdrop>
+  [280] objcall 70 .............................. <the count of the backdrop of sprite(1).camera(5)>
+  [282] setlocal 0 .............................. set x to the count of the backdrop of sprite(1).camera(5)
+  [284] pushint8 1 .............................. <1>
+  [286] pusharglist 1 ........................... <1>
+  [288] extcall 12 .............................. <sprite(1)>
+  [290] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [292] pushsymb 65 ............................. <#backdrop>
+  [294] pusharglist 2 ........................... <the camera of sprite(1), #backdrop>
+  [296] objcall 70 .............................. <the count of the backdrop of the camera of sprite(1)>
+  [298] setlocal 0 .............................. set x to the count of the backdrop of the camera of sprite(1)
+  [300] pushint8 1 .............................. <1>
+  [302] pusharglist 1 ........................... <1>
+  [304] extcall 4 ............................... <member 1>
+  [306] pushint8 5 .............................. <5>
+  [308] pusharglist 2 ........................... <member 1, 5>
+  [310] objcall 13 .............................. <(member 1).camera(5)>
+  [312] pushsymb 65 ............................. <#backdrop>
+  [314] pusharglist 2 ........................... <(member 1).camera(5), #backdrop>
+  [316] objcall 70 .............................. <the count of the backdrop of (member 1).camera(5)>
+  [318] setlocal 0 .............................. set x to the count of the backdrop of (member 1).camera(5)
+  [320] pushint8 1 .............................. <1>
+  [322] pusharglist 1 ........................... <1>
+  [324] extcall 4 ............................... <member 1>
+  [326] pushint8 5 .............................. <5>
+  [328] pusharglist 2 ........................... <member 1, 5>
+  [330] objcall 13 .............................. <(member 1).camera(5)>
+  [332] pushsymb 65 ............................. <#backdrop>
+  [334] pushint8 6 .............................. <6>
+  [336] pusharglist 3 ........................... <(member 1).camera(5), #backdrop, 6>
+  [338] objcall 8 ............................... <(member 1).camera(5).backdrop[6]>
+  [340] getobjprop 66 ........................... <the loc of (member 1).camera(5).backdrop[6]>
+  [342] setlocal 0 .............................. set x to the loc of (member 1).camera(5).backdrop[6]
+  [344] pushint8 1 .............................. <1>
+  [346] pusharglist 1 ........................... <1>
+  [348] extcall 4 ............................... <member 1>
+  [350] pushint8 5 .............................. <5>
+  [352] pusharglist 2 ........................... <member 1, 5>
+  [354] objcall 13 .............................. <(member 1).camera(5)>
+  [356] pushsymb 65 ............................. <#backdrop>
+  [358] pushint8 6 .............................. <6>
+  [360] pusharglist 3 ........................... <(member 1).camera(5), #backdrop, 6>
+  [362] objcall 8 ............................... <(member 1).camera(5).backdrop[6]>
+  [364] getlocal 0 .............................. <x>
+  [366] setobjprop 66 ........................... set the loc of (member 1).camera(5).backdrop[6] to x
+  [368] pushint8 1 .............................. <1>
+  [370] pusharglist 1 ........................... <1>
+  [372] extcall 12 .............................. <sprite(1)>
+  [374] pushint8 5 .............................. <5>
+  [376] pusharglist 2 ........................... <sprite(1), 5>
+  [378] objcall 13 .............................. <sprite(1).camera(5)>
+  [380] pushsymb 65 ............................. <#backdrop>
+  [382] pushint8 5 .............................. <5>
+  [384] pusharglist 3 ........................... <sprite(1).camera(5), #backdrop, 5>
+  [386] objcall 8 ............................... <sprite(1).camera(5).backdrop[5]>
+  [388] getobjprop 71 ........................... <the source of sprite(1).camera(5).backdrop[5]>
+  [390] setlocal 0 .............................. set x to the source of sprite(1).camera(5).backdrop[5]
+  [392] pushint8 1 .............................. <1>
+  [394] pusharglist 1 ........................... <1>
+  [396] extcall 12 .............................. <sprite(1)>
+  [398] pushint8 5 .............................. <5>
+  [400] pusharglist 2 ........................... <sprite(1), 5>
+  [402] objcall 13 .............................. <sprite(1).camera(5)>
+  [404] pushsymb 65 ............................. <#backdrop>
+  [406] pushint8 5 .............................. <5>
+  [408] pusharglist 3 ........................... <sprite(1).camera(5), #backdrop, 5>
+  [410] objcall 67 .............................. <sprite(1).camera(5).backdrop[5]>
+  [412] getlocal 0 .............................. <x>
+  [414] setobjprop 71 ........................... set the source of sprite(1).camera(5).backdrop[5] to x
+  [416] pushint8 1 .............................. <1>
+  [418] pusharglist 1 ........................... <1>
+  [420] extcall 12 .............................. <sprite(1)>
+  [422] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [424] pushsymb 65 ............................. <#backdrop>
+  [426] pushint8 5 .............................. <5>
+  [428] pusharglist 3 ........................... <the camera of sprite(1), #backdrop, 5>
+  [430] objcall 8 ............................... <(the camera of sprite(1)).backdrop[5]>
+  [432] getobjprop 71 ........................... <the source of (the camera of sprite(1)).backdrop[5]>
+  [434] setlocal 0 .............................. set x to the source of (the camera of sprite(1)).backdrop[5]
+  [436] pushint8 1 .............................. <1>
+  [438] pusharglist 1 ........................... <1>
+  [440] extcall 12 .............................. <sprite(1)>
+  [442] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [444] pushsymb 65 ............................. <#backdrop>
+  [446] pushint8 5 .............................. <5>
+  [448] pusharglist 3 ........................... <the camera of sprite(1), #backdrop, 5>
+  [450] objcall 67 .............................. <(the camera of sprite(1)).backdrop[5]>
+  [452] getlocal 0 .............................. <x>
+  [454] setobjprop 71 ........................... set the source of (the camera of sprite(1)).backdrop[5] to x
+  [456] pushint8 1 .............................. <1>
+  [458] pusharglist 1 ........................... <1>
+  [460] extcall 4 ............................... <member 1>
+  [462] pushint8 5 .............................. <5>
+  [464] pusharglist 2 ........................... <member 1, 5>
+  [466] objcall 13 .............................. <(member 1).camera(5)>
+  [468] pushsymb 65 ............................. <#backdrop>
+  [470] pushint8 6 .............................. <6>
+  [472] pusharglist 3 ........................... <(member 1).camera(5), #backdrop, 6>
+  [474] objcall 8 ............................... <(member 1).camera(5).backdrop[6]>
+  [476] getobjprop 71 ........................... <the source of (member 1).camera(5).backdrop[6]>
+  [478] setlocal 0 .............................. set x to the source of (member 1).camera(5).backdrop[6]
+  [480] pushint8 1 .............................. <1>
+  [482] pusharglist 1 ........................... <1>
+  [484] extcall 4 ............................... <member 1>
+  [486] pushint8 5 .............................. <5>
+  [488] pusharglist 2 ........................... <member 1, 5>
+  [490] objcall 13 .............................. <(member 1).camera(5)>
+  [492] pushsymb 65 ............................. <#backdrop>
+  [494] pushint8 6 .............................. <6>
+  [496] pusharglist 3 ........................... <(member 1).camera(5), #backdrop, 6>
+  [498] objcall 8 ............................... <(member 1).camera(5).backdrop[6]>
+  [500] getlocal 0 .............................. <x>
+  [502] setobjprop 71 ........................... set the source of (member 1).camera(5).backdrop[6] to x
+  [504] pushint8 1 .............................. <1>
+  [506] pusharglist 1 ........................... <1>
+  [508] extcall 12 .............................. <sprite(1)>
+  [510] pushint8 5 .............................. <5>
+  [512] pusharglist 2 ........................... <sprite(1), 5>
+  [514] objcall 13 .............................. <sprite(1).camera(5)>
+  [516] pushsymb 65 ............................. <#backdrop>
+  [518] pushint8 5 .............................. <5>
+  [520] pusharglist 3 ........................... <sprite(1).camera(5), #backdrop, 5>
+  [522] objcall 8 ............................... <sprite(1).camera(5).backdrop[5]>
+  [524] getobjprop 72 ........................... <the scale of sprite(1).camera(5).backdrop[5]>
+  [526] setlocal 0 .............................. set x to the scale of sprite(1).camera(5).backdrop[5]
+  [528] pushint8 1 .............................. <1>
+  [530] pusharglist 1 ........................... <1>
+  [532] extcall 12 .............................. <sprite(1)>
+  [534] pushint8 5 .............................. <5>
+  [536] pusharglist 2 ........................... <sprite(1), 5>
+  [538] objcall 13 .............................. <sprite(1).camera(5)>
+  [540] pushsymb 65 ............................. <#backdrop>
+  [542] pushint8 5 .............................. <5>
+  [544] pusharglist 3 ........................... <sprite(1).camera(5), #backdrop, 5>
+  [546] objcall 67 .............................. <sprite(1).camera(5).backdrop[5]>
+  [548] getlocal 0 .............................. <x>
+  [550] setobjprop 72 ........................... set the scale of sprite(1).camera(5).backdrop[5] to x
+  [552] pushint8 1 .............................. <1>
+  [554] pusharglist 1 ........................... <1>
+  [556] extcall 12 .............................. <sprite(1)>
+  [558] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [560] pushsymb 65 ............................. <#backdrop>
+  [562] pushint8 5 .............................. <5>
+  [564] pusharglist 3 ........................... <the camera of sprite(1), #backdrop, 5>
+  [566] objcall 8 ............................... <(the camera of sprite(1)).backdrop[5]>
+  [568] getobjprop 72 ........................... <the scale of (the camera of sprite(1)).backdrop[5]>
+  [570] setlocal 0 .............................. set x to the scale of (the camera of sprite(1)).backdrop[5]
+  [572] pushint8 1 .............................. <1>
+  [574] pusharglist 1 ........................... <1>
+  [576] extcall 12 .............................. <sprite(1)>
+  [578] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [580] pushsymb 65 ............................. <#backdrop>
+  [582] pushint8 5 .............................. <5>
+  [584] pusharglist 3 ........................... <the camera of sprite(1), #backdrop, 5>
+  [586] objcall 67 .............................. <(the camera of sprite(1)).backdrop[5]>
+  [588] getlocal 0 .............................. <x>
+  [590] setobjprop 72 ........................... set the scale of (the camera of sprite(1)).backdrop[5] to x
+  [592] pushint8 1 .............................. <1>
+  [594] pusharglist 1 ........................... <1>
+  [596] extcall 4 ............................... <member 1>
+  [598] pushint8 5 .............................. <5>
+  [600] pusharglist 2 ........................... <member 1, 5>
+  [602] objcall 13 .............................. <(member 1).camera(5)>
+  [604] pushsymb 65 ............................. <#backdrop>
+  [606] pushint8 6 .............................. <6>
+  [608] pusharglist 3 ........................... <(member 1).camera(5), #backdrop, 6>
+  [610] objcall 8 ............................... <(member 1).camera(5).backdrop[6]>
+  [612] getobjprop 72 ........................... <the scale of (member 1).camera(5).backdrop[6]>
+  [614] setlocal 0 .............................. set x to the scale of (member 1).camera(5).backdrop[6]
+  [616] pushint8 1 .............................. <1>
+  [618] pusharglist 1 ........................... <1>
+  [620] extcall 4 ............................... <member 1>
+  [622] pushint8 5 .............................. <5>
+  [624] pusharglist 2 ........................... <member 1, 5>
+  [626] objcall 13 .............................. <(member 1).camera(5)>
+  [628] pushsymb 65 ............................. <#backdrop>
+  [630] pushint8 6 .............................. <6>
+  [632] pusharglist 3 ........................... <(member 1).camera(5), #backdrop, 6>
+  [634] objcall 8 ............................... <(member 1).camera(5).backdrop[6]>
+  [636] getlocal 0 .............................. <x>
+  [638] setobjprop 72 ........................... set the scale of (member 1).camera(5).backdrop[6] to x
+  [640] pushint8 1 .............................. <1>
+  [642] pusharglist 1 ........................... <1>
+  [644] extcall 12 .............................. <sprite(1)>
+  [646] pushint8 5 .............................. <5>
+  [648] pusharglist 2 ........................... <sprite(1), 5>
+  [650] objcall 13 .............................. <sprite(1).camera(5)>
+  [652] pushsymb 65 ............................. <#backdrop>
+  [654] pushint8 5 .............................. <5>
+  [656] pusharglist 3 ........................... <sprite(1).camera(5), #backdrop, 5>
+  [658] objcall 8 ............................... <sprite(1).camera(5).backdrop[5]>
+  [660] getobjprop 73 ........................... <the rotation of sprite(1).camera(5).backdrop[5]>
+  [662] setlocal 0 .............................. set x to the rotation of sprite(1).camera(5).backdrop[5]
+  [664] pushint8 1 .............................. <1>
+  [666] pusharglist 1 ........................... <1>
+  [668] extcall 12 .............................. <sprite(1)>
+  [670] pushint8 5 .............................. <5>
+  [672] pusharglist 2 ........................... <sprite(1), 5>
+  [674] objcall 13 .............................. <sprite(1).camera(5)>
+  [676] pushsymb 65 ............................. <#backdrop>
+  [678] pushint8 5 .............................. <5>
+  [680] pusharglist 3 ........................... <sprite(1).camera(5), #backdrop, 5>
+  [682] objcall 67 .............................. <sprite(1).camera(5).backdrop[5]>
+  [684] getlocal 0 .............................. <x>
+  [686] setobjprop 73 ........................... set the rotation of sprite(1).camera(5).backdrop[5] to x
+  [688] pushint8 1 .............................. <1>
+  [690] pusharglist 1 ........................... <1>
+  [692] extcall 12 .............................. <sprite(1)>
+  [694] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [696] pushsymb 65 ............................. <#backdrop>
+  [698] pushint8 5 .............................. <5>
+  [700] pusharglist 3 ........................... <the camera of sprite(1), #backdrop, 5>
+  [702] objcall 8 ............................... <(the camera of sprite(1)).backdrop[5]>
+  [704] getobjprop 73 ........................... <the rotation of (the camera of sprite(1)).backdrop[5]>
+  [706] setlocal 0 .............................. set x to the rotation of (the camera of sprite(1)).backdrop[5]
+  [708] pushint8 1 .............................. <1>
+  [710] pusharglist 1 ........................... <1>
+  [712] extcall 12 .............................. <sprite(1)>
+  [714] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [716] pushsymb 65 ............................. <#backdrop>
+  [718] pushint8 5 .............................. <5>
+  [720] pusharglist 3 ........................... <the camera of sprite(1), #backdrop, 5>
+  [722] objcall 67 .............................. <(the camera of sprite(1)).backdrop[5]>
+  [724] getlocal 0 .............................. <x>
+  [726] setobjprop 73 ........................... set the rotation of (the camera of sprite(1)).backdrop[5] to x
+  [728] pushint8 1 .............................. <1>
+  [730] pusharglist 1 ........................... <1>
+  [732] extcall 4 ............................... <member 1>
+  [734] pushint8 5 .............................. <5>
+  [736] pusharglist 2 ........................... <member 1, 5>
+  [738] objcall 13 .............................. <(member 1).camera(5)>
+  [740] pushsymb 65 ............................. <#backdrop>
+  [742] pushint8 6 .............................. <6>
+  [744] pusharglist 3 ........................... <(member 1).camera(5), #backdrop, 6>
+  [746] objcall 8 ............................... <(member 1).camera(5).backdrop[6]>
+  [748] getobjprop 73 ........................... <the rotation of (member 1).camera(5).backdrop[6]>
+  [750] setlocal 0 .............................. set x to the rotation of (member 1).camera(5).backdrop[6]
+  [752] pushint8 1 .............................. <1>
+  [754] pusharglist 1 ........................... <1>
+  [756] extcall 4 ............................... <member 1>
+  [758] pushint8 5 .............................. <5>
+  [760] pusharglist 2 ........................... <member 1, 5>
+  [762] objcall 13 .............................. <(member 1).camera(5)>
+  [764] pushsymb 65 ............................. <#backdrop>
+  [766] pushint8 6 .............................. <6>
+  [768] pusharglist 3 ........................... <(member 1).camera(5), #backdrop, 6>
+  [770] objcall 8 ............................... <(member 1).camera(5).backdrop[6]>
+  [772] getlocal 0 .............................. <x>
+  [774] setobjprop 73 ........................... set the rotation of (member 1).camera(5).backdrop[6] to x
+  [776] pushint8 1 .............................. <1>
+  [778] pusharglist 1 ........................... <1>
+  [780] extcall 12 .............................. <sprite(1)>
+  [782] pushint8 5 .............................. <5>
+  [784] pusharglist 2 ........................... <sprite(1), 5>
+  [786] objcall 13 .............................. <sprite(1).camera(5)>
+  [788] pushsymb 65 ............................. <#backdrop>
+  [790] pushint8 5 .............................. <5>
+  [792] pusharglist 3 ........................... <sprite(1).camera(5), #backdrop, 5>
+  [794] objcall 8 ............................... <sprite(1).camera(5).backdrop[5]>
+  [796] getobjprop 68 ........................... <the regPoint of sprite(1).camera(5).backdrop[5]>
+  [798] setlocal 0 .............................. set x to the regPoint of sprite(1).camera(5).backdrop[5]
+  [800] pushint8 1 .............................. <1>
+  [802] pusharglist 1 ........................... <1>
+  [804] extcall 12 .............................. <sprite(1)>
+  [806] pushint8 5 .............................. <5>
+  [808] pusharglist 2 ........................... <sprite(1), 5>
+  [810] objcall 13 .............................. <sprite(1).camera(5)>
+  [812] pushsymb 65 ............................. <#backdrop>
+  [814] pushint8 5 .............................. <5>
+  [816] pusharglist 3 ........................... <sprite(1).camera(5), #backdrop, 5>
+  [818] objcall 67 .............................. <sprite(1).camera(5).backdrop[5]>
+  [820] getlocal 0 .............................. <x>
+  [822] setobjprop 68 ........................... set the regPoint of sprite(1).camera(5).backdrop[5] to x
+  [824] pushint8 1 .............................. <1>
+  [826] pusharglist 1 ........................... <1>
+  [828] extcall 12 .............................. <sprite(1)>
+  [830] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [832] pushsymb 65 ............................. <#backdrop>
+  [834] pushint8 5 .............................. <5>
+  [836] pusharglist 3 ........................... <the camera of sprite(1), #backdrop, 5>
+  [838] objcall 8 ............................... <(the camera of sprite(1)).backdrop[5]>
+  [840] getobjprop 68 ........................... <the regPoint of (the camera of sprite(1)).backdrop[5]>
+  [842] setlocal 0 .............................. set x to the regPoint of (the camera of sprite(1)).backdrop[5]
+  [844] pushint8 1 .............................. <1>
+  [846] pusharglist 1 ........................... <1>
+  [848] extcall 12 .............................. <sprite(1)>
+  [850] getchainedprop 13 ....................... <the camera of sprite(1)>
+  [852] pushsymb 65 ............................. <#backdrop>
+  [854] pushint8 5 .............................. <5>
+  [856] pusharglist 3 ........................... <the camera of sprite(1), #backdrop, 5>
+  [858] objcall 67 .............................. <(the camera of sprite(1)).backdrop[5]>
+  [860] getlocal 0 .............................. <x>
+  [862] setobjprop 68 ........................... set the regPoint of (the camera of sprite(1)).backdrop[5] to x
+  [864] ret
+end

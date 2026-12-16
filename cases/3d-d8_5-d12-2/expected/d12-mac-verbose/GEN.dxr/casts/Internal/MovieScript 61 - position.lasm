@@ -1,0 +1,47 @@
+on test61
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 7 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 141 ............................. <(member 1).node(5)>
+  [ 12] getchainedprop 142 ...................... <the transform of (member 1).node(5)>
+  [ 14] getobjprop 143 .......................... <the position of the transform of (member 1).node(5)>
+  [ 16] setlocal 0 .............................. set x to the position of the transform of (member 1).node(5)
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pusharglist 1 ........................... <1>
+  [ 22] extcall 7 ............................... <member 1>
+  [ 24] pushint8 5 .............................. <5>
+  [ 26] pusharglist 2 ........................... <member 1, 5>
+  [ 28] objcall 141 ............................. <(member 1).node(5)>
+  [ 30] getchainedprop 142 ...................... <the transform of (member 1).node(5)>
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] setobjprop 143 .......................... set the position of the transform of (member 1).node(5) to x
+  [ 36] pushint8 1 .............................. <1>
+  [ 38] pusharglist 1 ........................... <1>
+  [ 40] extcall 7 ............................... <member 1>
+  [ 42] pushint8 5 .............................. <5>
+  [ 44] pusharglist 2 ........................... <member 1, 5>
+  [ 46] objcall 141 ............................. <(member 1).node(5)>
+  [ 48] pusharglist 1 ........................... <(member 1).node(5)>
+  [ 50] objcall 144 ............................. <(member 1).node(5).getWorldTransform()>
+  [ 52] getobjprop 143 .......................... <the position of (member 1).node(5).getWorldTransform()>
+  [ 54] setlocal 0 .............................. set x to the position of (member 1).node(5).getWorldTransform()
+  [ 56] pushint8 1 .............................. <1>
+  [ 58] pusharglist 1 ........................... <1>
+  [ 60] extcall 7 ............................... <member 1>
+  [ 62] pushint8 5 .............................. <5>
+  [ 64] pusharglist 2 ........................... <member 1, 5>
+  [ 66] objcall 141 ............................. <(member 1).node(5)>
+  [ 68] pusharglist 1 ........................... <(member 1).node(5)>
+  [ 70] objcall 144 ............................. <(member 1).node(5).getWorldTransform()>
+  [ 72] getlocal 0 .............................. <x>
+  [ 74] setobjprop 143 .......................... set the position of (member 1).node(5).getWorldTransform() to x
+  [ 76] getlocal 0 .............................. <x>
+  [ 78] getobjprop 143 .......................... <the position of x>
+  [ 80] setlocal 0 .............................. set x to the position of x
+  [ 82] getlocal 0 .............................. <x>
+  [ 84] getlocal 0 .............................. <x>
+  [ 86] setobjprop 143 .......................... set the position of x to x
+  [ 88] ret
+end

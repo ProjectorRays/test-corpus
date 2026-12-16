@@ -1,0 +1,7 @@
+on test119
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 156 ............................. <getRendererServices()>
+  [  4] pusharglistnoret 1 ...................... <getRendererServices()>
+  [  6] objcall 285 ............................. getRendererServices().getHardwareInfo()
+  [  9] ret
+end

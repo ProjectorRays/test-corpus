@@ -1,0 +1,39 @@
+on test68
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 4 ............................... <member 1>
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 2 ........................... <member 1, 5>
+  [ 10] objcall 5 ............................... <(member 1).model(5)>
+  [ 12] getchainedprop 114 ...................... <the inker of (member 1).model(5)>
+  [ 14] getobjprop 175 .......................... <the creaseAngle of the inker of (member 1).model(5)>
+  [ 16] setlocal 0 .............................. set x to the creaseAngle of the inker of (member 1).model(5)
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pusharglist 1 ........................... <1>
+  [ 22] extcall 4 ............................... <member 1>
+  [ 24] pushint8 5 .............................. <5>
+  [ 26] pusharglist 2 ........................... <member 1, 5>
+  [ 28] objcall 5 ............................... <(member 1).model(5)>
+  [ 30] getchainedprop 114 ...................... <the inker of (member 1).model(5)>
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] setobjprop 175 .......................... set the creaseAngle of the inker of (member 1).model(5) to x
+  [ 36] pushint8 1 .............................. <1>
+  [ 38] pusharglist 1 ........................... <1>
+  [ 40] extcall 4 ............................... <member 1>
+  [ 42] pushint8 5 .............................. <5>
+  [ 44] pusharglist 2 ........................... <member 1, 5>
+  [ 46] objcall 5 ............................... <(member 1).model(5)>
+  [ 48] getchainedprop 116 ...................... <the toon of (member 1).model(5)>
+  [ 50] getobjprop 175 .......................... <the creaseAngle of the toon of (member 1).model(5)>
+  [ 52] setlocal 0 .............................. set x to the creaseAngle of the toon of (member 1).model(5)
+  [ 54] pushint8 1 .............................. <1>
+  [ 56] pusharglist 1 ........................... <1>
+  [ 58] extcall 4 ............................... <member 1>
+  [ 60] pushint8 5 .............................. <5>
+  [ 62] pusharglist 2 ........................... <member 1, 5>
+  [ 64] objcall 5 ............................... <(member 1).model(5)>
+  [ 66] getchainedprop 116 ...................... <the toon of (member 1).model(5)>
+  [ 68] getlocal 0 .............................. <x>
+  [ 70] setobjprop 175 .......................... set the creaseAngle of the toon of (member 1).model(5) to x
+  [ 72] ret
+end
