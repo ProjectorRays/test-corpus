@@ -1,0 +1,8 @@
+on test32
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 2 ............................... <member "abc">
+  [  6] pusharglistnoret 1 ...................... <member "abc">
+  [  8] extcall 71 .............................. pause(member "abc")
+  [ 11] ret
+end

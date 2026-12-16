@@ -1,0 +1,50 @@
+on test43
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 13 .............................. <sound(1)>
+  [  6] pusharglistnoret 1 ...................... <sound(1)>
+  [  8] objcall 94 .............................. sound(1).play()
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglist 1 ........................... <1>
+  [ 14] extcall 13 .............................. <sound(1)>
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] pusharglist 1 ........................... <1>
+  [ 20] extcall 6 ............................... <member 1>
+  [ 22] pusharglistnoret 2 ...................... <sound(1), member 1>
+  [ 24] objcall 94 .............................. sound(1).play(member 1)
+  [ 26] pushint8 1 .............................. <1>
+  [ 28] pusharglist 1 ........................... <1>
+  [ 30] extcall 13 .............................. <sound(1)>
+  [ 32] pushsymb 6 .............................. <#member>
+  [ 34] pushint8 1 .............................. <1>
+  [ 36] pusharglist 1 ........................... <1>
+  [ 38] extcall 6 ............................... <member 1>
+  [ 40] pushsymb 95 ............................. <#startTime>
+  [ 42] pushint8 5 .............................. <5>
+  [ 44] pushsymb 96 ............................. <#endTime>
+  [ 46] pushint8 5 .............................. <5>
+  [ 48] pushsymb 97 ............................. <#loopCount>
+  [ 50] pushint8 6 .............................. <6>
+  [ 52] pushsymb 98 ............................. <#loopStartTime>
+  [ 54] pushint8 5 .............................. <5>
+  [ 56] pushsymb 99 ............................. <#loopEndTime>
+  [ 58] pushint8 5 .............................. <5>
+  [ 60] pushsymb 100 ............................ <#preloadTime>
+  [ 62] pushint8 5 .............................. <5>
+  [ 64] pusharglist 14 .......................... <[#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5]>
+  [ 66] pushproplist ............................ <[#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5]>
+  [ 67] pusharglistnoret 2 ...................... <sound(1), [#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5]>
+  [ 69] objcall 94 .............................. sound(1).play([#member: member 1, #startTime: 5, #endTime: 5, #loopCount: 6, #loopStartTime: 5, #loopEndTime: 5, #preloadTime: 5])
+  [ 71] pushint8 1 .............................. <1>
+  [ 73] pusharglist 1 ........................... <1>
+  [ 75] extcall 13 .............................. <sound(1)>
+  [ 77] pushsymb 6 .............................. <#member>
+  [ 79] pushint8 1 .............................. <1>
+  [ 81] pusharglist 1 ........................... <1>
+  [ 83] extcall 6 ............................... <member 1>
+  [ 85] pusharglist 2 ........................... <[#member: member 1]>
+  [ 87] pushproplist ............................ <[#member: member 1]>
+  [ 88] pusharglistnoret 2 ...................... <sound(1), [#member: member 1]>
+  [ 90] objcall 94 .............................. sound(1).play([#member: member 1])
+  [ 92] ret
+end

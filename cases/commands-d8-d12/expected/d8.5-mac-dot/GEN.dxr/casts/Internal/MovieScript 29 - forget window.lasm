@@ -1,0 +1,8 @@
+on test29
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 18 .............................. <window("abc")>
+  [  6] pusharglistnoret 1 ...................... <window("abc")>
+  [  8] objcall 65 .............................. window("abc").forget()
+  [ 10] ret
+end

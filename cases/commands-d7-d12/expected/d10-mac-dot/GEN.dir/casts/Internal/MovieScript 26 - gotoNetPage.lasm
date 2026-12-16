@@ -1,0 +1,10 @@
+on test26
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pushcons 0 .............................. <"abc">
+  [  4] pusharglistnoret 2 ...................... <"abc", "abc">
+  [  6] extcall 59 .............................. gotoNetPage("abc", "abc")
+  [  8] pushcons 0 .............................. <"abc">
+  [ 10] pusharglistnoret 1 ...................... <"abc">
+  [ 12] extcall 59 .............................. gotoNetPage("abc")
+  [ 14] ret
+end

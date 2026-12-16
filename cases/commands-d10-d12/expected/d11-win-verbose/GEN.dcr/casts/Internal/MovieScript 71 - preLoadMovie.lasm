@@ -1,0 +1,7 @@
+on test71
+  [  0] gettoplevelprop 18 ...................... <_movie>
+  [  2] pushcons 0 .............................. <"abc">
+  [  4] pusharglistnoret 2 ...................... <_movie, "abc">
+  [  6] objcall 149 ............................. _movie.preloadMovie("abc")
+  [  8] ret
+end

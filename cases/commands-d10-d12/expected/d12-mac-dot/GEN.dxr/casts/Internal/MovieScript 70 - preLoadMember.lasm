@@ -1,0 +1,17 @@
+on test70
+  [  0] gettoplevelprop 18 ...................... <_movie>
+  [  2] pushint8 1 .............................. <1>
+  [  4] pusharglist 1 ........................... <1>
+  [  6] extcall 7 ............................... <member(1)>
+  [  8] pusharglistnoret 2 ...................... <_movie, member(1)>
+  [ 10] objcall 147 ............................. _movie.preloadMember(member(1))
+  [ 12] gettoplevelprop 18 ...................... <_movie>
+  [ 14] pusharglistnoret 1 ...................... <_movie>
+  [ 16] objcall 147 ............................. _movie.preloadMember()
+  [ 18] gettoplevelprop 18 ...................... <_movie>
+  [ 20] pushint8 5 .............................. <5>
+  [ 22] pushint8 6 .............................. <6>
+  [ 24] pusharglistnoret 3 ...................... <_movie, 5, 6>
+  [ 26] objcall 147 ............................. _movie.preloadMember(5, 6)
+  [ 28] ret
+end

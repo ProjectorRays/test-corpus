@@ -1,0 +1,8 @@
+on test58
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglistnoret 1 ...................... <"abc">
+  [  4] extcall 101 ............................. saveMovie("abc")
+  [  6] pusharglistnoret 0 ...................... <>
+  [  8] extcall 101 ............................. saveMovie()
+  [ 10] ret
+end

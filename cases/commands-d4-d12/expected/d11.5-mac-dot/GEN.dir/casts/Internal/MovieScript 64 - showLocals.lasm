@@ -1,0 +1,5 @@
+on test64
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 113 ............................. showLocals()
+  [  4] ret
+end

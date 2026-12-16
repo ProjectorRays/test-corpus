@@ -1,0 +1,17 @@
+on test21
+  [  0] getglobal 6 ............................. <gMU>
+  [  2] pushcons 0 .............................. <"abc">
+  [  4] pusharglistnoret 2 ...................... <gMU, "abc">
+  [  6] extcall 49 .............................. GetNetOutgoingBytes(gMU, "abc")
+  [  9] getglobal 6 ............................. <gMU>
+  [ 11] pusharglistnoret 1 ...................... <gMU>
+  [ 13] extcall 49 .............................. GetNetOutgoingBytes(gMU)
+  [ 16] getglobal 6 ............................. <gMU>
+  [ 18] pushcons 8 .............................. <"abc">
+  [ 20] pusharglistnoret 2 ...................... <gMU, "abc">
+  [ 22] objcall 49 .............................. gMU.GetNetOutgoingBytes("abc")
+  [ 25] getglobal 6 ............................. <gMU>
+  [ 27] pusharglistnoret 1 ...................... <gMU>
+  [ 29] objcall 49 .............................. gMU.GetNetOutgoingBytes()
+  [ 32] ret
+end

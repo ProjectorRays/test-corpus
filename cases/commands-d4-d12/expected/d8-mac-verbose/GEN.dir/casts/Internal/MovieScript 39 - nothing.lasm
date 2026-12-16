@@ -1,0 +1,5 @@
+on test39
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 64 .............................. nothing()
+  [  5] ret
+end

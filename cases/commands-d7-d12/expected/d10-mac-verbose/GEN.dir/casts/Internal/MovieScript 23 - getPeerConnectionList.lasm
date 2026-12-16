@@ -1,0 +1,9 @@
+on test23
+  [  0] getglobal 6 ............................. <gMU>
+  [  2] pusharglistnoret 1 ...................... <gMU>
+  [  4] extcall 53 .............................. getPeerConnectionList(gMU)
+  [  6] getglobal 6 ............................. <gMU>
+  [  8] getobjprop 53 ........................... <the getPeerConnectionList of gMU>
+  [ 10] setlocal 0 .............................. set x to the getPeerConnectionList of gMU
+  [ 12] ret
+end

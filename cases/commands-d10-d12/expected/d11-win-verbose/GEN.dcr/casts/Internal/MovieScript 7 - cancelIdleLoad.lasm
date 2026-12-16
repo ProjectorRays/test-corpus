@@ -1,0 +1,7 @@
+on test7
+  [  0] gettoplevelprop 18 ...................... <_movie>
+  [  2] pushint8 5 .............................. <5>
+  [  4] pusharglistnoret 2 ...................... <_movie, 5>
+  [  6] objcall 19 .............................. _movie.cancelIdleLoad(5)
+  [  8] ret
+end

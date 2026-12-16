@@ -1,0 +1,5 @@
+on test7
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 14 .............................. duplicateFrame()
+  [  4] ret
+end

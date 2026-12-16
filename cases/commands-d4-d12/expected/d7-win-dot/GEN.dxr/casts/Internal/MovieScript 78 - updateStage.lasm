@@ -1,0 +1,5 @@
+on test78
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 141 ............................. updateStage()
+  [  5] ret
+end

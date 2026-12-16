@@ -1,0 +1,8 @@
+on test10
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglistnoret 1 ...................... <"abc">
+  [  4] extcall 21 .............................. closeXLib("abc")
+  [  6] pusharglistnoret 0 ...................... <>
+  [  8] extcall 21 .............................. closeXLib()
+  [ 10] ret
+end

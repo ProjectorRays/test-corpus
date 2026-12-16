@@ -1,0 +1,8 @@
+on test8
+  [  0] pushsymb 20 ............................. <#mRespondsTo>
+  [  2] pushint8 5 .............................. <5>
+  [  4] pusharglistnoret 2 ...................... <mRespondsTo, 5>
+  [  6] pushvarref 16 ........................... <XObjectInstance>
+  [  8] objcallv4 1 ............................. XObjectInstance(mRespondsTo, 5)
+  [ 10] ret
+end

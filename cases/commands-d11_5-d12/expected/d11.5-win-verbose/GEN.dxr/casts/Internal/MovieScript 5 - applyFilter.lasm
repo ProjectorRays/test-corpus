@@ -1,0 +1,22 @@
+on test5
+  [  0] pushint8 1 .............................. <1>
+  [  2] setlocal 0 .............................. set x to 1
+  [  4] pushint8 1 .............................. <1>
+  [  6] pusharglist 1 ........................... <1>
+  [  8] extcall 10 .............................. <member 1>
+  [ 10] getchainedprop 11 ....................... <the image of member 1>
+  [ 12] getlocal 0 .............................. <x>
+  [ 14] getlocal 0 .............................. <x>
+  [ 16] pusharglistnoret 3 ...................... <the image of member 1, x, x>
+  [ 18] objcall 12 .............................. (the image of member 1).applyFilter(x, x)
+  [ 20] pushint8 1 .............................. <1>
+  [ 22] setlocal 0 .............................. set x to 1
+  [ 24] pushint8 1 .............................. <1>
+  [ 26] pusharglist 1 ........................... <1>
+  [ 28] extcall 10 .............................. <member 1>
+  [ 30] getchainedprop 11 ....................... <the image of member 1>
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] pusharglistnoret 2 ...................... <the image of member 1, x>
+  [ 36] objcall 12 .............................. (the image of member 1).applyFilter(x)
+  [ 38] ret
+end

@@ -1,0 +1,17 @@
+on test7
+  [  0] getglobal 6 ............................. <gMU>
+  [  2] pushint8 5 .............................. <5>
+  [  5] pusharglistnoret 2 ...................... <gMU, 5>
+  [  7] extcall 18 .............................. CheckNetMessages(gMU, 5)
+  [  9] getglobal 6 ............................. <gMU>
+  [ 11] pusharglistnoret 1 ...................... <gMU>
+  [ 13] extcall 18 .............................. CheckNetMessages(gMU)
+  [ 15] getglobal 6 ............................. <gMU>
+  [ 17] pushint8 5 .............................. <5>
+  [ 20] pusharglistnoret 2 ...................... <gMU, 5>
+  [ 22] objcall 18 .............................. gMU.CheckNetMessages(5)
+  [ 24] getglobal 6 ............................. <gMU>
+  [ 26] pusharglistnoret 1 ...................... <gMU>
+  [ 28] objcall 18 .............................. gMU.CheckNetMessages()
+  [ 30] ret
+end

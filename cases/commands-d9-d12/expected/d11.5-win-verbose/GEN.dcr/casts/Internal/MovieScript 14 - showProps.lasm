@@ -1,0 +1,5 @@
+on test14
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 32 .............................. showProps()
+  [  4] ret
+end

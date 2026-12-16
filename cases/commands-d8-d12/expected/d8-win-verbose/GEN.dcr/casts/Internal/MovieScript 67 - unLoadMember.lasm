@@ -1,0 +1,5 @@
+on test67
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 143 ............................. unloadMember()
+  [  5] ret
+end

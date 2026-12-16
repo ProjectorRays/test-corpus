@@ -1,0 +1,6 @@
+on test10
+  [  0] gettoplevelprop 18 ...................... <_movie>
+  [  2] pusharglistnoret 1 ...................... <_movie>
+  [  4] objcall 25 .............................. _movie.clearFrame()
+  [  6] ret
+end

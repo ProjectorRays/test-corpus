@@ -1,0 +1,8 @@
+on test45
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 25 .............................. <cast 1>
+  [  6] pusharglistnoret 1 ...................... <cast 1>
+  [  8] extcall 75 .............................. pasteClipBoardInto(cast 1)
+  [ 10] ret
+end

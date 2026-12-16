@@ -1,0 +1,8 @@
+on test65
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglistnoret 1 ...................... <"abc">
+  [  4] extcall 115 ............................. showResFile("abc")
+  [  7] pusharglistnoret 0 ...................... <>
+  [  9] extcall 115 ............................. showResFile()
+  [ 12] ret
+end

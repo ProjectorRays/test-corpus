@@ -1,0 +1,51 @@
+on test1
+  [  0] getglobal 1 ............................. <gMU>
+  [  2] pushcons 0 .............................. <"abc">
+  [  4] pushcons 0 .............................. <"abc">
+  [  6] pushcons 0 .............................. <"abc">
+  [  8] pushint8 5 .............................. <5>
+  [ 10] pushcons 0 .............................. <"abc">
+  [ 12] pushsymb 2 .............................. <#abc>
+  [ 14] pushint8 6 .............................. <6>
+  [ 16] pusharglistnoret 8 ...................... <gMU, "abc", "abc", "abc", 5, "abc", #abc, 6>
+  [ 18] objcall 3 ............................... gMU.connectToNetServer("abc", "abc", "abc", 5, "abc", #abc, 6)
+  [ 20] getglobal 1 ............................. <gMU>
+  [ 22] pushsymb 4 .............................. <#logonInfo>
+  [ 24] pushsymb 5 .............................. <#userID>
+  [ 26] pushcons 0 .............................. <"abc">
+  [ 28] pushsymb 6 .............................. <#password>
+  [ 30] pushcons 0 .............................. <"abc">
+  [ 32] pushsymb 7 .............................. <#movieID>
+  [ 34] pushcons 0 .............................. <"abc">
+  [ 36] pusharglist 6 ........................... <[#userID: "abc", #password: "abc", #movieID: "abc"]>
+  [ 38] pushproplist ............................ <[#userID: "abc", #password: "abc", #movieID: "abc"]>
+  [ 39] pushsymb 8 .............................. <#remoteAddress>
+  [ 41] pushcons 0 .............................. <"abc">
+  [ 43] pushsymb 9 .............................. <#remoteTCPPort>
+  [ 45] pushint8 5 .............................. <5>
+  [ 47] pushsymb 10 ............................. <#localAddress>
+  [ 49] pushint8 6 .............................. <6>
+  [ 51] pushsymb 11 ............................. <#encryptionKey>
+  [ 53] pushcons 0 .............................. <"abc">
+  [ 55] pusharglist 10 .......................... <[#logonInfo: [#userID: "abc", #password: "abc", #movieID: "abc"], #remoteAddress: "abc", #remoteTCPPort: 5, #localAddress: 6, #encryptionKey: "abc"]>
+  [ 57] pushproplist ............................ <[#logonInfo: [#userID: "abc", #password: "abc", #movieID: "abc"], #remoteAddress: "abc", #remoteTCPPort: 5, #localAddress: 6, #encryptionKey: "abc"]>
+  [ 58] pusharglistnoret 2 ...................... <gMU, [#logonInfo: [#userID: "abc", #password: "abc", #movieID: "abc"], #remoteAddress: "abc", #remoteTCPPort: 5, #localAddress: 6, #encryptionKey: "abc"]>
+  [ 60] objcall 3 ............................... gMU.connectToNetServer([#logonInfo: [#userID: "abc", #password: "abc", #movieID: "abc"], #remoteAddress: "abc", #remoteTCPPort: 5, #localAddress: 6, #encryptionKey: "abc"])
+  [ 62] getglobal 1 ............................. <gMU>
+  [ 64] pushsymb 4 .............................. <#logonInfo>
+  [ 66] pushsymb 5 .............................. <#userID>
+  [ 68] pushcons 0 .............................. <"abc">
+  [ 70] pushsymb 6 .............................. <#password>
+  [ 72] pushcons 0 .............................. <"abc">
+  [ 74] pushsymb 7 .............................. <#movieID>
+  [ 76] pushcons 0 .............................. <"abc">
+  [ 78] pusharglist 6 ........................... <[#userID: "abc", #password: "abc", #movieID: "abc"]>
+  [ 80] pushproplist ............................ <[#userID: "abc", #password: "abc", #movieID: "abc"]>
+  [ 81] pushsymb 8 .............................. <#remoteAddress>
+  [ 83] pushcons 0 .............................. <"abc">
+  [ 85] pusharglist 4 ........................... <[#logonInfo: [#userID: "abc", #password: "abc", #movieID: "abc"], #remoteAddress: "abc"]>
+  [ 87] pushproplist ............................ <[#logonInfo: [#userID: "abc", #password: "abc", #movieID: "abc"], #remoteAddress: "abc"]>
+  [ 88] pusharglistnoret 2 ...................... <gMU, [#logonInfo: [#userID: "abc", #password: "abc", #movieID: "abc"], #remoteAddress: "abc"]>
+  [ 90] objcall 3 ............................... gMU.connectToNetServer([#logonInfo: [#userID: "abc", #password: "abc", #movieID: "abc"], #remoteAddress: "abc"])
+  [ 92] ret
+end

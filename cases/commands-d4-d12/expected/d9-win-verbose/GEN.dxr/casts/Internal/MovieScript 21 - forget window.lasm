@@ -1,0 +1,8 @@
+on test21
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 14 .............................. <window "abc">
+  [  6] pusharglistnoret 1 ...................... <window "abc">
+  [  8] extcall 43 .............................. forget(window "abc")
+  [ 10] ret
+end

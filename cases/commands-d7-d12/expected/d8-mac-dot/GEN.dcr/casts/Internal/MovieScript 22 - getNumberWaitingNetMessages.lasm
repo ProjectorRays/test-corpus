@@ -1,0 +1,9 @@
+on test22
+  [  0] getglobal 6 ............................. <gMU>
+  [  2] pusharglistnoret 1 ...................... <gMU>
+  [  4] extcall 51 .............................. GetNumberWaitingNetMessages(gMU)
+  [  7] getglobal 6 ............................. <gMU>
+  [  9] getobjprop 51 ........................... <gMU.GetNumberWaitingNetMessages>
+  [ 12] setlocal 0 .............................. x = gMU.GetNumberWaitingNetMessages
+  [ 14] ret
+end

@@ -1,0 +1,6 @@
+on test24
+  [  0] pushsymb 50 ............................. <#previous>
+  [  2] pusharglistnoret 1 ...................... <#previous>
+  [  4] extcall 46 .............................. go(#previous)
+  [  6] ret
+end

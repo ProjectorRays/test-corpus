@@ -1,0 +1,6 @@
+on test42
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglistnoret 1 ...................... <"abc">
+  [  4] extcall 69 .............................. openDA("abc")
+  [  6] ret
+end

@@ -1,0 +1,5 @@
+on test57
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 99 .............................. restart()
+  [  5] ret
+end

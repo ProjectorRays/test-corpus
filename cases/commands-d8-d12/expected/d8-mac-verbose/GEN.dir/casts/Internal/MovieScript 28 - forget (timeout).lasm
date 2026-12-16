@@ -1,0 +1,13 @@
+on test28
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 64 .............................. <timeout("abc")>
+  [  7] pusharglistnoret 1 ...................... <timeout("abc")>
+  [  9] objcall 65 .............................. timeout("abc").forget()
+  [ 12] pushcons 8 .............................. <"abc">
+  [ 14] pusharglist 1 ........................... <"abc">
+  [ 16] extcall 64 .............................. <timeout("abc")>
+  [ 19] pusharglistnoret 1 ...................... <timeout("abc")>
+  [ 21] extcall 65 .............................. forget(timeout("abc"))
+  [ 24] ret
+end

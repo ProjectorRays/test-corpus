@@ -1,0 +1,6 @@
+on test5
+  [  0] getglobal 1 ............................. <gMU>
+  [  2] pusharglistnoret 1 ...................... <gMU>
+  [  4] objcall 19 .............................. gMU.getPeerConnectionList()
+  [  6] ret
+end

@@ -1,0 +1,9 @@
+on test25
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 7 ............................... <member(1)>
+  [  6] getchainedprop 36 ....................... <member(1).image>
+  [  8] pusharglistnoret 1 ...................... <member(1).image>
+  [ 10] objcall 59 .............................. member(1).image.duplicate()
+  [ 12] ret
+end

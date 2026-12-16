@@ -1,0 +1,7 @@
+on test5
+  [  0] pushsymb 13 ............................. <#mMessageList>
+  [  2] pusharglistnoret 1 ...................... <mMessageList>
+  [  4] pushvarref 10 ........................... <XObject>
+  [  6] objcallv4 1 ............................. XObject(mMessageList)
+  [  8] ret
+end

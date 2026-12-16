@@ -1,0 +1,8 @@
+on test48
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 30 .............................. <window "abc">
+  [  6] pusharglistnoret 1 ...................... <window "abc">
+  [  8] objcall 106 ............................. (window "abc").maximize()
+  [ 10] ret
+end

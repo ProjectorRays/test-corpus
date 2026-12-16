@@ -1,0 +1,31 @@
+on test9
+  [  0] getglobal 21 ............................ <gMU>
+  [  2] pushcons 0 .............................. <"abc">
+  [  4] pushint8 5 .............................. <5>
+  [  6] pushsymb 22 ............................. <#userID>
+  [  8] pushcons 0 .............................. <"abc">
+  [ 10] pushsymb 23 ............................. <#password>
+  [ 12] pushcons 0 .............................. <"abc">
+  [ 14] pushsymb 24 ............................. <#movieID>
+  [ 16] pushcons 0 .............................. <"abc">
+  [ 18] pusharglist 6 ........................... <[#userID: "abc", #password: "abc", #movieID: "abc"]>
+  [ 20] pushproplist ............................ <[#userID: "abc", #password: "abc", #movieID: "abc"]>
+  [ 21] pushsymb 25 ............................. <#abc>
+  [ 23] pushint8 6 .............................. <6>
+  [ 25] pusharglistnoret 6 ...................... <gMU, "abc", 5, [#userID: "abc", #password: "abc", #movieID: "abc"], #abc, 6>
+  [ 27] objcall 26 .............................. gMU.connectToNetServer("abc", 5, [#userID: "abc", #password: "abc", #movieID: "abc"], #abc, 6)
+  [ 29] getglobal 21 ............................ <gMU>
+  [ 31] pushcons 0 .............................. <"abc">
+  [ 33] pushint8 5 .............................. <5>
+  [ 35] pushsymb 22 ............................. <#userID>
+  [ 37] pushcons 0 .............................. <"abc">
+  [ 39] pushsymb 23 ............................. <#password>
+  [ 41] pushcons 0 .............................. <"abc">
+  [ 43] pushsymb 24 ............................. <#movieID>
+  [ 45] pushcons 0 .............................. <"abc">
+  [ 47] pusharglist 6 ........................... <[#userID: "abc", #password: "abc", #movieID: "abc"]>
+  [ 49] pushproplist ............................ <[#userID: "abc", #password: "abc", #movieID: "abc"]>
+  [ 50] pusharglistnoret 4 ...................... <gMU, "abc", 5, [#userID: "abc", #password: "abc", #movieID: "abc"]>
+  [ 52] objcall 26 .............................. gMU.connectToNetServer("abc", 5, [#userID: "abc", #password: "abc", #movieID: "abc"])
+  [ 54] ret
+end

@@ -1,0 +1,7 @@
+on test20
+  [  0] gettoplevelprop 44 ...................... <_movie>
+  [  2] pushcons 0 .............................. <"abc">
+  [  4] pusharglistnoret 2 ...................... <_movie, "abc">
+  [  6] objcall 45 .............................. _movie.loadPolicyFile("abc")
+  [  8] ret
+end

@@ -1,0 +1,6 @@
+on test23
+  [  0] pushint8 5 .............................. <5>
+  [  2] pusharglistnoret 1 ...................... <5>
+  [  4] extcall 50 .............................. voiceSetVolume(5)
+  [  6] ret
+end

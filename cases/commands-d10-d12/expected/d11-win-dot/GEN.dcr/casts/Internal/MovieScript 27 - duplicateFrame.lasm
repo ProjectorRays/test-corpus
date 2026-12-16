@@ -1,0 +1,6 @@
+on test27
+  [  0] gettoplevelprop 18 ...................... <_movie>
+  [  2] pusharglistnoret 1 ...................... <_movie>
+  [  4] objcall 62 .............................. _movie.duplicateFrame()
+  [  6] ret
+end

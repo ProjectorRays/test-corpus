@@ -1,0 +1,5 @@
+on test4
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 9 ............................... appMinimize()
+  [  4] ret
+end

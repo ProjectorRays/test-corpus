@@ -1,0 +1,6 @@
+on test22
+  [  0] pushsymb 45 ............................. <#loop>
+  [  2] pusharglistnoret 1 ...................... <#loop>
+  [  4] extcall 46 .............................. go(#loop)
+  [  6] ret
+end

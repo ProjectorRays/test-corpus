@@ -1,0 +1,11 @@
+on test6
+  [  0] pushsymb 15 ............................. <#mname>
+  [  2] pusharglistnoret 1 ...................... <mname>
+  [  4] pushvarref 10 ........................... <XObject>
+  [  6] objcallv4 1 ............................. XObject(mname)
+  [  8] pushsymb 15 ............................. <#mname>
+  [ 10] pusharglistnoret 1 ...................... <mname>
+  [ 12] pushvarref 16 ........................... <XObjectInstance>
+  [ 14] objcallv4 1 ............................. XObjectInstance(mname)
+  [ 16] ret
+end

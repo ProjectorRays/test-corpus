@@ -1,0 +1,5 @@
+on test46
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 77 .............................. pause()
+  [  4] ret
+end

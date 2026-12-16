@@ -1,0 +1,8 @@
+on test41
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 15 .............................. <window "abc">
+  [  6] pusharglistnoret 1 ...................... <window "abc">
+  [  8] extcall 66 .............................. open(window "abc")
+  [ 10] ret
+end

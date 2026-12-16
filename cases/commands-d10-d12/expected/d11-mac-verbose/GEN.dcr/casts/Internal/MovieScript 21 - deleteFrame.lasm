@@ -1,0 +1,6 @@
+on test21
+  [  0] gettoplevelprop 18 ...................... <_movie>
+  [  2] pusharglistnoret 1 ...................... <_movie>
+  [  4] objcall 51 .............................. _movie.deleteFrame()
+  [  6] ret
+end

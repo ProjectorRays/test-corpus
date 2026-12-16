@@ -1,0 +1,17 @@
+on test18
+  [  0] getglobal 6 ............................. <gMU>
+  [  2] pushint8 5 .............................. <5>
+  [  5] pusharglistnoret 2 ...................... <gMU, 5>
+  [  7] extcall 42 .............................. GetNetAddressCookie(gMU, 5)
+  [ 10] getglobal 6 ............................. <gMU>
+  [ 12] pusharglistnoret 1 ...................... <gMU>
+  [ 14] extcall 42 .............................. GetNetAddressCookie(gMU)
+  [ 17] getglobal 6 ............................. <gMU>
+  [ 19] pushint8 5 .............................. <5>
+  [ 22] pusharglistnoret 2 ...................... <gMU, 5>
+  [ 24] objcall 42 .............................. gMU.GetNetAddressCookie(5)
+  [ 27] getglobal 6 ............................. <gMU>
+  [ 29] pusharglistnoret 1 ...................... <gMU>
+  [ 31] objcall 42 .............................. gMU.GetNetAddressCookie()
+  [ 34] ret
+end

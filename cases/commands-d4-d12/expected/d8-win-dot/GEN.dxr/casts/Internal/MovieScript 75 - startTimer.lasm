@@ -1,0 +1,5 @@
+on test75
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 135 ............................. startTimer()
+  [  5] ret
+end

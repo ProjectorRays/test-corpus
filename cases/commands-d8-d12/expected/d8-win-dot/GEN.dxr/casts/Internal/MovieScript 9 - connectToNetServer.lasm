@@ -1,0 +1,31 @@
+on test9
+  [  0] getglobal 21 ............................ <gMU>
+  [  2] pushcons 0 .............................. <"abc">
+  [  4] pushint8 5 .............................. <5>
+  [  7] pushsymb 22 ............................. <#userID>
+  [  9] pushcons 8 .............................. <"abc">
+  [ 11] pushsymb 23 ............................. <#password>
+  [ 13] pushcons 16 ............................. <"abc">
+  [ 15] pushsymb 24 ............................. <#movieID>
+  [ 17] pushcons 24 ............................. <"abc">
+  [ 19] pusharglist 6 ........................... <[#userID: "abc", #password: "abc", #movieID: "abc"]>
+  [ 21] pushproplist ............................ <[#userID: "abc", #password: "abc", #movieID: "abc"]>
+  [ 22] pushsymb 25 ............................. <#abc>
+  [ 24] pushint8 6 .............................. <6>
+  [ 27] pusharglistnoret 6 ...................... <gMU, "abc", 5, [#userID: "abc", #password: "abc", #movieID: "abc"], #abc, 6>
+  [ 29] objcall 26 .............................. gMU.ConnectToNetServer("abc", 5, [#userID: "abc", #password: "abc", #movieID: "abc"], #abc, 6)
+  [ 31] getglobal 21 ............................ <gMU>
+  [ 33] pushcons 32 ............................. <"abc">
+  [ 35] pushint8 5 .............................. <5>
+  [ 38] pushsymb 22 ............................. <#userID>
+  [ 40] pushcons 40 ............................. <"abc">
+  [ 42] pushsymb 23 ............................. <#password>
+  [ 44] pushcons 48 ............................. <"abc">
+  [ 46] pushsymb 24 ............................. <#movieID>
+  [ 48] pushcons 56 ............................. <"abc">
+  [ 50] pusharglist 6 ........................... <[#userID: "abc", #password: "abc", #movieID: "abc"]>
+  [ 52] pushproplist ............................ <[#userID: "abc", #password: "abc", #movieID: "abc"]>
+  [ 53] pusharglistnoret 4 ...................... <gMU, "abc", 5, [#userID: "abc", #password: "abc", #movieID: "abc"]>
+  [ 55] objcall 26 .............................. gMU.ConnectToNetServer("abc", 5, [#userID: "abc", #password: "abc", #movieID: "abc"])
+  [ 57] ret
+end

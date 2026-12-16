@@ -1,0 +1,6 @@
+on test3
+  [  0] getglobal 1 ............................. <gMU>
+  [  2] pusharglistnoret 1 ...................... <gMU>
+  [  4] objcall 15 .............................. gMU.getNetMessage()
+  [  6] ret
+end

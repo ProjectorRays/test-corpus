@@ -1,0 +1,6 @@
+on test11
+  [  0] pushsymb 23 ............................. <#abc>
+  [  2] pusharglistnoret 1 ...................... <#abc>
+  [  4] extcall 22 .............................. filter(#abc)
+  [  6] ret
+end

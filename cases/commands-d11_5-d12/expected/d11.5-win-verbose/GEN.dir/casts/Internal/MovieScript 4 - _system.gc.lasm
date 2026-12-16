@@ -1,0 +1,6 @@
+on test4
+  [  0] gettoplevelprop 7 ....................... <_system>
+  [  2] pusharglistnoret 1 ...................... <_system>
+  [  4] objcall 8 ............................... _system.gc()
+  [  6] ret
+end

@@ -1,0 +1,5 @@
+on test47
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 79 .............................. play done
+  [  5] ret
+end

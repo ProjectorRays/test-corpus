@@ -1,0 +1,11 @@
+on test55
+  [  0] gettoplevelprop 18 ...................... <_movie>
+  [  2] pushsymb 120 ............................ <#abc>
+  [  4] pusharglistnoret 2 ...................... <_movie, #abc>
+  [  6] objcall 121 ............................. _movie.newMember(#abc)
+  [  8] gettoplevelprop 18 ...................... <_movie>
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglistnoret 2 ...................... <_movie, 1>
+  [ 14] objcall 121 ............................. _movie.newMember(1)
+  [ 16] ret
+end

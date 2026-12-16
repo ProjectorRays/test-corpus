@@ -1,0 +1,6 @@
+on test11
+  [  0] gettoplevelprop 27 ...................... <_global>
+  [  2] pusharglistnoret 1 ...................... <_global>
+  [  4] objcall 28 .............................. _global.clearGlobals()
+  [  6] ret
+end

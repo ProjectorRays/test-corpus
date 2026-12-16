@@ -1,0 +1,5 @@
+on test63
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 111 ............................. showGlobals()
+  [  4] ret
+end

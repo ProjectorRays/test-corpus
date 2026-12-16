@@ -1,0 +1,25 @@
+on test6
+  [  0] getglobal 1 ............................. <gMU>
+  [  2] pushsymb 5 .............................. <#userID>
+  [  4] pushcons 0 .............................. <"abc">
+  [  6] pushsymb 21 ............................. <#maxConnections>
+  [  8] pushint8 5 .............................. <5>
+  [ 10] pushsymb 10 ............................. <#localAddress>
+  [ 12] pushint8 6 .............................. <6>
+  [ 14] pushsymb 22 ............................. <#localTCPPort>
+  [ 16] pushint8 7 .............................. <7>
+  [ 18] pushsymb 11 ............................. <#encryptionKey>
+  [ 20] pushcons 0 .............................. <"abc">
+  [ 22] pusharglist 10 .......................... <[#userID: "abc", #maxConnections: 5, #localAddress: 6, #localTCPPort: 7, #encryptionKey: "abc"]>
+  [ 24] pushproplist ............................ <[#userID: "abc", #maxConnections: 5, #localAddress: 6, #localTCPPort: 7, #encryptionKey: "abc"]>
+  [ 25] pusharglistnoret 2 ...................... <gMU, [#userID: "abc", #maxConnections: 5, #localAddress: 6, #localTCPPort: 7, #encryptionKey: "abc"]>
+  [ 27] objcall 23 .............................. gMU.waitForNetConnection([#userID: "abc", #maxConnections: 5, #localAddress: 6, #localTCPPort: 7, #encryptionKey: "abc"])
+  [ 29] getglobal 1 ............................. <gMU>
+  [ 31] pushsymb 5 .............................. <#userID>
+  [ 33] pushcons 0 .............................. <"abc">
+  [ 35] pusharglist 2 ........................... <[#userID: "abc"]>
+  [ 37] pushproplist ............................ <[#userID: "abc"]>
+  [ 38] pusharglistnoret 2 ...................... <gMU, [#userID: "abc"]>
+  [ 40] objcall 23 .............................. gMU.waitForNetConnection([#userID: "abc"])
+  [ 42] ret
+end

@@ -1,0 +1,13 @@
+on test73
+  [  0] gettoplevelprop 18 ...................... <_movie>
+  [  2] pushint8 5 .............................. <5>
+  [  4] pushint8 6 .............................. <6>
+  [  6] pushint8 7 .............................. <7>
+  [  8] pusharglistnoret 4 ...................... <_movie, 5, 6, 7>
+  [ 10] objcall 153 ............................. _movie.puppetPalette(5, 6, 7)
+  [ 12] gettoplevelprop 18 ...................... <_movie>
+  [ 14] pushint8 5 .............................. <5>
+  [ 16] pusharglistnoret 2 ...................... <_movie, 5>
+  [ 18] objcall 153 ............................. _movie.puppetPalette(5)
+  [ 20] ret
+end

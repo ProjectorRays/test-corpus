@@ -1,0 +1,7 @@
+on test1
+  [  0] pushsymb 2 .............................. <#mdescribe>
+  [  2] pusharglistnoret 1 ...................... <mdescribe>
+  [  4] pushvarref 1 ............................ <XObjectName>
+  [  6] objcallv4 1 ............................. XObjectName(mdescribe)
+  [  8] ret
+end

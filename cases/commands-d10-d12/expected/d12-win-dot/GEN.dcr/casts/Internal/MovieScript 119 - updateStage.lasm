@@ -1,0 +1,6 @@
+on test119
+  [  0] gettoplevelprop 18 ...................... <_movie>
+  [  2] pusharglistnoret 1 ...................... <_movie>
+  [  4] objcall 242 ............................. _movie.updateStage()
+  [  6] ret
+end

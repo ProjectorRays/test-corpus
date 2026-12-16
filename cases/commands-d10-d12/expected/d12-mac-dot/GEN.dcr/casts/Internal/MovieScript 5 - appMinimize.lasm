@@ -1,0 +1,6 @@
+on test5
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] pusharglistnoret 1 ...................... <_player>
+  [  4] objcall 13 .............................. _player.appMinimize()
+  [  6] ret
+end

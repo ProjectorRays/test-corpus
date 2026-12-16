@@ -1,0 +1,7 @@
+on test2
+  [  0] pushsymb 5 .............................. <#mdispose>
+  [  2] pusharglistnoret 1 ...................... <mdispose>
+  [  4] pushvarref 4 ............................ <object>
+  [  6] objcallv4 1 ............................. object(mdispose)
+  [  8] ret
+end

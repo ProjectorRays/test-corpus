@@ -1,0 +1,5 @@
+on test2
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 4 ............................... clearASObjects()
+  [  4] ret
+end

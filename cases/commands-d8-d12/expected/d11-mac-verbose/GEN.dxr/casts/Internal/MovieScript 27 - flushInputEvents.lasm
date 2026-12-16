@@ -1,0 +1,5 @@
+on test27
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 62 .............................. flushInputEvents()
+  [  4] ret
+end

@@ -1,0 +1,8 @@
+on test68
+  [  0] pushint8 1 .............................. <1>
+  [  2] setlocal 0 .............................. x = 1
+  [  4] getlocal 0 .............................. <x>
+  [  6] pusharglistnoret 1 ...................... <x>
+  [  8] objcall 130 ............................. x.unregisterCuePointCallback()
+  [ 10] ret
+end

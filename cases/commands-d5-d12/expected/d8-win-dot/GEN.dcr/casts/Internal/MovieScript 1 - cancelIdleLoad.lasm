@@ -1,0 +1,6 @@
+on test1
+  [  0] pushint8 5 .............................. <5>
+  [  3] pusharglistnoret 1 ...................... <5>
+  [  5] extcall 1 ............................... cancelIdleLoad(5)
+  [  7] ret
+end

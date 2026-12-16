@@ -1,0 +1,8 @@
+on test4
+  [  0] pushsymb 12 ............................. <#abc>
+  [  2] pusharglistnoret 1 ...................... <#abc>
+  [  4] extcall 11 .............................. cacheDocVerify(#abc)
+  [  6] pusharglistnoret 0 ...................... <>
+  [  8] extcall 11 .............................. cacheDocVerify()
+  [ 10] ret
+end

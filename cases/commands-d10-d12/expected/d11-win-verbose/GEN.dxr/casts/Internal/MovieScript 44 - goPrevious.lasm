@@ -1,0 +1,6 @@
+on test44
+  [  0] gettoplevelprop 18 ...................... <_movie>
+  [  2] pusharglistnoret 1 ...................... <_movie>
+  [  4] objcall 98 .............................. _movie.goPrevious()
+  [  6] ret
+end

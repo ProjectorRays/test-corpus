@@ -1,0 +1,8 @@
+on test38
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 14 .............................. <window("abc")>
+  [  6] pusharglistnoret 1 ...................... <window("abc")>
+  [  8] extcall 62 .............................. moveToFront(window("abc"))
+  [ 10] ret
+end

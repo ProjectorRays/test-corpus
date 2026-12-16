@@ -1,0 +1,6 @@
+on test24
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglistnoret 1 ...................... <"abc">
+  [  4] extcall 52 .............................. voiceSpeak("abc")
+  [  6] ret
+end

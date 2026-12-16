@@ -1,0 +1,5 @@
+on test6
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 11 .............................. clearGlobals()
+  [  4] ret
+end

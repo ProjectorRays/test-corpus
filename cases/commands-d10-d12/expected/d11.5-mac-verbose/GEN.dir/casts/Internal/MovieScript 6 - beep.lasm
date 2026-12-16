@@ -1,0 +1,10 @@
+on test6
+  [  0] gettoplevelprop 15 ...................... <_sound>
+  [  2] pushint8 5 .............................. <5>
+  [  4] pusharglistnoret 2 ...................... <_sound, 5>
+  [  6] objcall 16 .............................. _sound.beep(5)
+  [  8] gettoplevelprop 15 ...................... <_sound>
+  [ 10] pusharglistnoret 1 ...................... <_sound>
+  [ 12] objcall 16 .............................. _sound.beep()
+  [ 14] ret
+end
