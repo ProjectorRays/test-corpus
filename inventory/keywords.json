@@ -1,0 +1,298 @@
+{
+  "area": "keywords",
+  "entries": [
+    {
+      "name": "@",
+      "kind": "operator",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "@ starts a path inside a string; D7 compiles a bare @\"abc\" as a variable and rejects it as used before assigned (compile probe)",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to \"@/abc\"",
+          "dot": "x = \"@/abc\"",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "beginRecording",
+      "kind": "keyword",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "beginRecording",
+          "dot": "beginRecording",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "_movie.beginRecording()",
+          "dot": "_movie.beginRecording()",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "castLib",
+      "kind": "keyword",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to castLib 1",
+          "dot": "x = castLib 1",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "x = castLib(1)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _movie.castLib[1]",
+          "dot": "x = _movie.castLib[1]",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "endRecording",
+      "kind": "keyword",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "endRecording",
+          "dot": "endRecording",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "_movie.endRecording()",
+          "dot": "_movie.endRecording()",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "field",
+      "kind": "keyword",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to field 5",
+          "dot": "x = field 5",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "x = field(5)"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to field(5)",
+          "dot": "x = field(5)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to field 5"
+        }
+      ]
+    },
+    {
+      "name": "loop",
+      "kind": "keyword",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "loop is the frame go loop goes to: a bare loop compiles as a call of a handler named loop. D10 lists _movie.goLoop() under loop; goLoop has its own entry",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "go loop",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "dot": "go loop"
+        }
+      ]
+    },
+    {
+      "name": "member",
+      "kind": "keyword",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "note": "D7 rejects the member 1 (Expected OF, compile probe): the two D5 forms end at D6.5",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to the member 1",
+          "versions": {
+            "min": "d5",
+            "max": "d6.5"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to the member 1 of castLib 1",
+          "versions": {
+            "min": "d5",
+            "max": "d6.5"
+          }
+        },
+        {
+          "id": "l3",
+          "verbose": "set x to member 1",
+          "dot": "x = member 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_dot": "x = member(1)"
+        },
+        {
+          "id": "l4",
+          "verbose": "set x to member 1 of castLib 1",
+          "dot": "x = member 1 of castLib 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_dot": "x = member(1, 1)"
+        },
+        {
+          "id": "l5",
+          "verbose": "set x to member(1, 1)",
+          "dot": "x = member(1, 1)",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to member 1 of castLib 1"
+        },
+        {
+          "id": "l6-short",
+          "verbose": "set x to member(1)",
+          "dot": "x = member(1)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to member 1"
+        }
+      ]
+    },
+    {
+      "name": "String",
+      "kind": "operator",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to String(x)",
+          "dot": "x = String(x)",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to string(x)",
+          "canonical_dot": "x = string(x)"
+        }
+      ]
+    },
+    {
+      "name": "vertex",
+      "kind": "keyword",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "vertex is a property of a vector shape member; D7 compiles a bare vertex[5] as a variable and rejects it as used before assigned (compile probe)",
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to member(1).vertex[5]",
+          "dot": "x = member(1).vertex[5]",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to (member 1).vertex[5]"
+        }
+      ]
+    },
+    {
+      "name": "window",
+      "kind": "keyword",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to window \"abc\"",
+          "dot": "x = window \"abc\"",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "x = window(\"abc\")"
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to _player.window[\"abc\"]",
+          "dot": "x = _player.window[\"abc\"]",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    }
+  ]
+}

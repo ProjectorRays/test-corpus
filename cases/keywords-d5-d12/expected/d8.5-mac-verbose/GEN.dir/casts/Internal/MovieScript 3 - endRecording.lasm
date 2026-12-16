@@ -1,0 +1,5 @@
+on test3
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 6 ............................... endRecording()
+  [  4] ret
+end

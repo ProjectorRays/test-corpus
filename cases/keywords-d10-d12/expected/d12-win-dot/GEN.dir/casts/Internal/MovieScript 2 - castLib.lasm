@@ -1,0 +1,9 @@
+on test2
+  [  0] gettoplevelprop 1 ....................... <_movie>
+  [  2] pushsymb 4 .............................. <#castLib>
+  [  4] pushint8 1 .............................. <1>
+  [  6] pusharglist 3 ........................... <_movie, #castLib, 1>
+  [  8] objcall 5 ............................... <_movie.castLib[1]>
+  [ 10] setlocal 0 .............................. x = _movie.castLib[1]
+  [ 12] ret
+end

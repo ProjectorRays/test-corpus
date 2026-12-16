@@ -1,0 +1,6 @@
+variant d4-mac-verbose
+guest mac68k
+os Mac OS 7.5.3 (68K, Basilisk II)
+director 4.0
+afterburner Afterburner 4.0 (a68d40f2)
+file_version 1115 (400)

@@ -1,0 +1,6 @@
+on test3
+  [  0] gettoplevelprop 1 ....................... <_movie>
+  [  2] pusharglistnoret 1 ...................... <_movie>
+  [  4] objcall 8 ............................... _movie.endRecording()
+  [  6] ret
+end
