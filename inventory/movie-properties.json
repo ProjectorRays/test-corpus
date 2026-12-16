@@ -5164,8 +5164,8 @@
       "forms": [
         {
           "id": "l1-get",
-          "verbose": "global version\nset x to version",
-          "dot": "global version\nx = version",
+          "verbose": "set x to the version",
+          "dot": "x = the version",
           "versions": {
             "min": "d4",
             "max": "d12"

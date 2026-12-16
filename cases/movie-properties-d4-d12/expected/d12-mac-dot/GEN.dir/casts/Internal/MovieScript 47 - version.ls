@@ -1,4 +1,3 @@
 on test47
-  global version
-  x = version
+  x = the version
 end

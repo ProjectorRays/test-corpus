@@ -1,5 +1,5 @@
 on test47
-  [  0] getglobal 68 ............................ <version>
-  [  3] setlocal 0 .............................. x = version
+  [  0] getmovieprop 68 ......................... <the version>
+  [  3] setlocal 0 .............................. x = the version
   [  5] ret
 end

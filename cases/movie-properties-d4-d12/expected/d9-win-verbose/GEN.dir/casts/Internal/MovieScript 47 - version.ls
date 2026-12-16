@@ -1,4 +1,3 @@
 on test47
-  global version
-  set x to version
+  set x to the version
 end
