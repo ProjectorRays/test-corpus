@@ -1,0 +1,4 @@
+on test7
+  set x to the editableText of sprite 1
+  set the editableText of sprite 1 to x
+end

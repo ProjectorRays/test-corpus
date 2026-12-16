@@ -1,0 +1,7 @@
+on test21
+  [  0] pushint8 1 .............................. <1>
+  [  2] pushint8 29 ............................. <29>
+  [  4] get 6 ................................... <the scriptNum of sprite 1>
+  [  6] setlocal 0 .............................. x = the scriptNum of sprite 1
+  [  8] ret
+end

@@ -1,0 +1,6 @@
+on mouseUp me
+  [  0] getparam 0 .............................. <me>
+  [  2] getobjprop 71 ........................... <the spriteNum of me>
+  [  4] setlocal 0 .............................. set x to the spriteNum of me
+  [  6] ret
+end

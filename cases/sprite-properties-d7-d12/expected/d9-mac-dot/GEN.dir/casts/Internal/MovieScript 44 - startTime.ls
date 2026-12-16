@@ -1,0 +1,4 @@
+on test44
+  x = sprite(1).startTime
+  sprite(1).startTime = x
+end

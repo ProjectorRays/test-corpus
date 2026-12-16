@@ -1,0 +1,12 @@
+on test6
+  [  0] pushint8 1 .............................. <1>
+  [  3] pusharglist 1 ........................... <1>
+  [  5] extcall 1 ............................... <sprite(1)>
+  [  7] getobjprop 14 ........................... <the constraint of sprite(1)>
+  [  9] setlocal 0 .............................. set x to the constraint of sprite(1)
+  [ 11] pushint8 1 .............................. <1>
+  [ 14] getlocal 0 .............................. <x>
+  [ 16] pushint8 5 .............................. <5>
+  [ 19] set 6 ................................... set the constraint of sprite 1 to x
+  [ 21] ret
+end

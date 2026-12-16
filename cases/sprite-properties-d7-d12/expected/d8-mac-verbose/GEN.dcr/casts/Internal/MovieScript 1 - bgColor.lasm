@@ -1,0 +1,35 @@
+on test1
+  [  0] pushint8 1 .............................. <1>
+  [  3] pusharglist 1 ........................... <1>
+  [  5] extcall 1 ............................... <sprite(1)>
+  [  7] getobjprop 2 ............................ <the bgColor of sprite(1)>
+  [  9] setlocal 0 .............................. set x to the bgColor of sprite(1)
+  [ 11] pushint8 1 .............................. <1>
+  [ 14] pusharglist 1 ........................... <1>
+  [ 16] extcall 1 ............................... <sprite(1)>
+  [ 18] getlocal 0 .............................. <x>
+  [ 20] setobjprop 2 ............................ set the bgColor of sprite(1) to x
+  [ 22] pushint8 1 .............................. <1>
+  [ 25] pusharglist 1 ........................... <1>
+  [ 27] extcall 1 ............................... <sprite(1)>
+  [ 29] getobjprop 2 ............................ <the bgColor of sprite(1)>
+  [ 31] setlocal 0 .............................. set x to the bgColor of sprite(1)
+  [ 33] pushint8 1 .............................. <1>
+  [ 36] pusharglist 1 ........................... <1>
+  [ 38] extcall 1 ............................... <sprite(1)>
+  [ 40] getlocal 0 .............................. <x>
+  [ 42] setobjprop 2 ............................ set the bgColor of sprite(1) to x
+  [ 44] getmovieprop 3 .......................... <the stage>
+  [ 46] getobjprop 2 ............................ <the bgColor of the stage>
+  [ 48] setlocal 0 .............................. set x to the bgColor of the stage
+  [ 50] getmovieprop 3 .......................... <the stage>
+  [ 52] getlocal 0 .............................. <x>
+  [ 54] setobjprop 2 ............................ set the bgColor of the stage to x
+  [ 56] getmovieprop 3 .......................... <the stage>
+  [ 58] getobjprop 2 ............................ <the bgColor of the stage>
+  [ 60] setlocal 0 .............................. set x to the bgColor of the stage
+  [ 62] getmovieprop 3 .......................... <the stage>
+  [ 64] getlocal 0 .............................. <x>
+  [ 66] setobjprop 2 ............................ set the bgColor of the stage to x
+  [ 68] ret
+end

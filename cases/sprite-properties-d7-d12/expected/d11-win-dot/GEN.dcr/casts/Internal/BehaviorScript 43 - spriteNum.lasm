@@ -1,0 +1,6 @@
+on mouseUp me
+  [  0] getparam 0 .............................. <me>
+  [  2] getobjprop 71 ........................... <me.spriteNum>
+  [  4] setlocal 0 .............................. x = me.spriteNum
+  [  6] ret
+end

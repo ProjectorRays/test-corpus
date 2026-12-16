@@ -1,0 +1,3622 @@
+{
+  "area": "sprite-properties",
+  "entries": [
+    {
+      "name": "backColor",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the backColor of sprite 1",
+          "dot": "x = the backColor of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the backColor of sprite 1 to x",
+          "dot": "the backColor of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).backColor",
+          "dot": "x = sprite(1).backColor",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the backColor of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the backColor of sprite(1) to x",
+          "dot": "sprite(1).backColor = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the backColor of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "bgColor",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).bgColor",
+          "dot": "x = sprite(1).bgColor",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the bgColor of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the bgColor of sprite(1) to x",
+          "dot": "sprite(1).bgColor = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the bgColor of sprite 1",
+          "dot": "x = the bgColor of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the bgColor of sprite(1)",
+          "canonical_dot": "x = sprite(1).bgColor"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the bgColor of sprite 1 to x",
+          "dot": "the bgColor of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the bgColor of sprite(1) to x",
+          "canonical_dot": "sprite(1).bgColor = x"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to the bgColor of the stage",
+          "dot": "x = the bgColor of the stage",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_dot": "x = (the stage).bgColor"
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set the bgColor of the stage to x",
+          "dot": "the bgColor of the stage = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_dot": "(the stage).bgColor = x"
+        },
+        {
+          "id": "l4-get",
+          "verbose": "set x to (the stage).bgColor",
+          "dot": "x = (the stage).bgColor",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the bgColor of the stage"
+        },
+        {
+          "id": "l4-set",
+          "verbose": "set the bgColor of the stage to x",
+          "dot": "(the stage).bgColor = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "blend",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the blend of sprite 1",
+          "dot": "x = the blend of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the blend of sprite 1 to x",
+          "dot": "the blend of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).blend",
+          "dot": "x = sprite(1).blend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the blend of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the blend of sprite(1) to x",
+          "dot": "sprite(1).blend = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the blend of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "blendLevel",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).blendLevel",
+          "dot": "x = sprite(1).blendLevel",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the blendLevel of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the blendLevel of sprite(1) to x",
+          "dot": "sprite(1).blendLevel = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the blendLevel of sprite 1",
+          "dot": "x = the blendLevel of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the blendLevel of sprite(1)",
+          "canonical_dot": "x = sprite(1).blendLevel"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the blendLevel of sprite 1 to x",
+          "dot": "the blendLevel of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the blendLevel of sprite(1) to x",
+          "canonical_dot": "sprite(1).blendLevel = x"
+        }
+      ]
+    },
+    {
+      "name": "bottom",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the bottom of sprite 1",
+          "dot": "x = the bottom of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).bottom",
+          "dot": "x = sprite(1).bottom",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the bottom of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the bottom of sprite(1) to x",
+          "dot": "sprite(1).bottom = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the bottom of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "castNum",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the castNum of sprite 1",
+          "dot": "x = the castNum of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the castNum of sprite 1 to x",
+          "dot": "the castNum of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "color",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).color",
+          "dot": "x = sprite(1).color",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the color of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the color of sprite(1) to x",
+          "dot": "sprite(1).color = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the color of sprite 1",
+          "dot": "x = the color of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the color of sprite(1)",
+          "canonical_dot": "x = sprite(1).color"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the color of sprite 1 to x",
+          "dot": "the color of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the color of sprite(1) to x",
+          "canonical_dot": "sprite(1).color = x"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to color(5)",
+          "dot": "x = color(5)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l4-get",
+          "verbose": "set x to color(5, 6, 7)",
+          "dot": "x = color(5, 6, 7)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "constraint",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the constraint of sprite 1",
+          "dot": "x = the constraint of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the constraint of sprite 1 to x",
+          "dot": "the constraint of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).constraint",
+          "dot": "x = sprite(1).constraint",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the constraint of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the constraint of sprite(1) to x",
+          "dot": "sprite(1).constraint = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the constraint of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "currentTime (property#sprite#2)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).currentTime",
+          "dot": "x = sprite(1).currentTime",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the currentTime of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the currentTime of sprite(1) to x",
+          "dot": "sprite(1).currentTime = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "currentTime (property#sprite)",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).currentTime",
+          "dot": "x = sprite(1).currentTime",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the currentTime of sprite(1)"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the currentTime of sprite 1",
+          "dot": "x = the currentTime of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the currentTime of sprite(1)",
+          "canonical_dot": "x = sprite(1).currentTime"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to the currentTime of sound 5",
+          "dot": "x = the currentTime of sound 5",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the currentTime of sound(5)",
+          "canonical_dot": "x = sound(5).currentTime"
+        },
+        {
+          "id": "l4-get",
+          "verbose": "set x to sound(1).currentTime",
+          "dot": "x = sound(1).currentTime",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the currentTime of sound(1)"
+        }
+      ]
+    },
+    {
+      "name": "cursor",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the cursor of sprite 1",
+          "dot": "x = the cursor of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the cursor of sprite 1 to x",
+          "dot": "the cursor of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).cursor",
+          "dot": "x = sprite(1).cursor",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the cursor of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the cursor of sprite(1) to x",
+          "dot": "sprite(1).cursor = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the cursor of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "editable",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the editable of sprite 1",
+          "dot": "x = the editable of sprite 1",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the editable of sprite 1 to x",
+          "dot": "the editable of sprite 1 = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).editable",
+          "dot": "x = sprite(1).editable",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the editable of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the editable of sprite(1) to x",
+          "dot": "sprite(1).editable = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "editableText",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the editableText of sprite 1",
+          "dot": "x = the editableText of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the editableText of sprite 1 to x",
+          "dot": "the editableText of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "fieldOfView",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "D7 prints the property without the (fieldOfView of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the fieldOfView of sprite 1",
+          "dot": "x = the fieldOfView of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the fieldOfView of sprite(1)",
+          "canonical_dot": "x = sprite(1).fieldOfView"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the fieldOfView of sprite 1 to x",
+          "dot": "the fieldOfView of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the fieldOfView of sprite(1) to x",
+          "canonical_dot": "sprite(1).fieldOfView = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).fieldOfView",
+          "dot": "x = sprite(1).fieldOfView",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the fieldOfView of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the fieldOfView of sprite(1) to x",
+          "dot": "sprite(1).fieldOfView = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "filterlist",
+      "kind": "property",
+      "versions": {
+        "min": "d11",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).filterlist",
+          "dot": "x = sprite(1).filterlist",
+          "versions": {
+            "min": "d11",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the filterList of sprite(1)",
+          "canonical_dot": "x = sprite(1).filterList"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the filterlist of sprite(1) to x",
+          "dot": "sprite(1).filterlist = x",
+          "versions": {
+            "min": "d11",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the filterList of sprite(1) to x",
+          "canonical_dot": "sprite(1).filterList = x"
+        }
+      ]
+    },
+    {
+      "name": "flipH",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the flipH of sprite 1",
+          "dot": "x = the flipH of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the flipH of sprite(1)",
+          "canonical_dot": "x = sprite(1).flipH"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).flipH",
+          "dot": "x = sprite(1).flipH",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the flipH of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "flipV",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the flipV of sprite 1",
+          "dot": "x = the flipV of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the flipV of sprite(1)",
+          "canonical_dot": "x = sprite(1).flipV"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).flipV",
+          "dot": "x = sprite(1).flipV",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the flipV of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "foreColor",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the foreColor of sprite 1",
+          "dot": "x = the foreColor of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the foreColor of sprite 1 to x",
+          "dot": "the foreColor of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).foreColor",
+          "dot": "x = sprite(1).foreColor",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the foreColor of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the foreColor of sprite(1) to x",
+          "dot": "sprite(1).foreColor = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the foreColor of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "frame",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the frame of sprite 1",
+          "dot": "x = the frame of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the frame of sprite(1)",
+          "canonical_dot": "x = sprite(1).frame"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the frame of sprite 1 to x",
+          "dot": "the frame of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the frame of sprite(1) to x",
+          "canonical_dot": "sprite(1).frame = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).frame",
+          "dot": "x = sprite(1).frame",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the frame of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the frame of sprite(1) to x",
+          "dot": "sprite(1).frame = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "height",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the height of sprite 1",
+          "dot": "x = the height of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the height of sprite 1 to x",
+          "dot": "the height of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "hotSpotEnterCallback",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "D7 prints the property without the (hotSpotEnterCallback of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the hotSpotEnterCallback of sprite 1",
+          "dot": "x = the hotSpotEnterCallback of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the hotSpotEnterCallback of sprite(1)",
+          "canonical_dot": "x = sprite(1).hotSpotEnterCallback"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the hotSpotEnterCallback of sprite 1 to x",
+          "dot": "the hotSpotEnterCallback of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the hotSpotEnterCallback of sprite(1) to x",
+          "canonical_dot": "sprite(1).hotSpotEnterCallback = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).hotSpotEnterCallback",
+          "dot": "x = sprite(1).hotSpotEnterCallback",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the hotSpotEnterCallback of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the hotSpotEnterCallback of sprite(1) to x",
+          "dot": "sprite(1).hotSpotEnterCallback = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "hotSpotExitCallback",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "D7 prints the property without the (hotSpotExitCallback of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the hotSpotExitCallback of sprite 1",
+          "dot": "x = the hotSpotExitCallback of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the hotSpotExitCallback of sprite(1)",
+          "canonical_dot": "x = sprite(1).hotSpotExitCallback"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the hotSpotExitCallback of sprite 1 to x",
+          "dot": "the hotSpotExitCallback of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the hotSpotExitCallback of sprite(1) to x",
+          "canonical_dot": "sprite(1).hotSpotExitCallback = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).hotSpotExitCallback",
+          "dot": "x = sprite(1).hotSpotExitCallback",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the hotSpotExitCallback of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the hotSpotExitCallback of sprite(1) to x",
+          "dot": "sprite(1).hotSpotExitCallback = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ink",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the ink of sprite 1",
+          "dot": "x = the ink of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the ink of sprite 1 to x",
+          "dot": "the ink of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).ink",
+          "dot": "x = sprite(1).ink",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the ink of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the ink of sprite(1) to x",
+          "dot": "sprite(1).ink = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the ink of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "left",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the left of sprite 1",
+          "dot": "x = the left of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).left",
+          "dot": "x = sprite(1).left",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the left of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the left of sprite(1) to x",
+          "dot": "sprite(1).left = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the left of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "lineSize",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the lineSize of sprite 1",
+          "dot": "x = the lineSize of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the lineSize of sprite 1 to x",
+          "dot": "the lineSize of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "loc",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "note": "D7 prints sprite whichSprite.loc, which does not compile (Number expected: compile probe, d7 win verbose and dot); the form is the call sprite(whichSprite).loc",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the loc of sprite 1",
+          "dot": "x = the loc of sprite 1",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the loc of sprite 1 to x",
+          "dot": "the loc of sprite 1 = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).loc",
+          "dot": "x = sprite(1).loc",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the loc of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the loc of sprite(1) to x",
+          "dot": "sprite(1).loc = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the loc of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "locH",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the locH of sprite 1",
+          "dot": "x = the locH of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the locH of sprite 1 to x",
+          "dot": "the locH of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).locH",
+          "dot": "x = sprite(1).locH",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the locH of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the locH of sprite(1) to x",
+          "dot": "sprite(1).locH = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the locH of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "locV",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the locV of sprite 1",
+          "dot": "x = the locV of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the locV of sprite 1 to x",
+          "dot": "the locV of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).locV",
+          "dot": "x = sprite(1).locV",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the locV of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the locV of sprite(1) to x",
+          "dot": "sprite(1).locV = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the locV of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "locZ",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).locZ",
+          "dot": "x = sprite(1).locZ",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the locZ of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the locZ of sprite(1) to x",
+          "dot": "sprite(1).locZ = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "locZ of sprite",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).locZ",
+          "dot": "x = sprite(1).locZ",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the locZ of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the locZ of sprite(1) to x",
+          "dot": "sprite(1).locZ = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "loopBounds",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).loopBounds",
+          "dot": "x = sprite(1).loopBounds",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the loopBounds of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the loopBounds of sprite(1) to x",
+          "dot": "sprite(1).loopBounds = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the loopBounds of sprite 1",
+          "dot": "x = the loopBounds of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the loopBounds of sprite(1)",
+          "canonical_dot": "x = sprite(1).loopBounds"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the loopBounds of sprite 1 to x",
+          "dot": "the loopBounds of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the loopBounds of sprite(1) to x",
+          "canonical_dot": "sprite(1).loopBounds = x"
+        }
+      ]
+    },
+    {
+      "name": "member",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).member",
+          "dot": "x = sprite(1).member",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the member of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the member of sprite(1) to x",
+          "dot": "sprite(1).member = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the member of sprite 1 to x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the member of sprite 1",
+          "dot": "x = the member of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the member of sprite 1 to x",
+          "dot": "the member of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "memberNum",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the memberNum of sprite 1",
+          "dot": "x = the memberNum of sprite 1",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the memberNum of sprite 1 to x",
+          "dot": "the memberNum of sprite 1 = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).memberNum",
+          "dot": "x = sprite(1).memberNum",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the memberNum of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the memberNum of sprite(1) to x",
+          "dot": "sprite(1).memberNum = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the memberNum of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "motionQuality",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "D7 prints the property without the (motionQuality of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the motionQuality of sprite 1",
+          "dot": "x = the motionQuality of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the motionQuality of sprite(1)",
+          "canonical_dot": "x = sprite(1).motionQuality"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the motionQuality of sprite 1 to x",
+          "dot": "the motionQuality of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the motionQuality of sprite(1) to x",
+          "canonical_dot": "sprite(1).motionQuality = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).motionQuality",
+          "dot": "x = sprite(1).motionQuality",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the motionQuality of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the motionQuality of sprite(1) to x",
+          "dot": "sprite(1).motionQuality = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mouseLevel",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).mouseLevel",
+          "dot": "x = sprite(1).mouseLevel",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mouseLevel of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the mouseLevel of sprite(1) to x",
+          "dot": "sprite(1).mouseLevel = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the mouseLevel of sprite 1",
+          "dot": "x = the mouseLevel of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mouseLevel of sprite(1)",
+          "canonical_dot": "x = sprite(1).mouseLevel"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the mouseLevel of sprite 1 to x",
+          "dot": "the mouseLevel of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the mouseLevel of sprite(1) to x",
+          "canonical_dot": "sprite(1).mouseLevel = x"
+        }
+      ]
+    },
+    {
+      "name": "mouseOverButton",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "D7 prints sprite whichFlashSprite.mouseOverButton, which does not compile (Number expected: compile probe, d7 win verbose and dot); the form is the call sprite(whichFlashSprite).mouseOverButton",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).mouseOverButton",
+          "dot": "x = sprite(1).mouseOverButton",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mouseOverButton of sprite(1)"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the mouseOverButton of sprite 1",
+          "dot": "x = the mouseOverButton of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mouseOverButton of sprite(1)",
+          "canonical_dot": "x = sprite(1).mouseOverButton"
+        }
+      ]
+    },
+    {
+      "name": "moveableSprite",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the moveableSprite of sprite 1",
+          "dot": "x = the moveableSprite of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the moveableSprite of sprite 1 to x",
+          "dot": "the moveableSprite of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).moveableSprite",
+          "dot": "x = sprite(1).moveableSprite",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the moveableSprite of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the moveableSprite of sprite(1) to x",
+          "dot": "sprite(1).moveableSprite = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the moveableSprite of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "movieRate",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the movieRate of sprite 1",
+          "dot": "x = the movieRate of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d7": "set x to the movieRate of sprite(1)"
+          },
+          "canonical_dot": "x = sprite(1).movieRate"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the movieRate of sprite 1 to x",
+          "dot": "the movieRate of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d7": "set the movieRate of sprite(1) to x"
+          },
+          "canonical_dot": "sprite(1).movieRate = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).movieRate",
+          "dot": "x = sprite(1).movieRate",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the movieRate of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the movieRate of sprite(1) to x",
+          "dot": "sprite(1).movieRate = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "movieTime",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the movieTime of sprite 1",
+          "dot": "x = the movieTime of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d7": "set x to the movieTime of sprite(1)"
+          },
+          "canonical_dot": "x = sprite(1).movieTime"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the movieTime of sprite 1 to x",
+          "dot": "the movieTime of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d7": "set the movieTime of sprite(1) to x"
+          },
+          "canonical_dot": "sprite(1).movieTime = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).movieTime",
+          "dot": "x = sprite(1).movieTime",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the movieTime of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the movieTime of sprite(1) to x",
+          "dot": "sprite(1).movieTime = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "name",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).name",
+          "dot": "x = sprite(1).name",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the name of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the name of sprite(1) to x",
+          "dot": "sprite(1).name = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "node",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "D7 prints the property without the (node of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the node of sprite 1",
+          "dot": "x = the node of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the node of sprite(1)",
+          "canonical_dot": "x = sprite(1).node"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the node of sprite 1 to x",
+          "dot": "the node of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the node of sprite(1) to x",
+          "canonical_dot": "sprite(1).node = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).node",
+          "dot": "x = sprite(1).node",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the node of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the node of sprite(1) to x",
+          "dot": "sprite(1).node = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "nodeEnterCallback",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "D7 prints the property without the (nodeEnterCallback of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the nodeEnterCallback of sprite 1",
+          "dot": "x = the nodeEnterCallback of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the nodeEnterCallback of sprite(1)",
+          "canonical_dot": "x = sprite(1).nodeEnterCallback"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the nodeEnterCallback of sprite 1 to x",
+          "dot": "the nodeEnterCallback of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the nodeEnterCallback of sprite(1) to x",
+          "canonical_dot": "sprite(1).nodeEnterCallback = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).nodeEnterCallback",
+          "dot": "x = sprite(1).nodeEnterCallback",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the nodeEnterCallback of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the nodeEnterCallback of sprite(1) to x",
+          "dot": "sprite(1).nodeEnterCallback = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "nodeExitCallback",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "D7 prints the property without the (nodeExitCallback of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the nodeExitCallback of sprite 1",
+          "dot": "x = the nodeExitCallback of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the nodeExitCallback of sprite(1)",
+          "canonical_dot": "x = sprite(1).nodeExitCallback"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the nodeExitCallback of sprite 1 to x",
+          "dot": "the nodeExitCallback of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the nodeExitCallback of sprite(1) to x",
+          "canonical_dot": "sprite(1).nodeExitCallback = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).nodeExitCallback",
+          "dot": "x = sprite(1).nodeExitCallback",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the nodeExitCallback of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the nodeExitCallback of sprite(1) to x",
+          "dot": "sprite(1).nodeExitCallback = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "nodeType",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "D7 prints the property without the (nodeType of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the nodeType of sprite 1",
+          "dot": "x = the nodeType of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the nodeType of sprite(1)",
+          "canonical_dot": "x = sprite(1).nodeType"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).nodeType",
+          "dot": "x = sprite(1).nodeType",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the nodeType of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "pan",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "D7 prints the property without the (pan of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the pan of sprite 1",
+          "dot": "x = the pan of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the pan of sprite(1)",
+          "canonical_dot": "x = sprite(1).pan"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the pan of sprite 1 to x",
+          "dot": "the pan of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the pan of sprite(1) to x",
+          "canonical_dot": "sprite(1).pan = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).pan",
+          "dot": "x = sprite(1).pan",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the pan of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the pan of sprite(1) to x",
+          "dot": "sprite(1).pan = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "playing",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).playing",
+          "dot": "x = sprite(1).playing",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the playing of sprite(1)"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the playing of sprite 1",
+          "dot": "x = the playing of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the playing of sprite(1)",
+          "canonical_dot": "x = sprite(1).playing"
+        }
+      ]
+    },
+    {
+      "name": "playRate",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).playRate",
+          "dot": "x = sprite(1).playRate",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the playRate of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the playRate of sprite(1) to x",
+          "dot": "sprite(1).playRate = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "puppet",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the puppet of sprite 1",
+          "dot": "x = the puppet of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the puppet of sprite 1 to x",
+          "dot": "the puppet of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).puppet",
+          "dot": "x = sprite(1).puppet",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the puppet of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the puppet of sprite(1) to x",
+          "dot": "sprite(1).puppet = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the puppet of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "quad",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).quad",
+          "dot": "x = sprite(1).quad",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the quad of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the quad of sprite(1) to x",
+          "dot": "sprite(1).quad = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rect",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "note": "D7 prints sprite whichSprite.rect, which does not compile (Number expected: compile probe, d7 win verbose and dot); the form is the call sprite(whichSprite).rect",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the rect of sprite 1",
+          "dot": "x = the rect of sprite 1",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the rect of sprite 1 to x",
+          "dot": "the rect of sprite 1 = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).rect",
+          "dot": "x = sprite(1).rect",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the rect of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the rect of sprite(1) to x",
+          "dot": "sprite(1).rect = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the rect of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "right",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the right of sprite 1",
+          "dot": "x = the right of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).right",
+          "dot": "x = sprite(1).right",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the right of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the right of sprite(1) to x",
+          "dot": "sprite(1).right = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the right of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "rotation",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).rotation",
+          "dot": "x = sprite(1).rotation",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the rotation of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the rotation of sprite(1) to x",
+          "dot": "sprite(1).rotation = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "scoreColor",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the scoreColor of sprite 1",
+          "dot": "x = the scoreColor of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).scoreColor",
+          "dot": "x = sprite(1).scoreColor",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the scoreColor of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the scoreColor of sprite(1) to x",
+          "dot": "sprite(1).scoreColor = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the scoreColor of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "scriptInstanceList",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).scriptInstanceList",
+          "dot": "x = sprite(1).scriptInstanceList",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the scriptInstanceList of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the scriptInstanceList of sprite(1) to x",
+          "dot": "sprite(1).scriptInstanceList = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the scriptInstanceList of sprite 1 to x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the scriptInstanceList of sprite 1",
+          "dot": "x = the scriptInstanceList of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the scriptInstanceList of sprite 1 to x",
+          "dot": "the scriptInstanceList of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "scriptList",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).scriptList",
+          "dot": "x = sprite(1).scriptList",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the scriptList of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the scriptList of sprite(1) to x",
+          "dot": "sprite(1).scriptList = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the scriptList of sprite 1",
+          "dot": "x = the scriptList of sprite 1",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the scriptList of sprite(1)",
+          "canonical_dot": "x = sprite(1).scriptList"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the scriptList of sprite 1 to x",
+          "dot": "the scriptList of sprite 1 = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the scriptList of sprite(1) to x",
+          "canonical_dot": "sprite(1).scriptList = x"
+        }
+      ]
+    },
+    {
+      "name": "scriptNum",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "D7 prints the property without the (scriptNum of sprite N), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the scriptNum of sprite 1",
+          "dot": "x = the scriptNum of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).scriptNum",
+          "dot": "x = sprite(1).scriptNum",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the scriptNum of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the scriptNum of sprite(1) to x",
+          "dot": "sprite(1).scriptNum = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the scriptNum of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "skew",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).skew",
+          "dot": "x = sprite(1).skew",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the skew of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the skew of sprite(1) to x",
+          "dot": "sprite(1).skew = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "spriteNum",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "D7 prints the bare spriteNum, which D7 rejects as an undeclared variable (Variable used before assigned a value: compile probe, d7 win verbose and dot); the other lines read it",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the spriteNum of me",
+          "script_type": "behavior",
+          "dot": "x = the spriteNum of me",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_dot": "x = me.spriteNum"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).spriteNum",
+          "dot": "x = sprite(1).spriteNum",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the spriteNum of sprite(1)"
+        }
+      ]
+    },
+    {
+      "name": "stage",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "note": "no kind in D11.5; a Flash sprite property",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).stage",
+          "dot": "x = sprite(1).stage",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the stage of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the stage of sprite(1) to x",
+          "dot": "sprite(1).stage = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "startTime",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the startTime of sprite 1",
+          "dot": "x = the startTime of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d7": "set x to the startTime of sprite(1)"
+          },
+          "canonical_dot": "x = sprite(1).startTime"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the startTime of sprite 1 to x",
+          "dot": "the startTime of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d7": "set the startTime of sprite(1) to x"
+          },
+          "canonical_dot": "sprite(1).startTime = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).startTime",
+          "dot": "x = sprite(1).startTime",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the startTime of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the startTime of sprite(1) to x",
+          "dot": "sprite(1).startTime = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to sound(1).startTime",
+          "dot": "x = sound(1).startTime",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the startTime of sound(1)"
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set the startTime of sound(1) to x",
+          "dot": "sound(1).startTime = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "staticQuality",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "D7 prints the property without the (staticQuality of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the staticQuality of sprite 1",
+          "dot": "x = the staticQuality of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the staticQuality of sprite(1)",
+          "canonical_dot": "x = sprite(1).staticQuality"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the staticQuality of sprite 1 to x",
+          "dot": "the staticQuality of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the staticQuality of sprite(1) to x",
+          "canonical_dot": "sprite(1).staticQuality = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).staticQuality",
+          "dot": "x = sprite(1).staticQuality",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the staticQuality of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the staticQuality of sprite(1) to x",
+          "dot": "sprite(1).staticQuality = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "stopTime",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the stopTime of sprite 1",
+          "dot": "x = the stopTime of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d7": "set x to the stopTime of sprite(1)"
+          },
+          "canonical_dot": "x = sprite(1).stopTime"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the stopTime of sprite 1 to x",
+          "dot": "the stopTime of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d7": "set the stopTime of sprite(1) to x"
+          },
+          "canonical_dot": "sprite(1).stopTime = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).stopTime",
+          "dot": "x = sprite(1).stopTime",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the stopTime of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the stopTime of sprite(1) to x",
+          "dot": "sprite(1).stopTime = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "stretch",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the stretch of sprite 1",
+          "dot": "x = the stretch of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the stretch of sprite 1 to x",
+          "dot": "the stretch of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "tilt",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "D7 prints the property without the (tilt of sprite N), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the tilt of sprite 1",
+          "dot": "x = the tilt of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the tilt of sprite(1)",
+          "canonical_dot": "x = sprite(1).tilt"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the tilt of sprite 1 to x",
+          "dot": "the tilt of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the tilt of sprite(1) to x",
+          "canonical_dot": "sprite(1).tilt = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the tilt of sprite(1)",
+          "dot": "x = the tilt of sprite(1)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_dot": "x = sprite(1).tilt"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the tilt of sprite(1) to x",
+          "dot": "the tilt of sprite(1) = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_dot": "sprite(1).tilt = x"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to sprite(1).tilt",
+          "dot": "x = sprite(1).tilt",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the tilt of sprite(1)"
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set the tilt of sprite(1) to x",
+          "dot": "sprite(1).tilt = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "top",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the top of sprite 1",
+          "dot": "x = the top of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).top",
+          "dot": "x = sprite(1).top",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the top of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the top of sprite(1) to x",
+          "dot": "sprite(1).top = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the top of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "trackCount",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to trackCount(sprite 1)",
+          "dot": "x = trackCount(sprite 1)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to trackCount(sprite(1))",
+          "canonical_dot": "x = trackCount(sprite(1))"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).trackCount()",
+          "dot": "x = sprite(1).trackCount()",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "trackEnabled",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to trackEnabled(sprite 1, 5)",
+          "dot": "x = trackEnabled(sprite 1, 5)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to trackEnabled(sprite(1), 5)",
+          "canonical_dot": "x = trackEnabled(sprite(1), 5)"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).trackEnabled(5)",
+          "dot": "x = sprite(1).trackEnabled(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "trackNextKeyTime",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to trackNextKeyTime(sprite 1, 5)",
+          "dot": "x = trackNextKeyTime(sprite 1, 5)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to trackNextKeyTime(sprite(1), 5)",
+          "canonical_dot": "x = trackNextKeyTime(sprite(1), 5)"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).trackNextKeyTime(5)",
+          "dot": "x = sprite(1).trackNextKeyTime(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "trackNextSampleTime",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to trackNextSampleTime(sprite 1, 5)",
+          "dot": "x = trackNextSampleTime(sprite 1, 5)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to trackNextSampleTime(sprite(1), 5)",
+          "canonical_dot": "x = trackNextSampleTime(sprite(1), 5)"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).trackNextSampleTime(5)",
+          "dot": "x = sprite(1).trackNextSampleTime(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "trackPreviousKeyTime",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to trackPreviousKeyTime(sprite 1, 5)",
+          "dot": "x = trackPreviousKeyTime(sprite 1, 5)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to trackPreviousKeyTime(sprite(1), 5)",
+          "canonical_dot": "x = trackPreviousKeyTime(sprite(1), 5)"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).trackPreviousKeyTime(5)",
+          "dot": "x = sprite(1).trackPreviousKeyTime(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "trackPreviousSampleTime",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to trackPreviousSampleTime(sprite 1, 5)",
+          "dot": "x = trackPreviousSampleTime(sprite 1, 5)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to trackPreviousSampleTime(sprite(1), 5)",
+          "canonical_dot": "x = trackPreviousSampleTime(sprite(1), 5)"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).trackPreviousSampleTime(5)",
+          "dot": "x = sprite(1).trackPreviousSampleTime(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "trackStartTime",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to trackStartTime(sprite 1, 5)",
+          "dot": "x = trackStartTime(sprite 1, 5)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to trackStartTime(sprite(1), 5)",
+          "canonical_dot": "x = trackStartTime(sprite(1), 5)"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).trackStartTime(5)",
+          "dot": "x = sprite(1).trackStartTime(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "trackStopTime",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "note": "D7 prints a comma after sprite (book typo)",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to trackStopTime(sprite 1, 5)",
+          "dot": "x = trackStopTime(sprite 1, 5)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to trackStopTime(sprite(1), 5)",
+          "canonical_dot": "x = trackStopTime(sprite(1), 5)"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).trackStopTime(5)",
+          "dot": "x = sprite(1).trackStopTime(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "trackText",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to trackText(sprite 1, 5)",
+          "dot": "x = trackText(sprite 1, 5)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to trackText(sprite(1), 5)",
+          "canonical_dot": "x = trackText(sprite(1), 5)"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).trackText(5)",
+          "dot": "x = sprite(1).trackText(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "trackType",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to trackType(sprite 1, 5)",
+          "dot": "x = trackType(sprite 1, 5)",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to trackType(sprite(1), 5)",
+          "canonical_dot": "x = trackType(sprite(1), 5)"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).trackType(5)",
+          "dot": "x = sprite(1).trackType(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "trails",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the trails of sprite 1",
+          "dot": "x = the trails of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the trails of sprite 1 to x",
+          "dot": "the trails of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).trails",
+          "dot": "x = sprite(1).trails",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the trails of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the trails of sprite(1) to x",
+          "dot": "sprite(1).trails = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the trails of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "triggerCallback",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "D7 prints the property without the (triggerCallback of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the triggerCallback of sprite 1",
+          "dot": "x = the triggerCallback of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the triggerCallback of sprite(1)",
+          "canonical_dot": "x = sprite(1).triggerCallback"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the triggerCallback of sprite 1 to x",
+          "dot": "the triggerCallback of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the triggerCallback of sprite(1) to x",
+          "canonical_dot": "sprite(1).triggerCallback = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).triggerCallback",
+          "dot": "x = sprite(1).triggerCallback",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the triggerCallback of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the triggerCallback of sprite(1) to x",
+          "dot": "sprite(1).triggerCallback = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "tweened",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).tweened",
+          "dot": "x = sprite(1).tweened",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the tweened of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the tweened of sprite(1) to x",
+          "dot": "sprite(1).tweened = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the tweened of sprite 1 to x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the tweened of sprite 1",
+          "dot": "x = the tweened of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the tweened of sprite 1 to x",
+          "dot": "the tweened of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "type",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the type of sprite 1",
+          "dot": "x = the type of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the type of sprite 1 to x",
+          "dot": "the type of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).type",
+          "dot": "x = sprite(1).type",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the type of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the type of sprite(1) to x",
+          "dot": "sprite(1).type = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the type of sprite 1 to x"
+        }
+      ]
+    },
+    {
+      "name": "visible",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the visible of sprite 1",
+          "dot": "x = the visible of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d7": "set x to the visible of sprite(1)"
+          },
+          "canonical_dot": "x = sprite(1).visible"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the visible of sprite 1 to x",
+          "dot": "the visible of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d7": "set the visible of sprite(1) to x"
+          },
+          "canonical_dot": "sprite(1).visible = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).visible",
+          "dot": "x = sprite(1).visible",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the visible of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the visible of sprite(1) to x",
+          "dot": "sprite(1).visible = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "volume (property#sprite#2)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).volume",
+          "dot": "x = sprite(1).volume",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the volume of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the volume of sprite(1) to x",
+          "dot": "sprite(1).volume = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "volume (property#sprite#3)",
+      "kind": "property",
+      "versions": {
+        "min": "d11.5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sprite(1).volume",
+          "dot": "x = sprite(1).volume",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the volume of sprite(1)"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the volume of sprite(1) to x",
+          "dot": "sprite(1).volume = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "volume (property#sprite)",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the volume of sprite 1",
+          "dot": "x = the volume of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d7": "set x to the volume of sprite(1)"
+          },
+          "canonical_dot": "x = sprite(1).volume"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the volume of sprite 1 to x",
+          "dot": "the volume of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d7": "set the volume of sprite(1) to x"
+          },
+          "canonical_dot": "sprite(1).volume = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).volume",
+          "dot": "x = sprite(1).volume",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the volume of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the volume of sprite(1) to x",
+          "dot": "sprite(1).volume = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "warpMode",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "D7 prints the property without the (warpMode of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the warpMode of sprite 1",
+          "dot": "x = the warpMode of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the warpMode of sprite(1)",
+          "canonical_dot": "x = sprite(1).warpMode"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the warpMode of sprite 1 to x",
+          "dot": "the warpMode of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the warpMode of sprite(1) to x",
+          "canonical_dot": "sprite(1).warpMode = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to sprite(1).warpMode",
+          "dot": "x = sprite(1).warpMode",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the warpMode of sprite(1)"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the warpMode of sprite(1) to x",
+          "dot": "sprite(1).warpMode = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "width",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the width of sprite 1",
+          "dot": "x = the width of sprite 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the width of sprite 1 to x",
+          "dot": "the width of sprite 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    }
+  ]
+}

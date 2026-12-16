@@ -1,0 +1,7 @@
+on test20
+  [  0] pushint8 1 .............................. <1>
+  [  2] pushint8 32 ............................. <32>
+  [  4] get 6 ................................... <the scoreColor of sprite 1>
+  [  6] setlocal 0 .............................. x = the scoreColor of sprite 1
+  [  8] ret
+end

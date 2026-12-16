@@ -1,0 +1,13 @@
+on test11
+  [  0] pushint8 1 .............................. <1>
+  [  3] pusharglist 1 ........................... <1>
+  [  5] extcall 5 ............................... <sprite(1)>
+  [  7] getobjprop 24 ........................... <the nodeExitCallback of sprite(1)>
+  [  9] setlocal 0 .............................. set x to the nodeExitCallback of sprite(1)
+  [ 11] pushint8 1 .............................. <1>
+  [ 14] pusharglist 1 ........................... <1>
+  [ 16] extcall 5 ............................... <sprite(1)>
+  [ 18] getlocal 0 .............................. <x>
+  [ 20] setobjprop 24 ........................... set the nodeExitCallback of sprite(1) to x
+  [ 22] ret
+end

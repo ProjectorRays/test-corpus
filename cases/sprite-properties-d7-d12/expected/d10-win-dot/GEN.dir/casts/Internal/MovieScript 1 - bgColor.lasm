@@ -1,0 +1,35 @@
+on test1
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 1 ............................... <sprite(1)>
+  [  6] getobjprop 2 ............................ <sprite(1).bgColor>
+  [  8] setlocal 0 .............................. x = sprite(1).bgColor
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglist 1 ........................... <1>
+  [ 14] extcall 1 ............................... <sprite(1)>
+  [ 16] getlocal 0 .............................. <x>
+  [ 18] setobjprop 2 ............................ sprite(1).bgColor = x
+  [ 20] pushint8 1 .............................. <1>
+  [ 22] pusharglist 1 ........................... <1>
+  [ 24] extcall 1 ............................... <sprite(1)>
+  [ 26] getobjprop 2 ............................ <sprite(1).bgColor>
+  [ 28] setlocal 0 .............................. x = sprite(1).bgColor
+  [ 30] pushint8 1 .............................. <1>
+  [ 32] pusharglist 1 ........................... <1>
+  [ 34] extcall 1 ............................... <sprite(1)>
+  [ 36] getlocal 0 .............................. <x>
+  [ 38] setobjprop 2 ............................ sprite(1).bgColor = x
+  [ 40] getmovieprop 3 .......................... <the stage>
+  [ 42] getobjprop 2 ............................ <(the stage).bgColor>
+  [ 44] setlocal 0 .............................. x = (the stage).bgColor
+  [ 46] getmovieprop 3 .......................... <the stage>
+  [ 48] getlocal 0 .............................. <x>
+  [ 50] setobjprop 2 ............................ (the stage).bgColor = x
+  [ 52] getmovieprop 3 .......................... <the stage>
+  [ 54] getobjprop 2 ............................ <(the stage).bgColor>
+  [ 56] setlocal 0 .............................. x = (the stage).bgColor
+  [ 58] getmovieprop 3 .......................... <the stage>
+  [ 60] getlocal 0 .............................. <x>
+  [ 62] setobjprop 2 ............................ (the stage).bgColor = x
+  [ 64] ret
+end
