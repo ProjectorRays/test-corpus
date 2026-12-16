@@ -88,18 +88,18 @@
         {
           "id": "l1",
           "verbose": "on cuePassed me, a, b, c\n  nothing\nend",
+          "dot": "on cuePassed me, a, b, c\n  nothing\nend",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
           "canonical_verbose": {
             "d7": "on CuePassed me, a, b, c\n  nothing\nend",
             "d8": "on cuePassed me, a, b, c\n  nothing\nend"
           },
-          "dot": "on cuePassed me, a, b, c\n  nothing\nend",
           "canonical_dot": {
             "d7": "on CuePassed me, a, b, c\n  nothing\nend",
             "d8": "on cuePassed me, a, b, c\n  nothing\nend"
-          },
-          "versions": {
-            "min": "d7",
-            "max": "d12"
           }
         }
       ]
@@ -476,13 +476,13 @@
         {
           "id": "l1",
           "verbose": "on mouseUpOutside me\n  nothing\nend",
-          "canonical_verbose": "on mouseUpOutSide me\n  nothing\nend",
           "dot": "on mouseUpOutside me\n  nothing\nend",
-          "canonical_dot": "on mouseUpOutSide me\n  nothing\nend",
           "versions": {
             "min": "d7",
             "max": "d12"
-          }
+          },
+          "canonical_verbose": "on mouseUpOutSide me\n  nothing\nend",
+          "canonical_dot": "on mouseUpOutSide me\n  nothing\nend"
         }
       ]
     },
@@ -611,13 +611,13 @@
         {
           "id": "l1",
           "verbose": "on rightMousedown\n  nothing\nend",
-          "canonical_verbose": "on rightMouseDown\n  nothing\nend",
           "dot": "on rightMousedown\n  nothing\nend",
-          "canonical_dot": "on rightMouseDown\n  nothing\nend",
           "versions": {
             "min": "d5",
             "max": "d12"
-          }
+          },
+          "canonical_verbose": "on rightMouseDown\n  nothing\nend",
+          "canonical_dot": "on rightMouseDown\n  nothing\nend"
         }
       ]
     },
@@ -804,13 +804,13 @@
         {
           "id": "l1",
           "verbose": "on timeOut\n  nothing\nend",
-          "canonical_verbose": "on timeout\n  nothing\nend",
           "dot": "on timeOut\n  nothing\nend",
-          "canonical_dot": "on timeout\n  nothing\nend",
           "versions": {
             "min": "d5",
             "max": "d12"
-          }
+          },
+          "canonical_verbose": "on timeout\n  nothing\nend",
+          "canonical_dot": "on timeout\n  nothing\nend"
         }
       ]
     },

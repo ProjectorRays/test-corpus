@@ -2,26 +2,6 @@
   "area": "keywords",
   "entries": [
     {
-      "name": "@",
-      "kind": "operator",
-      "versions": {
-        "min": "d7",
-        "max": "d12"
-      },
-      "note": "@ starts a path inside a string; D7 compiles a bare @\"abc\" as a variable and rejects it as used before assigned (compile probe)",
-      "forms": [
-        {
-          "id": "l1",
-          "verbose": "set x to \"@/abc\"",
-          "dot": "x = \"@/abc\"",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          }
-        }
-      ]
-    },
-    {
       "name": "beginRecording",
       "kind": "keyword",
       "versions": {
@@ -160,27 +140,11 @@
       "name": "member",
       "kind": "keyword",
       "versions": {
-        "min": "d5",
+        "min": "d7",
         "max": "d12"
       },
-      "note": "D7 rejects the member 1 (Expected OF, compile probe): the two D5 forms end at D6.5",
+      "note": "D5 prints the member 1 and the member 1 of castLib 1, which D5 to D7 reject (Expected OF, compile probe, d5 to d6.5 win and mac, d7 win dot); the forms start with D7's member 1",
       "forms": [
-        {
-          "id": "l1",
-          "verbose": "set x to the member 1",
-          "versions": {
-            "min": "d5",
-            "max": "d6.5"
-          }
-        },
-        {
-          "id": "l2",
-          "verbose": "set x to the member 1 of castLib 1",
-          "versions": {
-            "min": "d5",
-            "max": "d6.5"
-          }
-        },
         {
           "id": "l3",
           "verbose": "set x to member 1",

@@ -15,15 +15,6 @@
       "external": false,
       "members": [
         {
-          "number": 1,
-          "name": "@",
-          "type": "movie",
-          "source": "m1.ls",
-          "covers": [
-            "keywords/@/l1"
-          ]
-        },
-        {
           "number": 2,
           "name": "member",
           "type": "movie",
