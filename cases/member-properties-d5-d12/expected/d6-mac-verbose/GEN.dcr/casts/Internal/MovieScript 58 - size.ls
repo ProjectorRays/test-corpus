@@ -1,0 +1,3 @@
+on test58
+  set x to the size of member 1
+end

@@ -1,0 +1,33 @@
+on test96
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 9 ............................... <sprite(1)>
+  [  6] getobjprop 197 .......................... <the mostRecentCuePoint of sprite(1)>
+  [  8] setlocal 0 .............................. set x to the mostRecentCuePoint of sprite(1)
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglist 1 ........................... <1>
+  [ 14] extcall 9 ............................... <sprite(1)>
+  [ 16] getlocal 0 .............................. <x>
+  [ 18] setobjprop 197 .......................... set the mostRecentCuePoint of sprite(1) to x
+  [ 20] pushint8 1 .............................. <1>
+  [ 22] pusharglist 1 ........................... <1>
+  [ 24] extcall 9 ............................... <sprite(1)>
+  [ 26] getobjprop 197 .......................... <the mostRecentCuePoint of sprite(1)>
+  [ 28] setlocal 0 .............................. set x to the mostRecentCuePoint of sprite(1)
+  [ 30] pushint8 1 .............................. <1>
+  [ 32] pusharglist 1 ........................... <1>
+  [ 34] extcall 9 ............................... <sprite(1)>
+  [ 36] getlocal 0 .............................. <x>
+  [ 38] setobjprop 197 .......................... set the mostRecentCuePoint of sprite(1) to x
+  [ 40] pushint8 5 .............................. <5>
+  [ 42] pusharglist 1 ........................... <5>
+  [ 44] extcall 198 ............................. <sound(5)>
+  [ 46] getobjprop 197 .......................... <the mostRecentCuePoint of sound(5)>
+  [ 48] setlocal 0 .............................. set x to the mostRecentCuePoint of sound(5)
+  [ 50] pushint8 5 .............................. <5>
+  [ 52] pusharglist 1 ........................... <5>
+  [ 54] extcall 198 ............................. <sound(5)>
+  [ 56] getlocal 0 .............................. <x>
+  [ 58] setobjprop 197 .......................... set the mostRecentCuePoint of sound(5) to x
+  [ 60] ret
+end

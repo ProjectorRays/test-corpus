@@ -1,0 +1,6 @@
+on test16
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 34 ........................... <x.bottomSpacing>
+  [  5] setlocal 0 .............................. x = x.bottomSpacing
+  [  7] ret
+end

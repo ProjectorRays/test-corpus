@@ -1,0 +1,23 @@
+on test78
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 1 ............................... <member 1>
+  [  6] getobjprop 162 .......................... <the isVRMovie of member 1>
+  [  8] setlocal 0 .............................. set x to the isVRMovie of member 1
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglist 1 ........................... <1>
+  [ 14] extcall 1 ............................... <member 1>
+  [ 16] getobjprop 162 .......................... <the isVRMovie of member 1>
+  [ 18] setlocal 0 .............................. set x to the isVRMovie of member 1
+  [ 20] pushint8 1 .............................. <1>
+  [ 22] pusharglist 1 ........................... <1>
+  [ 24] extcall 9 ............................... <sprite(1)>
+  [ 26] getobjprop 162 .......................... <the isVRMovie of sprite(1)>
+  [ 28] setlocal 0 .............................. set x to the isVRMovie of sprite(1)
+  [ 30] pushint8 1 .............................. <1>
+  [ 32] pusharglist 1 ........................... <1>
+  [ 34] extcall 9 ............................... <sprite(1)>
+  [ 36] getobjprop 162 .......................... <the isVRMovie of sprite(1)>
+  [ 38] setlocal 0 .............................. set x to the isVRMovie of sprite(1)
+  [ 40] ret
+end

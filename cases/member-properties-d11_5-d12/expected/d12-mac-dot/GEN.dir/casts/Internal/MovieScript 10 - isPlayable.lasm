@@ -1,0 +1,13 @@
+on test10
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 1 ............................... <member("abc")>
+  [  6] getobjprop 22 ........................... <member("abc").isPlayable>
+  [  8] setlocal 0 .............................. x = member("abc").isPlayable
+  [ 10] pushcons 0 .............................. <"abc">
+  [ 12] pusharglist 1 ........................... <"abc">
+  [ 14] extcall 3 ............................... <sprite("abc")>
+  [ 16] getobjprop 22 ........................... <sprite("abc").isPlayable>
+  [ 18] setlocal 0 .............................. x = sprite("abc").isPlayable
+  [ 20] ret
+end

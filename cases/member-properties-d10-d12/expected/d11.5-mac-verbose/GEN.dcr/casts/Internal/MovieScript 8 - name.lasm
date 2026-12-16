@@ -1,0 +1,29 @@
+on test8
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 14 .............................. <castLib 1>
+  [  6] getobjprop 15 ........................... <the name of castLib 1>
+  [  8] setlocal 0 .............................. set x to the name of castLib 1
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglist 1 ........................... <1>
+  [ 14] extcall 14 .............................. <castLib 1>
+  [ 16] getlocal 0 .............................. <x>
+  [ 18] setobjprop 15 ........................... set the name of castLib 1 to x
+  [ 20] gettoplevelprop 9 ....................... <_movie>
+  [ 22] getobjprop 15 ........................... <the name of _movie>
+  [ 24] setlocal 0 .............................. set x to the name of _movie
+  [ 26] gettoplevelprop 9 ....................... <_movie>
+  [ 28] getlocal 0 .............................. <x>
+  [ 30] setobjprop 15 ........................... set the name of _movie to x
+  [ 32] pushcons 0 .............................. <"abc">
+  [ 34] pusharglist 1 ........................... <"abc">
+  [ 36] extcall 16 .............................. <window "abc">
+  [ 38] getobjprop 15 ........................... <the name of window "abc">
+  [ 40] setlocal 0 .............................. set x to the name of window "abc"
+  [ 42] pushcons 0 .............................. <"abc">
+  [ 44] pusharglist 1 ........................... <"abc">
+  [ 46] extcall 16 .............................. <window "abc">
+  [ 48] getlocal 0 .............................. <x>
+  [ 50] setobjprop 15 ........................... set the name of window "abc" to x
+  [ 52] ret
+end

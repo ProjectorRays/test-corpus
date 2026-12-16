@@ -1,0 +1,9 @@
+on test6
+  [  0] gettoplevelprop 9 ....................... <_movie>
+  [  2] getobjprop 10 ........................... <_movie.imageCompression>
+  [  4] setlocal 0 .............................. x = _movie.imageCompression
+  [  6] gettoplevelprop 9 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 10 ........................... _movie.imageCompression = x
+  [ 12] ret
+end

@@ -1,0 +1,8 @@
+on test2
+  [  0] pushint8 1 .............................. <1>
+  [  3] pusharglist 1 ........................... <1>
+  [  5] extcall 4 ............................... <member(1)>
+  [  7] getobjprop 5 ............................ <member(1).transitionType>
+  [  9] setlocal 0 .............................. x = member(1).transitionType
+  [ 11] ret
+end

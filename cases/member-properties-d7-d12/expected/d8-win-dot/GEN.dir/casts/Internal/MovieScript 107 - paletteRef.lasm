@@ -1,0 +1,7 @@
+on test107
+  [  0] getmovieprop 220 ........................ <the paletteRef>
+  [  3] setlocal 0 .............................. x = the paletteRef
+  [  5] getlocal 0 .............................. <x>
+  [  7] setmovieprop 220 ........................ the paletteRef = x
+  [ 10] ret
+end

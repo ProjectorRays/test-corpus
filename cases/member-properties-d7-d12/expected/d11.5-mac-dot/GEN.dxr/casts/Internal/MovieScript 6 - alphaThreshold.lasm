@@ -1,0 +1,18 @@
+on test6
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 1 ............................... <member(1)>
+  [  6] getobjprop 14 ........................... <member(1).alphaThreshold>
+  [  8] setlocal 0 .............................. x = member(1).alphaThreshold
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglist 1 ........................... <1>
+  [ 14] extcall 1 ............................... <member(1)>
+  [ 16] getobjprop 14 ........................... <member(1).alphaThreshold>
+  [ 18] setlocal 0 .............................. x = member(1).alphaThreshold
+  [ 20] pushint8 1 .............................. <1>
+  [ 22] pusharglist 1 ........................... <1>
+  [ 24] extcall 1 ............................... <member(1)>
+  [ 26] getlocal 0 .............................. <x>
+  [ 28] setobjprop 14 ........................... member(1).alphaThreshold = x
+  [ 30] ret
+end

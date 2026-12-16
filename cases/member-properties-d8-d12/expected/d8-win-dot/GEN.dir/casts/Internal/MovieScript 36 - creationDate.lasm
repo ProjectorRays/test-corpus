@@ -1,0 +1,13 @@
+on test36
+  [  0] pushint8 1 .............................. <1>
+  [  3] pusharglist 1 ........................... <1>
+  [  5] extcall 1 ............................... <member(1)>
+  [  7] getobjprop 73 ........................... <member(1).creationDate>
+  [ 10] setlocal 0 .............................. x = member(1).creationDate
+  [ 12] pushint8 1 .............................. <1>
+  [ 15] pusharglist 1 ........................... <1>
+  [ 17] extcall 1 ............................... <member(1)>
+  [ 19] getobjprop 73 ........................... <member(1).creationDate>
+  [ 22] setlocal 0 .............................. x = member(1).creationDate
+  [ 24] ret
+end

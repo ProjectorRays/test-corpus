@@ -1,0 +1,6 @@
+on test44
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 91 ........................... <the depth of x>
+  [  5] setlocal 0 .............................. set x to the depth of x
+  [  7] ret
+end

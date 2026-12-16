@@ -1,0 +1,8 @@
+on test117
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 54 .............................. <sound(1)>
+  [  6] getobjprop 239 .......................... <the sampleRate of sound(1)>
+  [  8] setlocal 0 .............................. set x to the sampleRate of sound(1)
+  [ 10] ret
+end

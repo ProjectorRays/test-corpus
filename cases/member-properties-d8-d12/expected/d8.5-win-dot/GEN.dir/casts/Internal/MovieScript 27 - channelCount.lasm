@@ -1,0 +1,8 @@
+on test27
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 54 .............................. <sound(1)>
+  [  6] getobjprop 55 ........................... <sound(1).channelCount>
+  [  8] setlocal 0 .............................. x = sound(1).channelCount
+  [ 10] ret
+end

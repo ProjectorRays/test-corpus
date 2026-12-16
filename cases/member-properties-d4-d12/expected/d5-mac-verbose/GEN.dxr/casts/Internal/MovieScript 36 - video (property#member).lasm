@@ -1,0 +1,9 @@
+on test36
+  [  0] pushint8 1 .............................. <1>
+  [  2] getobjprop 64 ........................... <the video of 1>
+  [  4] setlocal 0 .............................. set x to the video of 1
+  [  6] pushint8 1 .............................. <1>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 64 ........................... set the video of 1 to x
+  [ 12] ret
+end

@@ -1,0 +1,8 @@
+on test7
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 3 ............................... <sprite(1)>
+  [  6] getobjprop 16 ........................... <the height of sprite(1)>
+  [  8] setlocal 0 .............................. set x to the height of sprite(1)
+  [ 10] ret
+end

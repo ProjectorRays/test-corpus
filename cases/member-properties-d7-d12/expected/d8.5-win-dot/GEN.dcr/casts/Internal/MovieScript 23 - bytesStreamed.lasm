@@ -1,0 +1,13 @@
+on test23
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 1 ............................... <member(1)>
+  [  6] getobjprop 48 ........................... <member(1).bytesStreamed>
+  [  8] setlocal 0 .............................. x = member(1).bytesStreamed
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglist 1 ........................... <1>
+  [ 14] extcall 1 ............................... <member(1)>
+  [ 16] getobjprop 48 ........................... <member(1).bytesStreamed>
+  [ 18] setlocal 0 .............................. x = member(1).bytesStreamed
+  [ 20] ret
+end

@@ -1,0 +1,6 @@
+on test81
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 168 .......................... <x.leftIndent>
+  [  5] setlocal 0 .............................. x = x.leftIndent
+  [  7] ret
+end

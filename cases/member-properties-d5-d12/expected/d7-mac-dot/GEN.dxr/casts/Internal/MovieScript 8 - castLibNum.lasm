@@ -1,0 +1,7 @@
+on test8
+  [  0] pushint8 1 .............................. <1>
+  [  3] pushint8 36 ............................. <36>
+  [  6] get 6 ................................... <the castLibNum of sprite 1>
+  [  8] setlocal 0 .............................. x = the castLibNum of sprite 1
+  [ 10] ret
+end

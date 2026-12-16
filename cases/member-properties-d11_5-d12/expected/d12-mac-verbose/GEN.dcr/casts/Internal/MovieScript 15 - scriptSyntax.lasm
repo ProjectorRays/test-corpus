@@ -1,0 +1,8 @@
+on test15
+  [  0] pushint8 5 .............................. <5>
+  [  2] pusharglist 1 ........................... <5>
+  [  4] extcall 1 ............................... <member 5>
+  [  6] getobjprop 32 ........................... <the scriptSyntax of member 5>
+  [  8] setlocal 0 .............................. set x to the scriptSyntax of member 5
+  [ 10] ret
+end

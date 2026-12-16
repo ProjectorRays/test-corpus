@@ -1,0 +1,6 @@
+on test72
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 150 .......................... <the hyperlinkRange of x>
+  [  4] setlocal 0 .............................. set x to the hyperlinkRange of x
+  [  6] ret
+end

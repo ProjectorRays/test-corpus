@@ -1,0 +1,9 @@
+on test14
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 1 ............................... <member 1>
+  [  6] getchainedprop 22 ....................... <the image of member 1>
+  [  8] getobjprop 25 ........................... <the width of the image of member 1>
+  [ 10] setlocal 0 .............................. set x to the width of the image of member 1
+  [ 12] ret
+end

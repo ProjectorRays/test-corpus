@@ -1,0 +1,6 @@
+on test71
+  [  0] getlocal 0 .............................. <x>
+  [  2] getobjprop 148 .......................... <x.hyperlink>
+  [  4] setlocal 0 .............................. x = x.hyperlink
+  [  6] ret
+end

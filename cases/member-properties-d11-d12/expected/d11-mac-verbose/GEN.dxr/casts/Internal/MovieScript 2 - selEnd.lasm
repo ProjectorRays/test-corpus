@@ -1,0 +1,9 @@
+on test2
+  [  0] gettoplevelprop 5 ....................... <_movie>
+  [  2] getobjprop 6 ............................ <the selEnd of _movie>
+  [  4] setlocal 0 .............................. set x to the selEnd of _movie
+  [  6] gettoplevelprop 5 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 6 ............................ set the selEnd of _movie to x
+  [ 12] ret
+end

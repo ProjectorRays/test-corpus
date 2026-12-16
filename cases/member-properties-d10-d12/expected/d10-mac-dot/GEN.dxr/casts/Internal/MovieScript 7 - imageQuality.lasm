@@ -1,0 +1,9 @@
+on test7
+  [  0] gettoplevelprop 9 ....................... <_movie>
+  [  2] getobjprop 12 ........................... <_movie.imageQuality>
+  [  4] setlocal 0 .............................. x = _movie.imageQuality
+  [  6] gettoplevelprop 9 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 12 ........................... _movie.imageQuality = x
+  [ 12] ret
+end

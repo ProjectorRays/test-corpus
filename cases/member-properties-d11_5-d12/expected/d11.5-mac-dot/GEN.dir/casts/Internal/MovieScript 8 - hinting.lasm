@@ -1,0 +1,13 @@
+on test8
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 1 ............................... <member("abc")>
+  [  6] getobjprop 18 ........................... <member("abc").hinting>
+  [  8] setlocal 0 .............................. x = member("abc").hinting
+  [ 10] pushcons 0 .............................. <"abc">
+  [ 12] pusharglist 1 ........................... <"abc">
+  [ 14] extcall 1 ............................... <member("abc")>
+  [ 16] getlocal 0 .............................. <x>
+  [ 18] setobjprop 18 ........................... member("abc").hinting = x
+  [ 20] ret
+end

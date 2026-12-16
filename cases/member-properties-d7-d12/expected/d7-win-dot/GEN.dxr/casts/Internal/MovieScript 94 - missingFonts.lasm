@@ -1,0 +1,8 @@
+on test94
+  [  0] pushint8 1 .............................. <1>
+  [  3] pusharglist 1 ........................... <1>
+  [  5] extcall 1 ............................... <member(1)>
+  [  7] getobjprop 193 .......................... <member(1).missingFonts>
+  [ 10] setlocal 0 .............................. x = member(1).missingFonts
+  [ 12] ret
+end

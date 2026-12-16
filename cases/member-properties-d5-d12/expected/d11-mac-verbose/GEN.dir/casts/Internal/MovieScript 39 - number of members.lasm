@@ -1,0 +1,7 @@
+on test39
+  [  0] pushint8 1 .............................. <1>
+  [  2] pushint8 2 .............................. <2>
+  [  4] get 8 ................................... <the number of castMembers of castLib 1>
+  [  6] setlocal 0 .............................. set x to the number of castMembers of castLib 1
+  [  8] ret
+end

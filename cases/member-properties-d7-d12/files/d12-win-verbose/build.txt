@@ -1,0 +1,6 @@
+variant d12-win-verbose
+guest win7
+os Windows 7
+director 12.0.2
+afterburner -
+file_version 1951 (1200)

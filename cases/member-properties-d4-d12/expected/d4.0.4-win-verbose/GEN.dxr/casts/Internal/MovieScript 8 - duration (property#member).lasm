@@ -1,0 +1,7 @@
+on test8
+  [  0] pushint8 1 .............................. <1>
+  [  2] pushint8 13 ............................. <13>
+  [  4] get 13 .................................. <the duration of cast 1>
+  [  6] setlocal 0 .............................. set x to the duration of cast 1
+  [  8] ret
+end
