@@ -1,0 +1,9 @@
+on test24
+  [  0] gettoplevelprop 14 ...................... <_system>
+  [  2] getobjprop 48 ........................... <the colorDepth of _system>
+  [  4] setlocal 0 .............................. set x to the colorDepth of _system
+  [  6] gettoplevelprop 14 ...................... <_system>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 48 ........................... set the colorDepth of _system to x
+  [ 12] ret
+end

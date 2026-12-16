@@ -1,0 +1,9 @@
+on test74
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 150 .......................... <the preloadEventAbort of _movie>
+  [  4] setlocal 0 .............................. set x to the preloadEventAbort of _movie
+  [  6] gettoplevelprop 8 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 150 .......................... set the preloadEventAbort of _movie to x
+  [ 12] ret
+end

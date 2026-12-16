@@ -1,0 +1,9 @@
+on test1
+  [  0] gettoplevelprop 1 ....................... <_player>
+  [  2] getobjprop 2 ............................ <_player.itemDelimiter>
+  [  4] setlocal 0 .............................. x = _player.itemDelimiter
+  [  6] gettoplevelprop 1 ....................... <_player>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 2 ............................ _player.itemDelimiter = x
+  [ 12] ret
+end

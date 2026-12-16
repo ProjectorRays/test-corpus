@@ -1,0 +1,7 @@
+on test22
+  [  0] getmovieprop 44 ......................... <the movieXtraList>
+  [  2] setlocal 0 .............................. x = the movieXtraList
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 44 ......................... the movieXtraList = x
+  [  8] ret
+end

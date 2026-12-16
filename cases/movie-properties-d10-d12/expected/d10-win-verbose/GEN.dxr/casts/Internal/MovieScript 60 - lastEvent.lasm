@@ -1,0 +1,6 @@
+on test60
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 121 .......................... <the lastEvent of _player>
+  [  4] setlocal 0 .............................. set x to the lastEvent of _player
+  [  6] ret
+end

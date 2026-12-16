@@ -1,0 +1,9 @@
+on test17
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 34 ........................... <_movie.allowVolumeControl>
+  [  4] setlocal 0 .............................. x = _movie.allowVolumeControl
+  [  6] gettoplevelprop 8 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 34 ........................... _movie.allowVolumeControl = x
+  [ 12] ret
+end

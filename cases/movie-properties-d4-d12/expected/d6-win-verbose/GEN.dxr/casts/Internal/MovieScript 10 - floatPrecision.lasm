@@ -1,0 +1,9 @@
+on test10
+  [  0] pushzero ................................ <0>
+  [  1] get 0 ................................... <the floatPrecision>
+  [  3] setlocal 0 .............................. set x to the floatPrecision
+  [  5] getlocal 0 .............................. <x>
+  [  7] pushzero ................................ <0>
+  [  8] set 0 ................................... set the floatPrecision to x
+  [ 10] ret
+end

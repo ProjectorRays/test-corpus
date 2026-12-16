@@ -1,0 +1,7 @@
+on test25
+  [  0] getmovieprop 36 ......................... <the preloadEventAbort>
+  [  2] setlocal 0 .............................. set x to the preloadEventAbort
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 36 ......................... set the preloadEventAbort to x
+  [  8] ret
+end

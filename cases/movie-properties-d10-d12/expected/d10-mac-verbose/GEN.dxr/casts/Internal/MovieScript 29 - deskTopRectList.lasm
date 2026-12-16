@@ -1,0 +1,6 @@
+on test29
+  [  0] gettoplevelprop 14 ...................... <_system>
+  [  2] getobjprop 58 ........................... <the desktopRectList of _system>
+  [  4] setlocal 0 .............................. set x to the desktopRectList of _system
+  [  6] ret
+end

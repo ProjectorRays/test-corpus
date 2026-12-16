@@ -1,0 +1,5 @@
+on test28
+  [  0] getmovieprop 55 ......................... <the organizationName>
+  [  3] setlocal 0 .............................. x = the organizationName
+  [  5] ret
+end

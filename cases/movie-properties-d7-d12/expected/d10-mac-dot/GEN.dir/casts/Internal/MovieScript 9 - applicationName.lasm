@@ -1,0 +1,5 @@
+on test9
+  [  0] getmovieprop 18 ......................... <the applicationName>
+  [  2] setlocal 0 .............................. x = the applicationName
+  [  4] ret
+end

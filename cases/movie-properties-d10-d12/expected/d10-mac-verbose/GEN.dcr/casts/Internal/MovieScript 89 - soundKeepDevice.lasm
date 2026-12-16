@@ -1,0 +1,9 @@
+on test89
+  [  0] gettoplevelprop 12 ...................... <_sound>
+  [  2] getobjprop 180 .......................... <the soundKeepDevice of _sound>
+  [  4] setlocal 0 .............................. set x to the soundKeepDevice of _sound
+  [  6] gettoplevelprop 12 ...................... <_sound>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 180 .......................... set the soundKeepDevice of _sound to x
+  [ 12] ret
+end

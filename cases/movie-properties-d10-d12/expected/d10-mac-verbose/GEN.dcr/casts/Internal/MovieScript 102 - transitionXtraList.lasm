@@ -1,0 +1,6 @@
+on test102
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 206 .......................... <the transitionXtraList of _player>
+  [  4] setlocal 0 .............................. set x to the transitionXtraList of _player
+  [  6] ret
+end

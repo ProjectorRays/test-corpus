@@ -1,0 +1,6 @@
+on test25
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 50 ........................... <_movie.copyrightInfo>
+  [  4] setlocal 0 .............................. x = _movie.copyrightInfo
+  [  6] ret
+end

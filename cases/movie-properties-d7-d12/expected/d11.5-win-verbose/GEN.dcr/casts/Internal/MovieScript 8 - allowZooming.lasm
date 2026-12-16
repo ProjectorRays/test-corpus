@@ -1,0 +1,7 @@
+on test8
+  [  0] getmovieprop 16 ......................... <the allowZooming>
+  [  2] setlocal 0 .............................. set x to the allowZooming
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 16 ......................... set the allowZooming to x
+  [  8] ret
+end

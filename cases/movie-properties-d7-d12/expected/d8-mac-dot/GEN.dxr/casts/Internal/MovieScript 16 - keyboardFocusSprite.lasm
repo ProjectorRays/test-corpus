@@ -1,0 +1,7 @@
+on test16
+  [  0] getmovieprop 32 ......................... <the keyboardFocusSprite>
+  [  3] setlocal 0 .............................. x = the keyboardFocusSprite
+  [  5] getlocal 0 .............................. <x>
+  [  7] setmovieprop 32 ......................... the keyboardFocusSprite = x
+  [ 10] ret
+end

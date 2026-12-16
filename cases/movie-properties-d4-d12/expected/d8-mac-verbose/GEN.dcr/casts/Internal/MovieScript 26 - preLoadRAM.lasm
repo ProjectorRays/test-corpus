@@ -1,0 +1,7 @@
+on test26
+  [  0] getmovieprop 38 ......................... <the preloadRam>
+  [  3] setlocal 0 .............................. set x to the preloadRam
+  [  5] getlocal 0 .............................. <x>
+  [  7] setmovieprop 38 ......................... set the preloadRam to x
+  [ 10] ret
+end

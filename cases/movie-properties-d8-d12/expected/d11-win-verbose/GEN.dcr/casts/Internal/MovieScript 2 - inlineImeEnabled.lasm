@@ -1,0 +1,7 @@
+on test2
+  [  0] getmovieprop 4 .......................... <the inlineImeEnabled>
+  [  2] setlocal 0 .............................. set x to the inlineImeEnabled
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 4 .......................... set the inlineImeEnabled to x
+  [  8] ret
+end

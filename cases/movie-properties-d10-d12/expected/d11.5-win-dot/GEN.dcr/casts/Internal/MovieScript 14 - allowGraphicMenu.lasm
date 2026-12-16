@@ -1,0 +1,9 @@
+on test14
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 28 ........................... <_movie.allowGraphicMenu>
+  [  4] setlocal 0 .............................. x = _movie.allowGraphicMenu
+  [  6] gettoplevelprop 8 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 28 ........................... _movie.allowGraphicMenu = x
+  [ 12] ret
+end

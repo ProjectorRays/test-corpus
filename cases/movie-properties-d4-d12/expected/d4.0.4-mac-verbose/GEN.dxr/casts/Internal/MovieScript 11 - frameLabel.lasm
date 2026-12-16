@@ -1,0 +1,7 @@
+on test11
+  [  0] getmovieprop 13 ......................... <the frameLabel>
+  [  2] setlocal 0 .............................. set x to the frameLabel
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 13 ......................... set the frameLabel to x
+  [  8] ret
+end

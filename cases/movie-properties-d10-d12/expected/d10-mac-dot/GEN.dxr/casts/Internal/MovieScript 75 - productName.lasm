@@ -1,0 +1,6 @@
+on test75
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 152 .......................... <_player.productName>
+  [  4] setlocal 0 .............................. x = _player.productName
+  [  6] ret
+end

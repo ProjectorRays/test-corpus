@@ -1,0 +1,7 @@
+on test23
+  [  0] getmovieprop 47 ......................... <the updateLock>
+  [  2] setlocal 0 .............................. set x to the updateLock
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 47 ......................... set the updateLock to x
+  [  8] ret
+end

@@ -1,0 +1,5 @@
+on test17
+  [  0] getmovieprop 34 ......................... <the lastChannel>
+  [  3] setlocal 0 .............................. set x to the lastChannel
+  [  5] ret
+end

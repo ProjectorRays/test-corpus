@@ -1,0 +1,5 @@
+on test13
+  [  0] getmovieprop 25 ......................... <the timeOutList>
+  [  2] setlocal 0 .............................. x = the timeOutList
+  [  4] ret
+end

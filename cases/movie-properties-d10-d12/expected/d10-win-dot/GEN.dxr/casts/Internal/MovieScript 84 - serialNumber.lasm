@@ -1,0 +1,6 @@
+on test84
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 170 .......................... <_player.serialNumber>
+  [  4] setlocal 0 .............................. x = _player.serialNumber
+  [  6] ret
+end

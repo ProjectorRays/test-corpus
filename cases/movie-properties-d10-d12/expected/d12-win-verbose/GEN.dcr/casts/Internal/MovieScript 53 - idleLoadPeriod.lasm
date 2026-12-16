@@ -1,0 +1,9 @@
+on test53
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 107 .......................... <the idleLoadPeriod of _movie>
+  [  4] setlocal 0 .............................. set x to the idleLoadPeriod of _movie
+  [  6] gettoplevelprop 8 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 107 .......................... set the idleLoadPeriod of _movie to x
+  [ 12] ret
+end

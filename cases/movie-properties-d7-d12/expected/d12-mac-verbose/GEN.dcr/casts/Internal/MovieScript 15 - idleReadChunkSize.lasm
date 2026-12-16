@@ -1,0 +1,7 @@
+on test15
+  [  0] getmovieprop 30 ......................... <the idleReadChunkSize>
+  [  2] setlocal 0 .............................. set x to the idleReadChunkSize
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 30 ......................... set the idleReadChunkSize to x
+  [  8] ret
+end

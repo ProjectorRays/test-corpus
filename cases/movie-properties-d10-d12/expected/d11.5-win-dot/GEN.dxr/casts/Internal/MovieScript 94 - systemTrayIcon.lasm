@@ -1,0 +1,21 @@
+on test94
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getchainedprop 64 ....................... <_movie.displayTemplate>
+  [  4] getobjprop 190 .......................... <_movie.displayTemplate.systemTrayIcon>
+  [  6] setlocal 0 .............................. x = _movie.displayTemplate.systemTrayIcon
+  [  8] gettoplevelprop 8 ....................... <_movie>
+  [ 10] getchainedprop 64 ....................... <_movie.displayTemplate>
+  [ 12] getlocal 0 .............................. <x>
+  [ 14] setobjprop 190 .......................... _movie.displayTemplate.systemTrayIcon = x
+  [ 16] pushcons 0 .............................. <"abc">
+  [ 18] pusharglist 1 ........................... <"abc">
+  [ 20] extcall 67 .............................. <window("abc")>
+  [ 22] getobjprop 190 .......................... <window("abc").systemTrayIcon>
+  [ 24] setlocal 0 .............................. x = window("abc").systemTrayIcon
+  [ 26] pushcons 0 .............................. <"abc">
+  [ 28] pusharglist 1 ........................... <"abc">
+  [ 30] extcall 67 .............................. <window("abc")>
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] setobjprop 190 .......................... window("abc").systemTrayIcon = x
+  [ 36] ret
+end

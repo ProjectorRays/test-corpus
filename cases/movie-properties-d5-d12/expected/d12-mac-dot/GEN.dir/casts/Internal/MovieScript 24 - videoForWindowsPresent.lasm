@@ -1,0 +1,6 @@
+on test24
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 49 ........................... <the videoForWindowsPresent>
+  [  4] setlocal 0 .............................. x = the videoForWindowsPresent
+  [  6] ret
+end

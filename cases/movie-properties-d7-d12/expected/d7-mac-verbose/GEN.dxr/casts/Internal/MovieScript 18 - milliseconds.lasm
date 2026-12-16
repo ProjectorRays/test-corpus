@@ -1,0 +1,5 @@
+on test18
+  [  0] getmovieprop 36 ......................... <the milliSeconds>
+  [  3] setlocal 0 .............................. set x to the milliSeconds
+  [  5] ret
+end

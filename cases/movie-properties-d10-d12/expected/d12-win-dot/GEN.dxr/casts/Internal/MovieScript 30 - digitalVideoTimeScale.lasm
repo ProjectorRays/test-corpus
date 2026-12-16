@@ -1,0 +1,9 @@
+on test30
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 60 ........................... <_player.digitalVideoTimeScale>
+  [  4] setlocal 0 .............................. x = _player.digitalVideoTimeScale
+  [  6] gettoplevelprop 10 ...................... <_player>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 60 ........................... _player.digitalVideoTimeScale = x
+  [ 12] ret
+end

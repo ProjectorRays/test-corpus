@@ -1,0 +1,7 @@
+on test28
+  [  0] getmovieprop 42 ......................... <the romanLingo>
+  [  3] setlocal 0 .............................. x = the romanLingo
+  [  5] getlocal 0 .............................. <x>
+  [  7] setmovieprop 42 ......................... the romanLingo = x
+  [ 10] ret
+end

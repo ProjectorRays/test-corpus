@@ -1,0 +1,9 @@
+on test79
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 160 .......................... <the safePlayer of _player>
+  [  4] setlocal 0 .............................. set x to the safePlayer of _player
+  [  6] gettoplevelprop 10 ...................... <_player>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 160 .......................... set the safePlayer of _player to x
+  [ 12] ret
+end

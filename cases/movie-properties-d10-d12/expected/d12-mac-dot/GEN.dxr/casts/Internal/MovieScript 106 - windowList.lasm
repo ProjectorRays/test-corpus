@@ -1,0 +1,6 @@
+on test106
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 214 .......................... <_player.windowList>
+  [  4] setlocal 0 .............................. x = _player.windowList
+  [  6] ret
+end

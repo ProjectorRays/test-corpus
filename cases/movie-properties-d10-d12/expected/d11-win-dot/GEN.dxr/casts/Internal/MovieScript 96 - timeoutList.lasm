@@ -1,0 +1,6 @@
+on test96
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 194 .......................... <_movie.timeoutList>
+  [  4] setlocal 0 .............................. x = _movie.timeoutList
+  [  6] ret
+end

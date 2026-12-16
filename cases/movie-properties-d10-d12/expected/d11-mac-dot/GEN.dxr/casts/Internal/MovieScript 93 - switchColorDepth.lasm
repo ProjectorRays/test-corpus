@@ -1,0 +1,9 @@
+on test93
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 188 .......................... <_player.switchColorDepth>
+  [  4] setlocal 0 .............................. x = _player.switchColorDepth
+  [  6] gettoplevelprop 10 ...................... <_player>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 188 .......................... _player.switchColorDepth = x
+  [ 12] ret
+end

@@ -1,0 +1,6 @@
+on test63
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 127 .......................... <_player.mediaXtraList>
+  [  4] setlocal 0 .............................. x = _player.mediaXtraList
+  [  6] ret
+end

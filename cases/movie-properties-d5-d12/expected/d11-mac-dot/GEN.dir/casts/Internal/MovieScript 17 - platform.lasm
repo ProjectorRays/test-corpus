@@ -1,0 +1,5 @@
+on test17
+  [  0] getmovieprop 35 ......................... <the platform>
+  [  2] setlocal 0 .............................. x = the platform
+  [  4] ret
+end

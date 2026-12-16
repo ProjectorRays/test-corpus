@@ -1,0 +1,6 @@
+on test105
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 212 .......................... <the userName of _player>
+  [  4] setlocal 0 .............................. set x to the userName of _player
+  [  6] ret
+end

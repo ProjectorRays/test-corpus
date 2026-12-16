@@ -1,0 +1,6 @@
+on test27
+  [  0] pushint8 5 .............................. <5>
+  [  2] get 8 ................................... <the number of xtras>
+  [  4] setlocal 0 .............................. x = the number of xtras
+  [  6] ret
+end

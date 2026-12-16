@@ -1,0 +1,6 @@
+on test27
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 54 ........................... <_player.currentSpriteNum>
+  [  4] setlocal 0 .............................. x = _player.currentSpriteNum
+  [  6] ret
+end

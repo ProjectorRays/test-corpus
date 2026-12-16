@@ -1,0 +1,7 @@
+on test1
+  [  0] getmovieprop 2 .......................... <the actorList>
+  [  2] setlocal 0 .............................. set x to the actorList
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 2 .......................... set the actorList to x
+  [  8] ret
+end

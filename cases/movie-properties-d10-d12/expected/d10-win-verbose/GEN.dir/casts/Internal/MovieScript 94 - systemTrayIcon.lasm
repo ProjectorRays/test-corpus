@@ -1,0 +1,21 @@
+on test94
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getchainedprop 64 ....................... <the displayTemplate of _movie>
+  [  4] getobjprop 190 .......................... <the systemTrayIcon of the displayTemplate of _movie>
+  [  6] setlocal 0 .............................. set x to the systemTrayIcon of the displayTemplate of _movie
+  [  8] gettoplevelprop 8 ....................... <_movie>
+  [ 10] getchainedprop 64 ....................... <the displayTemplate of _movie>
+  [ 12] getlocal 0 .............................. <x>
+  [ 14] setobjprop 190 .......................... set the systemTrayIcon of the displayTemplate of _movie to x
+  [ 16] pushcons 0 .............................. <"abc">
+  [ 18] pusharglist 1 ........................... <"abc">
+  [ 20] extcall 67 .............................. <window "abc">
+  [ 22] getobjprop 190 .......................... <the systemTrayIcon of window "abc">
+  [ 24] setlocal 0 .............................. set x to the systemTrayIcon of window "abc"
+  [ 26] pushcons 0 .............................. <"abc">
+  [ 28] pusharglist 1 ........................... <"abc">
+  [ 30] extcall 67 .............................. <window "abc">
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] setobjprop 190 .......................... set the systemTrayIcon of window "abc" to x
+  [ 36] ret
+end

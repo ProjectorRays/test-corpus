@@ -1,0 +1,7 @@
+on test21
+  [  0] getmovieprop 43 ......................... <the scoreSelection>
+  [  2] setlocal 0 .............................. x = the scoreSelection
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 43 ......................... the scoreSelection = x
+  [  8] ret
+end

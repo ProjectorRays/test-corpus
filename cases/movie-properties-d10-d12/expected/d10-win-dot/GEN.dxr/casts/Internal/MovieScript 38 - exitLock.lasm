@@ -1,0 +1,9 @@
+on test38
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 77 ........................... <_movie.exitLock>
+  [  4] setlocal 0 .............................. x = _movie.exitLock
+  [  6] gettoplevelprop 8 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 77 ........................... _movie.exitLock = x
+  [ 12] ret
+end

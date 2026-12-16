@@ -1,0 +1,6 @@
+on test50
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 101 .......................... <the frontWindow of _player>
+  [  4] setlocal 0 .............................. set x to the frontWindow of _player
+  [  6] ret
+end

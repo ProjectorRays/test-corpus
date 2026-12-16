@@ -1,0 +1,9 @@
+on test13
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 26 ........................... <_movie.allowCustomCaching>
+  [  4] setlocal 0 .............................. x = _movie.allowCustomCaching
+  [  6] gettoplevelprop 8 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 26 ........................... _movie.allowCustomCaching = x
+  [ 12] ret
+end

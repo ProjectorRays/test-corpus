@@ -1,0 +1,7 @@
+on test27
+  [  0] getmovieprop 40 ......................... <the randomSeed>
+  [  2] setlocal 0 .............................. set x to the randomSeed
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 40 ......................... set the randomSeed to x
+  [  8] ret
+end

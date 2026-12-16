@@ -1,0 +1,9 @@
+on test104
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 210 .......................... <_movie.useFastQuads>
+  [  4] setlocal 0 .............................. x = _movie.useFastQuads
+  [  6] gettoplevelprop 8 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 210 .......................... _movie.useFastQuads = x
+  [ 12] ret
+end

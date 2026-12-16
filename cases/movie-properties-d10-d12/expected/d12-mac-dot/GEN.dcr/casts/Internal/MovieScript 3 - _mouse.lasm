@@ -1,0 +1,5 @@
+on test3
+  [  0] gettoplevelprop 6 ....................... <_mouse>
+  [  2] setlocal 0 .............................. x = _mouse
+  [  4] ret
+end

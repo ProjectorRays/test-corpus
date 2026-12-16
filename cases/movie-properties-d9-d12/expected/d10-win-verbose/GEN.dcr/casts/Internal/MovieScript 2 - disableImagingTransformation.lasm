@@ -1,0 +1,7 @@
+on test2
+  [  0] getmovieprop 4 .......................... <the disableImagingTransformation>
+  [  2] setlocal 0 .............................. set x to the disableImagingTransformation
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 4 .......................... set the disableImagingTransformation to x
+  [  8] ret
+end

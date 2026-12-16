@@ -1,0 +1,7 @@
+on test11
+  [  0] getmovieprop 22 ......................... <the idleLoadPeriod>
+  [  2] setlocal 0 .............................. x = the idleLoadPeriod
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 22 ......................... the idleLoadPeriod = x
+  [  8] ret
+end

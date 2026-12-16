@@ -1,0 +1,9 @@
+on test45
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 91 ........................... <the frameScript of _movie>
+  [  4] setlocal 0 .............................. set x to the frameScript of _movie
+  [  6] gettoplevelprop 8 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 91 ........................... set the frameScript of _movie to x
+  [ 12] ret
+end

@@ -1,0 +1,9 @@
+on test91
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] pushsymb 184 ............................ <#sprite>
+  [  4] pushint8 1 .............................. <1>
+  [  6] pusharglist 3 ........................... <_movie, #sprite, 1>
+  [  8] objcall 130 ............................. <_movie.sprite[1]>
+  [ 10] setlocal 0 .............................. set x to _movie.sprite[1]
+  [ 12] ret
+end

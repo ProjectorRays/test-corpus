@@ -1,0 +1,5 @@
+on test31
+  [  0] getmovieprop 46 ......................... <the stage>
+  [  2] setlocal 0 .............................. x = the stage
+  [  4] ret
+end

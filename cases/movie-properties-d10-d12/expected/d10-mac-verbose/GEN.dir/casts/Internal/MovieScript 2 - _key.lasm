@@ -1,0 +1,5 @@
+on test2
+  [  0] gettoplevelprop 4 ....................... <_key>
+  [  2] setlocal 0 .............................. set x to _key
+  [  4] ret
+end

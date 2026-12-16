@@ -1,0 +1,6 @@
+on test40
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 81 ........................... <_movie.fileSize>
+  [  4] setlocal 0 .............................. x = _movie.fileSize
+  [  6] ret
+end

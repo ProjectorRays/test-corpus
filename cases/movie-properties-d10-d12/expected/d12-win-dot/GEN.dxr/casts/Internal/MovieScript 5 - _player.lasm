@@ -1,0 +1,5 @@
+on test5
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] setlocal 0 .............................. x = _player
+  [  4] ret
+end

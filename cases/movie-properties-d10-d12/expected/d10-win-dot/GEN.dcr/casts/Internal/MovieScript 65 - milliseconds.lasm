@@ -1,0 +1,6 @@
+on test65
+  [  0] gettoplevelprop 14 ...................... <_system>
+  [  2] getobjprop 132 .......................... <_system.milliSeconds>
+  [  4] setlocal 0 .............................. x = _system.milliSeconds
+  [  6] ret
+end

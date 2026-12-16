@@ -1,0 +1,6 @@
+on test19
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 27 ........................... <the mouseDown>
+  [  4] setlocal 0 .............................. set x to the mouseDown
+  [  6] ret
+end

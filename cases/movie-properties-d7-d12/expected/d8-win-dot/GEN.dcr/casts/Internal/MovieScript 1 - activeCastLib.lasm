@@ -1,0 +1,5 @@
+on test1
+  [  0] getmovieprop 1 .......................... <the activeCastLib>
+  [  2] setlocal 0 .............................. x = the activeCastLib
+  [  4] ret
+end

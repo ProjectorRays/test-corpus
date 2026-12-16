@@ -1,0 +1,7 @@
+on test15
+  [  0] getmovieprop 21 ......................... <the itemDelimiter>
+  [  2] setlocal 0 .............................. x = the itemDelimiter
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 21 ......................... the itemDelimiter = x
+  [  8] ret
+end

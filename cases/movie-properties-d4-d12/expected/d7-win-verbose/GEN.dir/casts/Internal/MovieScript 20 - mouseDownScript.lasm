@@ -1,0 +1,9 @@
+on test20
+  [  0] pushint8 1 .............................. <1>
+  [  3] get 0 ................................... <the mouseDownScript>
+  [  5] setlocal 0 .............................. set x to the mouseDownScript
+  [  7] getlocal 0 .............................. <x>
+  [  9] pushint8 1 .............................. <1>
+  [ 12] set 0 ................................... set the mouseDownScript to x
+  [ 14] ret
+end

@@ -1,0 +1,6 @@
+on test61
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 123 .......................... <_movie.lastFrame>
+  [  4] setlocal 0 .............................. x = _movie.lastFrame
+  [  6] ret
+end

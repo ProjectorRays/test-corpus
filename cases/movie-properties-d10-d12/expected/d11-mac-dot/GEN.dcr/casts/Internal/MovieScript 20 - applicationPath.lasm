@@ -1,0 +1,6 @@
+on test20
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 40 ........................... <_player.applicationPath>
+  [  4] setlocal 0 .............................. x = _player.applicationPath
+  [  6] ret
+end

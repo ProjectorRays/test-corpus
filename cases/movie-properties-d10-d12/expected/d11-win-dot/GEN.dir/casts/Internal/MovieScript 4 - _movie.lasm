@@ -1,0 +1,5 @@
+on test4
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] setlocal 0 .............................. x = _movie
+  [  4] ret
+end

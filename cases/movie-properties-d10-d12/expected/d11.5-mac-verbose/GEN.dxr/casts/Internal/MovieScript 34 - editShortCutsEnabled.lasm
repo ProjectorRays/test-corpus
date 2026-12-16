@@ -1,0 +1,9 @@
+on test34
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 69 ........................... <the editShortcutsEnabled of _movie>
+  [  4] setlocal 0 .............................. set x to the editShortcutsEnabled of _movie
+  [  6] gettoplevelprop 8 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 69 ........................... set the editShortcutsEnabled of _movie to x
+  [ 12] ret
+end

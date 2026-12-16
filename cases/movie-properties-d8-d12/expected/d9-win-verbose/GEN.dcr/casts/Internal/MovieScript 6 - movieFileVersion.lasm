@@ -1,0 +1,7 @@
+on test6
+  [  0] getmovieprop 13 ......................... <the movieFileVersion>
+  [  2] setlocal 0 .............................. set x to the movieFileVersion
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 13 ......................... set the movieFileVersion to x
+  [  8] ret
+end

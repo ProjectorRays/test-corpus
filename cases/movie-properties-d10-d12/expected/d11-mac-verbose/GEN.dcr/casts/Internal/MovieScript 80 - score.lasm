@@ -1,0 +1,9 @@
+on test80
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 162 .......................... <the score of _movie>
+  [  4] setlocal 0 .............................. set x to the score of _movie
+  [  6] gettoplevelprop 8 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 162 .......................... set the score of _movie to x
+  [ 12] ret
+end

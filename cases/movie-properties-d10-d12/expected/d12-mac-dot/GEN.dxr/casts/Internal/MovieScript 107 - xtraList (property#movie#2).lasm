@@ -1,0 +1,6 @@
+on test107
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 216 .......................... <_player.xtraList>
+  [  4] setlocal 0 .............................. x = _player.xtraList
+  [  6] ret
+end

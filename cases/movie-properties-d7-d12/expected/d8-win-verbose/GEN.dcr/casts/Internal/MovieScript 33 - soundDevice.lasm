@@ -1,0 +1,7 @@
+on test33
+  [  0] getmovieprop 64 ......................... <the soundDevice>
+  [  3] setlocal 0 .............................. set x to the soundDevice
+  [  5] getlocal 0 .............................. <x>
+  [  7] setmovieprop 64 ......................... set the soundDevice to x
+  [ 10] ret
+end

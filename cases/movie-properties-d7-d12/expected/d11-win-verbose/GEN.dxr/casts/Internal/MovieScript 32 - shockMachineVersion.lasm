@@ -1,0 +1,5 @@
+on test32
+  [  0] getmovieprop 62 ......................... <the shockMachineVersion>
+  [  2] setlocal 0 .............................. set x to the shockMachineVersion
+  [  4] ret
+end

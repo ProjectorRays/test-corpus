@@ -1,0 +1,5 @@
+on test2
+  [  0] getmovieprop 4 .......................... <the deskTopRectList>
+  [  2] setlocal 0 .............................. set x to the deskTopRectList
+  [  4] ret
+end

@@ -1,0 +1,7 @@
+on test6
+  [  0] getmovieprop 12 ......................... <the frameSound2>
+  [  2] setlocal 0 .............................. set x to the frameSound2
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 12 ......................... set the frameSound2 to x
+  [  8] ret
+end

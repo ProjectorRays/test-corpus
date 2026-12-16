@@ -1,0 +1,5 @@
+on test18
+  [  0] getmovieprop 26 ......................... <the lastFrame>
+  [  2] setlocal 0 .............................. set x to the lastFrame
+  [  4] ret
+end

@@ -1,0 +1,9 @@
+on test100
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 202 .......................... <_movie.traceLogFile>
+  [  4] setlocal 0 .............................. x = _movie.traceLogFile
+  [  6] gettoplevelprop 8 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 202 .......................... _movie.traceLogFile = x
+  [ 12] ret
+end

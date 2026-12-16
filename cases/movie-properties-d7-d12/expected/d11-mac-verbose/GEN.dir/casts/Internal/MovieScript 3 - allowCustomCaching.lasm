@@ -1,0 +1,7 @@
+on test3
+  [  0] getmovieprop 6 .......................... <the allowCustomCaching>
+  [  2] setlocal 0 .............................. set x to the allowCustomCaching
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 6 .......................... set the allowCustomCaching to x
+  [  8] ret
+end

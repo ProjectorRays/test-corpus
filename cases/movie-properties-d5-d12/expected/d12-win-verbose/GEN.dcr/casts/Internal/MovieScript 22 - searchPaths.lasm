@@ -1,0 +1,7 @@
+on test22
+  [  0] getmovieprop 45 ......................... <the searchPaths>
+  [  2] setlocal 0 .............................. set x to the searchPaths
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 45 ......................... set the searchPaths to x
+  [  8] ret
+end

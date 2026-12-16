@@ -1,0 +1,21 @@
+on test95
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getchainedprop 64 ....................... <_movie.displayTemplate>
+  [  4] getobjprop 192 .......................... <_movie.displayTemplate.systemTrayTooltip>
+  [  6] setlocal 0 .............................. x = _movie.displayTemplate.systemTrayTooltip
+  [  8] gettoplevelprop 8 ....................... <_movie>
+  [ 10] getchainedprop 64 ....................... <_movie.displayTemplate>
+  [ 12] getlocal 0 .............................. <x>
+  [ 14] setobjprop 192 .......................... _movie.displayTemplate.systemTrayTooltip = x
+  [ 16] pushcons 0 .............................. <"abc">
+  [ 18] pusharglist 1 ........................... <"abc">
+  [ 20] extcall 67 .............................. <window("abc")>
+  [ 22] getobjprop 192 .......................... <window("abc").systemTrayTooltip>
+  [ 24] setlocal 0 .............................. x = window("abc").systemTrayTooltip
+  [ 26] pushcons 0 .............................. <"abc">
+  [ 28] pusharglist 1 ........................... <"abc">
+  [ 30] extcall 67 .............................. <window("abc")>
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] setobjprop 192 .......................... window("abc").systemTrayTooltip = x
+  [ 36] ret
+end

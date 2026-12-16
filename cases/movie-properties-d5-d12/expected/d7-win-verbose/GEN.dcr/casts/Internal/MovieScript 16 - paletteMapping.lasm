@@ -1,0 +1,7 @@
+on test16
+  [  0] getmovieprop 33 ......................... <the paletteMapping>
+  [  3] setlocal 0 .............................. set x to the paletteMapping
+  [  5] getlocal 0 .............................. <x>
+  [  7] setmovieprop 33 ......................... set the paletteMapping to x
+  [ 10] ret
+end

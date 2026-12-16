@@ -1,0 +1,13 @@
+on test3
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 6 ............................... <sound(1)>
+  [  6] getobjprop 7 ............................ <sound(1).loopsRemaining>
+  [  8] setlocal 0 .............................. x = sound(1).loopsRemaining
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglist 1 ........................... <1>
+  [ 14] extcall 6 ............................... <sound(1)>
+  [ 16] getobjprop 7 ............................ <sound(1).loopsRemaining>
+  [ 18] setlocal 0 .............................. x = sound(1).loopsRemaining
+  [ 20] ret
+end

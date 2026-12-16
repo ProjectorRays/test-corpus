@@ -1,0 +1,9 @@
+on test33
+  [  0] pushint8 29 ............................. <29>
+  [  2] get 7 ................................... <the switchColorDepth>
+  [  4] setlocal 0 .............................. set x to the switchColorDepth
+  [  6] getlocal 0 .............................. <x>
+  [  8] pushint8 29 ............................. <29>
+  [ 10] set 7 ................................... set the switchColorDepth to x
+  [ 12] ret
+end

@@ -1,0 +1,9 @@
+on test18
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 36 ........................... <_movie.allowZooming>
+  [  4] setlocal 0 .............................. x = _movie.allowZooming
+  [  6] gettoplevelprop 8 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 36 ........................... _movie.allowZooming = x
+  [ 12] ret
+end

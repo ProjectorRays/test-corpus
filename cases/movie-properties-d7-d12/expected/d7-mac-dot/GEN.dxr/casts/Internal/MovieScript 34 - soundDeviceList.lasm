@@ -1,0 +1,5 @@
+on test34
+  [  0] getmovieprop 66 ......................... <the soundDeviceList>
+  [  3] setlocal 0 .............................. x = the soundDeviceList
+  [  5] ret
+end

@@ -1,0 +1,7 @@
+on test42
+  [  0] getmovieprop 58 ......................... <the trace>
+  [  2] setlocal 0 .............................. x = the trace
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 58 ......................... the trace = x
+  [  8] ret
+end

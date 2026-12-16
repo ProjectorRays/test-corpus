@@ -1,0 +1,9 @@
+on test47
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 95 ........................... <the frameSound2 of _movie>
+  [  4] setlocal 0 .............................. set x to the frameSound2 of _movie
+  [  6] gettoplevelprop 8 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 95 ........................... set the frameSound2 of _movie to x
+  [ 12] ret
+end

@@ -1,0 +1,6 @@
+on test8
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 16 ........................... <_movie.aboutInfo>
+  [  4] setlocal 0 .............................. x = _movie.aboutInfo
+  [  6] ret
+end

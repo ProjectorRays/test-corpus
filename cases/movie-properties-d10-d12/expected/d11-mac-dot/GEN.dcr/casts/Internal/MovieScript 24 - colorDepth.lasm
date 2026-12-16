@@ -1,0 +1,9 @@
+on test24
+  [  0] gettoplevelprop 14 ...................... <_system>
+  [  2] getobjprop 48 ........................... <_system.colorDepth>
+  [  4] setlocal 0 .............................. x = _system.colorDepth
+  [  6] gettoplevelprop 14 ...................... <_system>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 48 ........................... _system.colorDepth = x
+  [ 12] ret
+end

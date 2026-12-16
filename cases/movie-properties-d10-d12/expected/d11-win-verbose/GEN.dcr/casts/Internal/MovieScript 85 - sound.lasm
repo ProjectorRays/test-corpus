@@ -1,0 +1,9 @@
+on test85
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] pushsymb 172 ............................ <#sound>
+  [  4] pushint8 1 .............................. <1>
+  [  6] pusharglist 3 ........................... <_player, #sound, 1>
+  [  8] objcall 130 ............................. <_player.sound[1]>
+  [ 10] setlocal 0 .............................. set x to _player.sound[1]
+  [ 12] ret
+end

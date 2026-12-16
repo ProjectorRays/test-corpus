@@ -1,0 +1,6 @@
+on test77
+  [  0] gettoplevelprop 6 ....................... <_mouse>
+  [  2] getobjprop 156 .......................... <_mouse.rightMouseDown>
+  [  4] setlocal 0 .............................. x = _mouse.rightMouseDown
+  [  6] ret
+end

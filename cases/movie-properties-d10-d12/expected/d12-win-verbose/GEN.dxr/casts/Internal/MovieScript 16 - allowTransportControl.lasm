@@ -1,0 +1,9 @@
+on test16
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 32 ........................... <the allowTransportControl of _movie>
+  [  4] setlocal 0 .............................. set x to the allowTransportControl of _movie
+  [  6] gettoplevelprop 8 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 32 ........................... set the allowTransportControl of _movie to x
+  [ 12] ret
+end

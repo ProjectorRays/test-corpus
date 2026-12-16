@@ -1,0 +1,5274 @@
+{
+  "area": "movie-properties",
+  "entries": [
+    {
+      "name": "_global",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _global",
+          "dot": "x = _global",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "_key",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _key",
+          "dot": "x = _key",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "_mouse",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _mouse",
+          "dot": "x = _mouse",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "_movie",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _movie",
+          "dot": "x = _movie",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "_player",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _player",
+          "dot": "x = _player",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "_sound",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _sound",
+          "dot": "x = _sound",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "_system",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _system",
+          "dot": "x = _system",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "aboutInfo",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _movie.aboutInfo",
+          "dot": "x = _movie.aboutInfo",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the aboutInfo of _movie"
+        }
+      ]
+    },
+    {
+      "name": "activeCastLib",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the activeCastLib",
+          "dot": "x = the activeCastLib",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.activeCastLib",
+          "dot": "x = _player.activeCastLib",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the activeCastLib of _player"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to _movie.activeCastLib",
+          "dot": "x = _movie.activeCastLib",
+          "versions": {
+            "min": "d11",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the activeCastLib of _movie"
+        }
+      ]
+    },
+    {
+      "name": "activeWindow",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the activeWindow",
+          "dot": "x = the activeWindow",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.activeWindow",
+          "dot": "x = _player.activeWindow",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the activeWindow of _player"
+        }
+      ]
+    },
+    {
+      "name": "actorList",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the actorList",
+          "dot": "x = the actorList",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the actorList to x",
+          "dot": "the actorList = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.actorList",
+          "dot": "x = _movie.actorList",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the actorList of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.actorList to x",
+          "dot": "_movie.actorList = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the actorList of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "alertHook",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the alertHook",
+          "dot": "x = the alertHook",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the alertHook to x",
+          "dot": "the alertHook = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.alertHook",
+          "dot": "x = _player.alertHook",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the alertHook of _player"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _player.alertHook to x",
+          "dot": "_player.alertHook = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the alertHook of _player to x"
+        }
+      ]
+    },
+    {
+      "name": "allowCustomCaching",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the allowCustomCaching",
+          "dot": "x = the allowCustomCaching",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the allowCustomCaching to x",
+          "dot": "the allowCustomCaching = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.allowCustomCaching",
+          "dot": "x = _movie.allowCustomCaching",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the allowCustomCaching of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.allowCustomCaching to x",
+          "dot": "_movie.allowCustomCaching = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the allowCustomCaching of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "allowGraphicMenu",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the allowGraphicMenu",
+          "dot": "x = the allowGraphicMenu",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the allowGraphicMenu to x",
+          "dot": "the allowGraphicMenu = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.allowGraphicMenu",
+          "dot": "x = _movie.allowGraphicMenu",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the allowGraphicMenu of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.allowGraphicMenu to x",
+          "dot": "_movie.allowGraphicMenu = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the allowGraphicMenu of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "allowSaveLocal",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the allowSaveLocal",
+          "dot": "x = the allowSaveLocal",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the allowSaveLocal to x",
+          "dot": "the allowSaveLocal = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.allowSaveLocal",
+          "dot": "x = _movie.allowSaveLocal",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the allowSaveLocal of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.allowSaveLocal to x",
+          "dot": "_movie.allowSaveLocal = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the allowSaveLocal of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "allowTransportControl",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the allowTransportControl",
+          "dot": "x = the allowTransportControl",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the allowTransportControl to x",
+          "dot": "the allowTransportControl = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.allowTransportControl",
+          "dot": "x = _movie.allowTransportControl",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the allowTransportControl of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.allowTransportControl to x",
+          "dot": "_movie.allowTransportControl = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the allowTransportControl of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "allowVolumeControl",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the allowVolumeControl",
+          "dot": "x = the allowVolumeControl",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the allowVolumeControl to x",
+          "dot": "the allowVolumeControl = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.allowVolumeControl",
+          "dot": "x = _movie.allowVolumeControl",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the allowVolumeControl of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.allowVolumeControl to x",
+          "dot": "_movie.allowVolumeControl = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the allowVolumeControl of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "allowZooming",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the allowZooming",
+          "dot": "x = the allowZooming",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the allowZooming to x",
+          "dot": "the allowZooming = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.allowZooming",
+          "dot": "x = _movie.allowZooming",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the allowZooming of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.allowZooming to x",
+          "dot": "_movie.allowZooming = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the allowZooming of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "applicationName",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the applicationName",
+          "dot": "x = the applicationName",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.applicationName",
+          "dot": "x = _player.applicationName",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the applicationName of _player"
+        }
+      ]
+    },
+    {
+      "name": "applicationPath",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the applicationPath",
+          "dot": "x = the applicationPath",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.applicationPath",
+          "dot": "x = _player.applicationPath",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the applicationPath of _player"
+        }
+      ]
+    },
+    {
+      "name": "beepOn",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the beepOn",
+          "dot": "x = the beepOn",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the beepOn to x",
+          "dot": "the beepOn = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.beepOn",
+          "dot": "x = _movie.beepOn",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.beepOn to x",
+          "dot": "_movie.beepOn = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "buttonStyle",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the buttonStyle",
+          "dot": "x = the buttonStyle",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the buttonStyle to x",
+          "dot": "the buttonStyle = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.buttonStyle",
+          "dot": "x = _movie.buttonStyle",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.buttonStyle to x",
+          "dot": "_movie.buttonStyle = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "centerStage",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the centerStage",
+          "dot": "x = the centerStage",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the centerStage to x",
+          "dot": "the centerStage = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.centerStage",
+          "dot": "x = _movie.centerStage",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.centerStage to x",
+          "dot": "_movie.centerStage = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "checkBoxAccess",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the checkBoxAccess",
+          "dot": "x = the checkBoxAccess",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the checkBoxAccess to x",
+          "dot": "the checkBoxAccess = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "checkBoxType",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the checkBoxType",
+          "dot": "x = the checkBoxType",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the checkboxType",
+          "canonical_dot": "x = the checkboxType"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the checkBoxType to x",
+          "dot": "the checkBoxType = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the checkboxType to x",
+          "canonical_dot": "the checkboxType = x"
+        }
+      ]
+    },
+    {
+      "name": "colorDepth",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the colorDepth",
+          "dot": "x = the colorDepth",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the colorDepth to x",
+          "dot": "the colorDepth = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _system.colorDepth",
+          "dot": "x = _system.colorDepth",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _system.colorDepth to x",
+          "dot": "_system.colorDepth = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "copyrightInfo",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _movie.copyrightInfo",
+          "dot": "x = _movie.copyrightInfo",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the copyrightInfo of _movie"
+        }
+      ]
+    },
+    {
+      "name": "count",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "note": "A set of the count of a list or string literal is rejected: set [1, 2].count to x and set \"abc\".count to x give Expected a variable, and [1, 2].count = x and \"abc\".count = x give Comma expected and Command expected (compile probes, d10 and d12 win); set x.count to x compiles",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to [1, 2].count",
+          "dot": "x = [1, 2].count",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the count of [1, 2]"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to count([1, 2])",
+          "dot": "x = count([1, 2])",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to count(x)",
+          "dot": "x = count(x)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l4-get",
+          "verbose": "set x to x.count",
+          "dot": "x = x.count",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the count of x"
+        },
+        {
+          "id": "l4-set",
+          "verbose": "set x.count to x",
+          "dot": "x.count = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the count of x to x"
+        },
+        {
+          "id": "l5-get",
+          "verbose": "set x to \"abc\".count",
+          "dot": "x = \"abc\".count",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the count of \"abc\""
+        }
+      ]
+    },
+    {
+      "name": "cpuHogTicks",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the cpuHogTicks",
+          "dot": "x = the cpuHogTicks",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the cpuHogTicks to x",
+          "dot": "the cpuHogTicks = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "currentSpriteNum",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the currentSpriteNum",
+          "dot": "x = the currentSpriteNum",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.currentSpriteNum",
+          "dot": "x = _player.currentSpriteNum",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the currentSpriteNum of _player"
+        }
+      ]
+    },
+    {
+      "name": "debugPlaybackEnabled",
+      "kind": "property",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the debugPlaybackEnabled",
+          "dot": "x = the debugPlaybackEnabled",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the debugPlaybackEnabled to x",
+          "dot": "the debugPlaybackEnabled = x",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.debugPlaybackEnabled",
+          "dot": "x = _player.debugPlaybackEnabled",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the debugPlaybackEnabled of _player"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _player.debugPlaybackEnabled to x",
+          "dot": "_player.debugPlaybackEnabled = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the debugPlaybackEnabled of _player to x"
+        }
+      ]
+    },
+    {
+      "name": "deskTopRectList",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the deskTopRectList",
+          "dot": "x = the deskTopRectList",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set x to the desktopRectList"
+          },
+          "canonical_dot": {
+            "d8": "x = the desktopRectList"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _system.deskTopRectList",
+          "dot": "x = _system.deskTopRectList",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the desktopRectList of _system",
+          "canonical_dot": "x = _system.desktopRectList"
+        }
+      ]
+    },
+    {
+      "name": "digitalVideoTimeScale",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the digitalVideoTimeScale",
+          "dot": "x = the digitalVideoTimeScale",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the digitalVideoTimeScale to x",
+          "dot": "the digitalVideoTimeScale = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.digitalVideoTimeScale",
+          "dot": "x = _player.digitalVideoTimeScale",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the digitalVideoTimeScale of _player"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _player.digitalVideoTimeScale to x",
+          "dot": "_player.digitalVideoTimeScale = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the digitalVideoTimeScale of _player to x"
+        }
+      ]
+    },
+    {
+      "name": "disableImagingTransformation",
+      "kind": "property",
+      "versions": {
+        "min": "d9",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the disableImagingTransformation",
+          "dot": "x = the disableImagingTransformation",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the disableImagingTransformation to x",
+          "dot": "the disableImagingTransformation = x",
+          "versions": {
+            "min": "d9",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.disableImagingTransformation",
+          "dot": "x = _player.disableImagingTransformation",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the disableImagingTransformation of _player"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _player.disableImagingTransformation to x",
+          "dot": "_player.disableImagingTransformation = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the disableImagingTransformation of _player to x"
+        }
+      ]
+    },
+    {
+      "name": "displayTemplate",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _movie.displayTemplate",
+          "dot": "x = _movie.displayTemplate",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the displayTemplate of _movie"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set _movie.displayTemplate to x",
+          "dot": "_movie.displayTemplate = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the displayTemplate of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "dockingEnabled",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _movie.displayTemplate.dockingEnabled",
+          "dot": "x = _movie.displayTemplate.dockingEnabled",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to _movie.displayTemplate.dockingenabled",
+          "canonical_dot": "x = _movie.displayTemplate.dockingenabled"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set _movie.displayTemplate.dockingEnabled to x",
+          "dot": "_movie.displayTemplate.dockingEnabled = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set _movie.displayTemplate.dockingenabled to x",
+          "canonical_dot": "_movie.displayTemplate.dockingenabled = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to window(\"abc\").dockingEnabled",
+          "dot": "x = window(\"abc\").dockingEnabled",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the dockingenabled of window \"abc\"",
+          "canonical_dot": "x = window(\"abc\").dockingenabled"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set window(\"abc\").dockingEnabled to x",
+          "dot": "window(\"abc\").dockingEnabled = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the dockingenabled of window \"abc\" to x",
+          "canonical_dot": "window(\"abc\").dockingenabled = x"
+        }
+      ]
+    },
+    {
+      "name": "editShortCutsEnabled",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the editShortCutsEnabled",
+          "dot": "x = the editShortCutsEnabled",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the editShortcutsEnabled",
+          "canonical_dot": "x = the editShortcutsEnabled"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the editShortCutsEnabled to x",
+          "dot": "the editShortCutsEnabled = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the editShortcutsEnabled to x",
+          "canonical_dot": "the editShortcutsEnabled = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.editShortCutsEnabled",
+          "dot": "x = _movie.editShortCutsEnabled",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the editShortcutsEnabled of _movie",
+          "canonical_dot": "x = _movie.editShortcutsEnabled"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.editShortCutsEnabled to x",
+          "dot": "_movie.editShortCutsEnabled = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the editShortcutsEnabled of _movie to x",
+          "canonical_dot": "_movie.editShortcutsEnabled = x"
+        }
+      ]
+    },
+    {
+      "name": "emulateMultibuttonMouse",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the emulateMultiButtonMouse",
+          "dot": "x = the emulateMultiButtonMouse",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set x to the emulateMultibuttonMouse"
+          },
+          "canonical_dot": {
+            "d8": "x = the emulateMultibuttonMouse"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the emulateMultiButtonMouse to x",
+          "dot": "the emulateMultiButtonMouse = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set the emulateMultibuttonMouse to x"
+          },
+          "canonical_dot": {
+            "d8": "the emulateMultibuttonMouse = x"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.emulateMultibuttonMouse",
+          "dot": "x = _player.emulateMultibuttonMouse",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the emulateMultibuttonMouse of _player"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _player.emulateMultibuttonMouse to x",
+          "dot": "_player.emulateMultibuttonMouse = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the emulateMultibuttonMouse of _player to x"
+        }
+      ]
+    },
+    {
+      "name": "enableFlashLingo",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _movie.enableFlashLingo",
+          "dot": "x = _movie.enableFlashLingo",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the enableFlashLingo of _movie"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set _movie.enableFlashLingo to x",
+          "dot": "_movie.enableFlashLingo = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the enableFlashLingo of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "environment",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "note": "D10 prints envrionment for environment (book typo)",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the environment",
+          "dot": "x = the environment",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the environment to x",
+          "dot": "the environment = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "environmentPropList",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _system.environmentPropList",
+          "dot": "x = _system.environmentPropList",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the environmentPropList of _system"
+        }
+      ]
+    },
+    {
+      "name": "exitLock",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the exitLock",
+          "dot": "x = the exitLock",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the exitLock to x",
+          "dot": "the exitLock = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.exitLock",
+          "dot": "x = _movie.exitLock",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.exitLock to x",
+          "dot": "_movie.exitLock = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "fileFreeSize",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _movie.fileFreeSize",
+          "dot": "x = _movie.fileFreeSize",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the fileFreeSize of _movie"
+        }
+      ]
+    },
+    {
+      "name": "fileSize",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _movie.fileSize",
+          "dot": "x = _movie.fileSize",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the fileSize of _movie"
+        }
+      ]
+    },
+    {
+      "name": "fileVersion",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _movie.fileVersion",
+          "dot": "x = _movie.fileVersion",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the fileVersion of _movie"
+        }
+      ]
+    },
+    {
+      "name": "fixStageSize",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the fixStageSize",
+          "dot": "x = the fixStageSize",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the fixStageSize to x",
+          "dot": "the fixStageSize = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.fixStageSize",
+          "dot": "x = _movie.fixStageSize",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.fixStageSize to x",
+          "dot": "_movie.fixStageSize = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "floatPrecision",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the floatPrecision",
+          "dot": "x = the floatPrecision",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the floatPrecision to x",
+          "dot": "the floatPrecision = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "frameLabel",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the frameLabel",
+          "dot": "x = the frameLabel",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the frameLabel to x",
+          "dot": "the frameLabel = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.frameLabel",
+          "dot": "x = _movie.frameLabel",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the frameLabel of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.frameLabel to x",
+          "dot": "_movie.frameLabel = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the frameLabel of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "framePalette",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the framePalette",
+          "dot": "x = the framePalette",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the framePalette to x",
+          "dot": "the framePalette = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.framePalette",
+          "dot": "x = _movie.framePalette",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the framePalette of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.framePalette to x",
+          "dot": "_movie.framePalette = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the framePalette of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "frameScript",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the frameScript",
+          "dot": "x = the frameScript",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the frameScript to x",
+          "dot": "the frameScript = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.frameScript",
+          "dot": "x = _movie.frameScript",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the frameScript of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.frameScript to x",
+          "dot": "_movie.frameScript = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the frameScript of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "frameSound1",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the frameSound1",
+          "dot": "x = the frameSound1",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the frameSound1 to x",
+          "dot": "the frameSound1 = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.frameSound1",
+          "dot": "x = _movie.frameSound1",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the frameSound1 of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.frameSound1 to x",
+          "dot": "_movie.frameSound1 = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the frameSound1 of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "frameSound2",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the frameSound2",
+          "dot": "x = the frameSound2",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the frameSound2 to x",
+          "dot": "the frameSound2 = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.frameSound2",
+          "dot": "x = _movie.frameSound2",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the frameSound2 of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.frameSound2 to x",
+          "dot": "_movie.frameSound2 = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the frameSound2 of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "frameTempo",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the frameTempo",
+          "dot": "x = the frameTempo",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the frameTempo to x",
+          "dot": "the frameTempo = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.frameTempo",
+          "dot": "x = _movie.frameTempo",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the frameTempo of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.frameTempo to x",
+          "dot": "_movie.frameTempo = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the frameTempo of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "frameTransition",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the frameTransition",
+          "dot": "x = the frameTransition",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the frameTransition to x",
+          "dot": "the frameTransition = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.frameTransition",
+          "dot": "x = _movie.frameTransition",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the frameTransition of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.frameTransition to x",
+          "dot": "_movie.frameTransition = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the frameTransition of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "frontWindow",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the frontWindow",
+          "dot": "x = the frontWindow",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.frontWindow",
+          "dot": "x = _player.frontWindow",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the frontWindow of _player"
+        }
+      ]
+    },
+    {
+      "name": "globals",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the globals",
+          "dot": "x = the globals",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the globals to x",
+          "dot": "the globals = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "idleHandlerPeriod",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the idleHandlerPeriod",
+          "dot": "x = the idleHandlerPeriod",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the idleHandlerPeriod to x",
+          "dot": "the idleHandlerPeriod = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.idleHandlerPeriod",
+          "dot": "x = _movie.idleHandlerPeriod",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the idleHandlerPeriod of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.idleHandlerPeriod to x",
+          "dot": "_movie.idleHandlerPeriod = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the idleHandlerPeriod of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "idleLoadMode",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the idleLoadMode",
+          "dot": "x = the idleLoadMode",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the idleLoadMode to x",
+          "dot": "the idleLoadMode = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.idleLoadMode",
+          "dot": "x = _movie.idleLoadMode",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the idleLoadMode of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.idleLoadMode to x",
+          "dot": "_movie.idleLoadMode = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the idleLoadMode of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "idleLoadPeriod",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the idleLoadPeriod",
+          "dot": "x = the idleLoadPeriod",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the idleLoadPeriod to x",
+          "dot": "the idleLoadPeriod = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.idleLoadPeriod",
+          "dot": "x = _movie.idleLoadPeriod",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the idleLoadPeriod of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.idleLoadPeriod to x",
+          "dot": "_movie.idleLoadPeriod = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the idleLoadPeriod of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "idleLoadTag",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the idleLoadTag",
+          "dot": "x = the idleLoadTag",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the idleLoadTag to x",
+          "dot": "the idleLoadTag = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.idleLoadTag",
+          "dot": "x = _movie.idleLoadTag",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the idleLoadTag of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.idleLoadTag to x",
+          "dot": "_movie.idleLoadTag = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the idleLoadTag of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "idleReadChunkSize",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the idleReadChunkSize of member 1",
+          "dot": "x = the idleReadChunkSize of member 1",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "x = member(1).idleReadChunkSize"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the idleReadChunkSize of member 1 to x",
+          "dot": "the idleReadChunkSize of member 1 = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "member(1).idleReadChunkSize = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the idleReadChunkSize",
+          "dot": "x = the idleReadChunkSize",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the idleReadChunkSize to x",
+          "dot": "the idleReadChunkSize = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to _movie.idleReadChunkSize",
+          "dot": "x = _movie.idleReadChunkSize",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the idleReadChunkSize of _movie"
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set _movie.idleReadChunkSize to x",
+          "dot": "_movie.idleReadChunkSize = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the idleReadChunkSize of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "inlineImeEnabled",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the inlineImeEnabled",
+          "dot": "x = the inlineImeEnabled",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the inlineImeEnabled to x",
+          "dot": "the inlineImeEnabled = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.inlineImeEnabled",
+          "dot": "x = _player.inlineImeEnabled",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the inlineImeEnabled of _player"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _player.inlineImeEnabled to x",
+          "dot": "_player.inlineImeEnabled = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the inlineImeEnabled of _player to x"
+        }
+      ]
+    },
+    {
+      "name": "itemDelimiter",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the itemDelimiter",
+          "dot": "x = the itemDelimiter",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the itemDelimiter to x",
+          "dot": "the itemDelimiter = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.itemDelimiter",
+          "dot": "x = _player.itemDelimiter",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the itemDelimiter of _player"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _player.itemDelimiter to x",
+          "dot": "_player.itemDelimiter = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the itemDelimiter of _player to x"
+        }
+      ]
+    },
+    {
+      "name": "keyboardFocusSprite",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the keyboardFocusSprite",
+          "dot": "x = the keyboardFocusSprite",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the keyboardFocusSprite to x",
+          "dot": "the keyboardFocusSprite = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.keyboardFocusSprite",
+          "dot": "x = _movie.keyboardFocusSprite",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the keyboardFocusSprite of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.keyboardFocusSprite to x",
+          "dot": "_movie.keyboardFocusSprite = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the keyboardFocusSprite of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "keyDownScript",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the keyDownScript",
+          "dot": "x = the keyDownScript",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the keyDownScript to x",
+          "dot": "the keyDownScript = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "keyUpScript",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the keyUpScript",
+          "dot": "x = the keyUpScript",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the keyUpScript to x",
+          "dot": "the keyUpScript = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "lastChannel",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the lastChannel",
+          "dot": "x = the lastChannel",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.lastChannel",
+          "dot": "x = _movie.lastChannel",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the lastChannel of _movie"
+        }
+      ]
+    },
+    {
+      "name": "lastClick",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _player.lastClick",
+          "dot": "x = _player.lastClick",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the lastClick of _player"
+        }
+      ]
+    },
+    {
+      "name": "lastEvent",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _player.lastEvent",
+          "dot": "x = _player.lastEvent",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the lastEvent of _player"
+        }
+      ]
+    },
+    {
+      "name": "lastFrame",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the lastFrame",
+          "dot": "x = the lastFrame",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.lastFrame",
+          "dot": "x = _movie.lastFrame",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the lastFrame of _movie"
+        }
+      ]
+    },
+    {
+      "name": "loopsRemaining",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sound(1).loopsRemaining",
+          "dot": "x = sound(1).loopsRemaining",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the loopsRemaining of sound(1)"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the loopsRemaining of sound(1)",
+          "dot": "x = the loopsRemaining of sound(1)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_dot": "x = sound(1).loopsRemaining"
+        }
+      ]
+    },
+    {
+      "name": "markerList",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the markerList",
+          "dot": "x = the markerList",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the markerlist",
+          "canonical_dot": "x = the markerlist"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.markerList",
+          "dot": "x = _movie.markerList",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the markerlist of _movie",
+          "canonical_dot": "x = _movie.markerlist"
+        }
+      ]
+    },
+    {
+      "name": "mediaXtraList",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _player.mediaXtraList",
+          "dot": "x = _player.mediaXtraList",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mediaXtraList of _player"
+        }
+      ]
+    },
+    {
+      "name": "member",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _movie.member[1]",
+          "dot": "x = _movie.member[1]",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "milliseconds",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the milliSeconds",
+          "dot": "x = the milliSeconds",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the milliseconds",
+          "dot": "x = the milliseconds",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the milliSeconds",
+          "canonical_dot": "x = the milliSeconds"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to _system.milliseconds",
+          "dot": "x = _system.milliseconds",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the milliSeconds of _system",
+          "canonical_dot": "x = _system.milliSeconds"
+        }
+      ]
+    },
+    {
+      "name": "mouseDown",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "D4 to D7 read the mouse button as the mouseDown; D10 adds _mouse.mouseDown",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the mouseDown",
+          "dot": "x = the mouseDown",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _mouse.mouseDown",
+          "dot": "x = _mouse.mouseDown",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mouseDown of _mouse"
+        }
+      ]
+    },
+    {
+      "name": "mouseDownScript",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the mouseDownScript",
+          "dot": "x = the mouseDownScript",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the mouseDownScript to x",
+          "dot": "the mouseDownScript = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mouseMember",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the mouseMember",
+          "dot": "x = the mouseMember",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _mouse.mouseMember",
+          "dot": "x = _mouse.mouseMember",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mouseMember of _mouse"
+        }
+      ]
+    },
+    {
+      "name": "mouseUp",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "D4 to D7 read the mouse button as the mouseUp; D10 adds _mouse.mouseUp",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the mouseUp",
+          "dot": "x = the mouseUp",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _mouse.mouseUp",
+          "dot": "x = _mouse.mouseUp",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the mouseUp of _mouse"
+        }
+      ]
+    },
+    {
+      "name": "mouseUpScript",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the mouseUpScript",
+          "dot": "x = the mouseUpScript",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the mouseUpScript to x",
+          "dot": "the mouseUpScript = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "movieAboutInfo",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the movieAboutInfo",
+          "dot": "x = the movieAboutInfo",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the movieAboutInfo to x",
+          "dot": "the movieAboutInfo = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "movieCopyrightInfo",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the movieCopyrightInfo",
+          "dot": "x = the movieCopyrightInfo",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "movieFileVersion",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the movieFileVersion",
+          "dot": "x = the movieFileVersion",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the movieFileVersion to x",
+          "dot": "the movieFileVersion = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "movieImageCompression",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the movieImageCompression",
+          "dot": "x = the movieImageCompression",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the movieImageCompression to x",
+          "dot": "the movieImageCompression = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "movieImageQuality",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the movieImageQuality",
+          "dot": "x = the movieImageQuality",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the movieImageQuality to x",
+          "dot": "the movieImageQuality = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "movieXtraList",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the movieXtraList",
+          "dot": "x = the movieXtraList",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the movieXtraList to x",
+          "dot": "the movieXtraList = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "multiSound",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "set the multiSound is rejected in d4 to d6 and d7 to d12 (Cannot set this property, compile probes win verbose and dot), so it is read-only",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the multiSound",
+          "dot": "x = the multiSound",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set x to the multisound"
+          },
+          "canonical_dot": {
+            "d8": "x = the multisound"
+          }
+        }
+      ]
+    },
+    {
+      "name": "name",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "note": "xtra 5.name (D7) is rejected in d7, d8, d10 and d12, verbose and dot (Number expected, compile probes); xtra(5).name from d8 and the name of xtra 5 compile",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the name of Xtra 5",
+          "dot": "x = the name of Xtra 5",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the name of xtra(5)",
+          "canonical_dot": "x = xtra(5).name"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the name of xtra 5",
+          "dot": "x = the name of xtra 5",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the name of xtra(5)",
+          "canonical_dot": "x = xtra(5).name"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to xtra(5).name",
+          "dot": "x = xtra(5).name",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the name of xtra(5)"
+        }
+      ]
+    },
+    {
+      "name": "netPresent",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to netPresent()",
+          "dot": "x = netPresent()",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the netPresent",
+          "dot": "x = the netPresent",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to _player.netPresent",
+          "dot": "x = _player.netPresent",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "netThrottleTicks",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the netThrottleTicks",
+          "dot": "x = the netThrottleTicks",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the netThrottleTicks to x",
+          "dot": "the netThrottleTicks = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.netThrottleTicks",
+          "dot": "x = _player.netThrottleTicks",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the netThrottleTicks of _player"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _player.netThrottleTicks to x",
+          "dot": "_player.netThrottleTicks = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the netThrottleTicks of _player to x"
+        }
+      ]
+    },
+    {
+      "name": "number",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the number of castLibs",
+          "dot": "x = the number of castLibs",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "number of xtras",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the number of Xtras",
+          "dot": "x = the number of Xtras",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the number of xtras",
+          "canonical_dot": "x = the number of xtras"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the number of xtras",
+          "dot": "x = the number of xtras",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "organizationName",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the organizationName",
+          "dot": "x = the organizationName",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.organizationName",
+          "dot": "x = _player.organizationName",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the organizationName of _player"
+        }
+      ]
+    },
+    {
+      "name": "paletteMapping",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the paletteMapping",
+          "dot": "x = the paletteMapping",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the paletteMapping to x",
+          "dot": "the paletteMapping = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.paletteMapping",
+          "dot": "x = _movie.paletteMapping",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the paletteMapping of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.paletteMapping to x",
+          "dot": "_movie.paletteMapping = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the paletteMapping of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "path",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _movie.path",
+          "dot": "x = _movie.path",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the path of _movie"
+        }
+      ]
+    },
+    {
+      "name": "perFrameHook",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the perFrameHook",
+          "dot": "x = the perFrameHook",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the perFrameHook to x",
+          "dot": "the perFrameHook = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "platform",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the platform",
+          "dot": "x = the platform",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "preLoadEventAbort",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the preLoadEventAbort",
+          "dot": "x = the preLoadEventAbort",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set x to the preloadEventAbort"
+          },
+          "canonical_dot": {
+            "d8": "x = the preloadEventAbort"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the preLoadEventAbort to x",
+          "dot": "the preLoadEventAbort = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set the preloadEventAbort to x"
+          },
+          "canonical_dot": {
+            "d8": "the preloadEventAbort = x"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.preLoadEventAbort",
+          "dot": "x = _movie.preLoadEventAbort",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the preloadEventAbort of _movie",
+          "canonical_dot": "x = _movie.preloadEventAbort"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.preLoadEventAbort to x",
+          "dot": "_movie.preLoadEventAbort = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the preloadEventAbort of _movie to x",
+          "canonical_dot": "_movie.preloadEventAbort = x"
+        }
+      ]
+    },
+    {
+      "name": "preLoadRAM",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the preLoadRAM",
+          "dot": "x = the preLoadRAM",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the preloadRam",
+          "canonical_dot": "x = the preloadRam"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the preLoadRAM to x",
+          "dot": "the preLoadRAM = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the preloadRam to x",
+          "canonical_dot": "the preloadRam = x"
+        }
+      ]
+    },
+    {
+      "name": "productName",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _player.productName",
+          "dot": "x = _player.productName",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the productName of _player"
+        }
+      ]
+    },
+    {
+      "name": "productVersion",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _player.productVersion",
+          "dot": "x = _player.productVersion",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the productVersion of _player"
+        }
+      ]
+    },
+    {
+      "name": "randomSeed",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the randomSeed",
+          "dot": "x = the randomSeed",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the randomSeed to x",
+          "dot": "the randomSeed = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rightMouseDown",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the rightMouseDown",
+          "dot": "x = the rightMouseDown",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _mouse.rightMouseDown",
+          "dot": "x = _mouse.rightMouseDown",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the rightMouseDown of _mouse"
+        }
+      ]
+    },
+    {
+      "name": "rightMouseUp",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the rightMouseUp",
+          "dot": "x = the rightMouseUp",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _mouse.rightMouseUp",
+          "dot": "x = _mouse.rightMouseUp",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the rightMouseUp of _mouse"
+        }
+      ]
+    },
+    {
+      "name": "romanLingo",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the romanLingo",
+          "dot": "x = the romanLingo",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the romanLingo to x",
+          "dot": "the romanLingo = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "safePlayer",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the safePlayer",
+          "dot": "x = the safePlayer",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the safePlayer to x",
+          "dot": "the safePlayer = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.safePlayer",
+          "dot": "x = _player.safePlayer",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _player.safePlayer to x",
+          "dot": "_player.safePlayer = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "sampleCount",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to sound(1).sampleCount",
+          "dot": "x = sound(1).sampleCount",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the sampleCount of sound(1)"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the sampleCount of sound(1)",
+          "dot": "x = the sampleCount of sound(1)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_dot": "x = sound(1).sampleCount"
+        }
+      ]
+    },
+    {
+      "name": "score",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the score",
+          "dot": "x = the score",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the score to x",
+          "dot": "the score = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.score",
+          "dot": "x = _movie.score",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the score of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.score to x",
+          "dot": "_movie.score = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the score of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "scoreSelection",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the scoreSelection",
+          "dot": "x = the scoreSelection",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the scoreSelection to x",
+          "dot": "the scoreSelection = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.scoreSelection",
+          "dot": "x = _movie.scoreSelection",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the scoreSelection of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.scoreSelection to x",
+          "dot": "_movie.scoreSelection = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the scoreSelection of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "scriptingXtraList",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _player.scriptingXtraList",
+          "dot": "x = _player.scriptingXtraList",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the scriptingXtraList of _player"
+        }
+      ]
+    },
+    {
+      "name": "searchPathList",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _player.searchPathList",
+          "dot": "x = _player.searchPathList",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the searchPathList of _player"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set _player.searchPathList to x",
+          "dot": "_player.searchPathList = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the searchPathList of _player to x"
+        }
+      ]
+    },
+    {
+      "name": "searchPaths",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the searchPaths",
+          "dot": "x = the searchPaths",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the searchPaths to x",
+          "dot": "the searchPaths = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "seconds",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.seconds",
+          "dot": "x = x.seconds",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the seconds of x"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.seconds to x",
+          "dot": "x.seconds = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the seconds of x to x"
+        }
+      ]
+    },
+    {
+      "name": "serialNumber",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the serialNumber",
+          "dot": "x = the serialNumber",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.serialNumber",
+          "dot": "x = _player.serialNumber",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the serialNumber of _player"
+        }
+      ]
+    },
+    {
+      "name": "shockMachine",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the shockMachine",
+          "dot": "x = the shockMachine",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "shockMachineVersion",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the shockMachineVersion",
+          "dot": "x = the shockMachineVersion",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "sound",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _player.sound[1]",
+          "dot": "x = _player.sound[1]",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "soundDevice",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the soundDevice",
+          "dot": "x = the soundDevice",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the soundDevice to x",
+          "dot": "the soundDevice = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _sound.soundDevice",
+          "dot": "x = _sound.soundDevice",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the soundDevice of _sound"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _sound.soundDevice to x",
+          "dot": "_sound.soundDevice = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the soundDevice of _sound to x"
+        }
+      ]
+    },
+    {
+      "name": "soundDeviceList",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the soundDeviceList",
+          "dot": "x = the soundDeviceList",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _sound.soundDeviceList",
+          "dot": "x = _sound.soundDeviceList",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the soundDeviceList of _sound"
+        }
+      ]
+    },
+    {
+      "name": "soundEnabled",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the soundEnabled",
+          "dot": "x = the soundEnabled",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the soundEnabled to x",
+          "dot": "the soundEnabled = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _sound.soundEnabled",
+          "dot": "x = _sound.soundEnabled",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _sound.soundEnabled to x",
+          "dot": "_sound.soundEnabled = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "soundKeepDevice",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the soundKeepDevice",
+          "dot": "x = the soundKeepDevice",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the soundKeepDevice to x",
+          "dot": "the soundKeepDevice = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _sound.soundKeepDevice",
+          "dot": "x = _sound.soundKeepDevice",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _sound.soundKeepDevice to x",
+          "dot": "_sound.soundKeepDevice = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "soundLevel",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the soundLevel",
+          "dot": "x = the soundLevel",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the soundLevel to x",
+          "dot": "the soundLevel = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _sound.soundLevel",
+          "dot": "x = _sound.soundLevel",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _sound.soundLevel to x",
+          "dot": "_sound.soundLevel = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "sprite",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _movie.sprite[1]",
+          "dot": "x = _movie.sprite[1]",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "stage",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the stage",
+          "dot": "x = the stage",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.stage",
+          "dot": "x = _movie.stage",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the stage of _movie"
+        }
+      ]
+    },
+    {
+      "name": "stageColor",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the stageColor",
+          "dot": "x = the stageColor",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the stageColor to x",
+          "dot": "the stageColor = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "switchColorDepth",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the switchColorDepth",
+          "dot": "x = the switchColorDepth",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the switchColorDepth to x",
+          "dot": "the switchColorDepth = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.switchColorDepth",
+          "dot": "x = _player.switchColorDepth",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _player.switchColorDepth to x",
+          "dot": "_player.switchColorDepth = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "systemDate",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the systemDate",
+          "dot": "x = the systemDate",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "systemTrayIcon",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _movie.displayTemplate.systemTrayIcon",
+          "dot": "x = _movie.displayTemplate.systemTrayIcon",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set _movie.displayTemplate.systemTrayIcon to x",
+          "dot": "_movie.displayTemplate.systemTrayIcon = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to window(\"abc\").systemTrayIcon",
+          "dot": "x = window(\"abc\").systemTrayIcon",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the systemTrayIcon of window \"abc\""
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set window(\"abc\").systemTrayIcon to x",
+          "dot": "window(\"abc\").systemTrayIcon = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the systemTrayIcon of window \"abc\" to x"
+        }
+      ]
+    },
+    {
+      "name": "systemTrayTooltip",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _movie.displayTemplate.systemTrayTooltip",
+          "dot": "x = _movie.displayTemplate.systemTrayTooltip",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set _movie.displayTemplate.systemTrayTooltip to x",
+          "dot": "_movie.displayTemplate.systemTrayTooltip = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to window(\"abc\").systemTrayTooltip",
+          "dot": "x = window(\"abc\").systemTrayTooltip",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the systemTrayTooltip of window \"abc\""
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set window(\"abc\").systemTrayTooltip to x",
+          "dot": "window(\"abc\").systemTrayTooltip = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the systemTrayTooltip of window \"abc\" to x"
+        }
+      ]
+    },
+    {
+      "name": "the number of castMembers",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the number of castMembers",
+          "dot": "x = the number of castMembers",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "timeoutHandler",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to x.timeoutHandler",
+          "dot": "x = x.timeoutHandler",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set x to the timeOutHandler of x",
+            "d10": "set x to the timeoutHandler of x"
+          },
+          "canonical_dot": {
+            "d8": "x = x.timeOutHandler",
+            "d10": "x = x.timeoutHandler"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x.timeoutHandler to x",
+          "dot": "x.timeoutHandler = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set the timeOutHandler of x to x",
+            "d10": "set the timeoutHandler of x to x"
+          },
+          "canonical_dot": {
+            "d8": "x.timeOutHandler = x",
+            "d10": "x.timeoutHandler = x"
+          }
+        }
+      ]
+    },
+    {
+      "name": "timeoutKeyDown",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the timeoutKeyDown",
+          "dot": "x = the timeoutKeyDown",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the timeoutKeyDown to x",
+          "dot": "the timeoutKeyDown = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "timeoutLapsed",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the timeoutLapsed",
+          "dot": "x = the timeoutLapsed",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the timeoutLapsed to x",
+          "dot": "the timeoutLapsed = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "timeoutLength",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the timeoutLength",
+          "dot": "x = the timeoutLength",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the timeoutLength to x",
+          "dot": "the timeoutLength = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "timeoutList",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the timeoutList",
+          "dot": "x = the timeoutList",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set x to the timeOutList",
+            "d10": "set x to the timeoutList"
+          },
+          "canonical_dot": {
+            "d8": "x = the timeOutList",
+            "d10": "x = the timeoutList"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.timeoutList",
+          "dot": "x = _movie.timeoutList",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the timeoutList of _movie"
+        }
+      ]
+    },
+    {
+      "name": "timeoutMouse",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the timeoutMouse",
+          "dot": "x = the timeoutMouse",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the timeoutMouse to x",
+          "dot": "the timeoutMouse = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "timeoutPlay",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the timeoutPlay",
+          "dot": "x = the timeoutPlay",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the timeoutPlay to x",
+          "dot": "the timeoutPlay = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "timeoutScript",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the timeoutScript",
+          "dot": "x = the timeoutScript",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the timeoutScript to x",
+          "dot": "the timeoutScript = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "timer",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the timer",
+          "dot": "x = the timer",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the timer to x",
+          "dot": "the timer = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "toolXtraList",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _player.toolXtraList",
+          "dot": "x = _player.toolXtraList",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the toolXtraList of _player"
+        }
+      ]
+    },
+    {
+      "name": "trace",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the trace",
+          "dot": "x = the trace",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the trace to x",
+          "dot": "the trace = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to trace(5)",
+          "dot": "x = trace(5)",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "traceLoad",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the traceLoad",
+          "dot": "x = the traceLoad",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the traceLoad to x",
+          "dot": "the traceLoad = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.traceLoad",
+          "dot": "x = _movie.traceLoad",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the traceLoad of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.traceLoad to x",
+          "dot": "_movie.traceLoad = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the traceLoad of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "traceLogFile",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the traceLogFile",
+          "dot": "x = the traceLogFile",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the traceLogFile to x",
+          "dot": "the traceLogFile = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.traceLogFile",
+          "dot": "x = _movie.traceLogFile",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the traceLogFile of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.traceLogFile to x",
+          "dot": "_movie.traceLogFile = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the traceLogFile of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "traceScript",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _movie.traceScript",
+          "dot": "x = _movie.traceScript",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the traceScript of _movie"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set _movie.traceScript to x",
+          "dot": "_movie.traceScript = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the traceScript of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "transitionXtraList",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _player.transitionXtraList",
+          "dot": "x = _player.transitionXtraList",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the transitionXtraList of _player"
+        }
+      ]
+    },
+    {
+      "name": "updateLock",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the updateLock",
+          "dot": "x = the updateLock",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the updateLock to x",
+          "dot": "the updateLock = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.updateLock",
+          "dot": "x = _movie.updateLock",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the updateLock of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.updateLock to x",
+          "dot": "_movie.updateLock = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the updateLock of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "updateMovieEnabled",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the updateMovieEnabled",
+          "dot": "x = the updateMovieEnabled",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the updateMovieEnabled to x",
+          "dot": "the updateMovieEnabled = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "useFastQuads",
+      "kind": "property",
+      "versions": {
+        "min": "d8",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the useFastQuads",
+          "dot": "x = the useFastQuads",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the useFastQuads to x",
+          "dot": "the useFastQuads = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.useFastQuads",
+          "dot": "x = _movie.useFastQuads",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the useFastQuads of _movie"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set _movie.useFastQuads to x",
+          "dot": "_movie.useFastQuads = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the useFastQuads of _movie to x"
+        }
+      ]
+    },
+    {
+      "name": "userName",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the userName",
+          "dot": "x = the userName",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.userName",
+          "dot": "x = _player.userName",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the userName of _player"
+        }
+      ]
+    },
+    {
+      "name": "version",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "The books print global version (D4) and the bare version (D7): the bare read is rejected in d7, d8, d10 and d12 (Variable used before assigned a value) and global version only declares a user global named version (getglobal), not Director's property. The form is the version, which compiles as the movie property (getmovieprop) in every version: d4 mac, d4.0.4 to d12 win verbose and d7 to d12 win dot, compile probes. Only the read was probed. D10's _player.productVersion is productVersion, which has its own entry",
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "global version\nset x to version",
+          "dot": "global version\nx = version",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "videoForWindowsPresent",
+      "kind": "property",
+      "versions": {
+        "min": "d5",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the videoForWindowsPresent",
+          "dot": "x = the videoForWindowsPresent",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "windowList",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the windowList",
+          "dot": "x = the windowList",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _player.windowList",
+          "dot": "x = _player.windowList",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the windowList of _player"
+        }
+      ]
+    },
+    {
+      "name": "xtraList (property#movie#2)",
+      "kind": "property",
+      "versions": {
+        "min": "d10",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to _player.xtraList",
+          "dot": "x = _player.xtraList",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the xtraList of _player"
+        }
+      ]
+    },
+    {
+      "name": "xtraList (property#movie)",
+      "kind": "property",
+      "versions": {
+        "min": "d7",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the xtraList",
+          "dot": "x = the xtraList",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to _movie.xtraList",
+          "dot": "x = _movie.xtraList",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the xtraList of _movie"
+        }
+      ]
+    }
+  ]
+}

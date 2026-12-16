@@ -1,0 +1,9 @@
+on test56
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 113 .......................... <the inlineImeEnabled of _player>
+  [  4] setlocal 0 .............................. set x to the inlineImeEnabled of _player
+  [  6] gettoplevelprop 10 ...................... <_player>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 113 .......................... set the inlineImeEnabled of _player to x
+  [ 12] ret
+end

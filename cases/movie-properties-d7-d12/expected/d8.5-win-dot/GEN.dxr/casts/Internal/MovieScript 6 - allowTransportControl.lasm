@@ -1,0 +1,7 @@
+on test6
+  [  0] getmovieprop 12 ......................... <the allowTransportControl>
+  [  2] setlocal 0 .............................. x = the allowTransportControl
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 12 ......................... the allowTransportControl = x
+  [  8] ret
+end

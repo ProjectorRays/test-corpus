@@ -1,0 +1,9 @@
+on test28
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 56 ........................... <the debugPlaybackEnabled of _player>
+  [  4] setlocal 0 .............................. set x to the debugPlaybackEnabled of _player
+  [  6] gettoplevelprop 10 ...................... <_player>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 56 ........................... set the debugPlaybackEnabled of _player to x
+  [ 12] ret
+end

@@ -1,0 +1,6 @@
+on test62
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 125 .......................... <_movie.markerlist>
+  [  4] setlocal 0 .............................. x = _movie.markerlist
+  [  6] ret
+end

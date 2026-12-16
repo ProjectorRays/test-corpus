@@ -1,0 +1,6 @@
+on test18
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 37 ........................... <the rightMouseDown>
+  [  5] setlocal 0 .............................. x = the rightMouseDown
+  [  7] ret
+end

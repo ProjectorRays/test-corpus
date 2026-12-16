@@ -1,0 +1,9 @@
+on test31
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 62 ........................... <_player.disableImagingTransformation>
+  [  4] setlocal 0 .............................. x = _player.disableImagingTransformation
+  [  6] gettoplevelprop 10 ...................... <_player>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 62 ........................... _player.disableImagingTransformation = x
+  [ 12] ret
+end

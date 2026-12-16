@@ -1,0 +1,6 @@
+on test9
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 18 ........................... <_player.activeCastLib>
+  [  4] setlocal 0 .............................. x = _player.activeCastLib
+  [  6] ret
+end

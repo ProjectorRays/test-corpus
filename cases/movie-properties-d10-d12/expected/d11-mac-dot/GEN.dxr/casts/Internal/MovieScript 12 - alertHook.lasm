@@ -1,0 +1,9 @@
+on test12
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 24 ........................... <_player.alertHook>
+  [  4] setlocal 0 .............................. x = _player.alertHook
+  [  6] gettoplevelprop 10 ...................... <_player>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 24 ........................... _player.alertHook = x
+  [ 12] ret
+end

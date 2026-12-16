@@ -1,0 +1,5 @@
+on test1
+  [  0] gettoplevelprop 1 ....................... <_global>
+  [  2] setlocal 0 .............................. x = _global
+  [  4] ret
+end

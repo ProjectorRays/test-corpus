@@ -1,0 +1,6 @@
+on test37
+  [  0] gettoplevelprop 14 ...................... <_system>
+  [  2] getobjprop 75 ........................... <_system.environmentPropList>
+  [  4] setlocal 0 .............................. x = _system.environmentPropList
+  [  6] ret
+end

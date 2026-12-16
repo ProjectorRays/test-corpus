@@ -1,0 +1,5 @@
+on test7
+  [  0] gettoplevelprop 14 ...................... <_system>
+  [  2] setlocal 0 .............................. x = _system
+  [  4] ret
+end

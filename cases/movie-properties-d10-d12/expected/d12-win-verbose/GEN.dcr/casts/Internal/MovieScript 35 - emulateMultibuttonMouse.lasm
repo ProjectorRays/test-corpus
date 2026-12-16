@@ -1,0 +1,9 @@
+on test35
+  [  0] gettoplevelprop 10 ...................... <_player>
+  [  2] getobjprop 71 ........................... <the emulateMultibuttonMouse of _player>
+  [  4] setlocal 0 .............................. set x to the emulateMultibuttonMouse of _player
+  [  6] gettoplevelprop 10 ...................... <_player>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 71 ........................... set the emulateMultibuttonMouse of _player to x
+  [ 12] ret
+end

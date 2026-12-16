@@ -1,0 +1,9 @@
+on test88
+  [  0] gettoplevelprop 12 ...................... <_sound>
+  [  2] getobjprop 178 .......................... <_sound.soundEnabled>
+  [  4] setlocal 0 .............................. x = _sound.soundEnabled
+  [  6] gettoplevelprop 12 ...................... <_sound>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 178 .......................... _sound.soundEnabled = x
+  [ 12] ret
+end

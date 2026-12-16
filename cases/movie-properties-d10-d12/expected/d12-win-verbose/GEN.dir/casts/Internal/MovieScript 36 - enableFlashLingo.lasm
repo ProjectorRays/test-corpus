@@ -1,0 +1,9 @@
+on test36
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 73 ........................... <the enableFlashLingo of _movie>
+  [  4] setlocal 0 .............................. set x to the enableFlashLingo of _movie
+  [  6] gettoplevelprop 8 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 73 ........................... set the enableFlashLingo of _movie to x
+  [ 12] ret
+end

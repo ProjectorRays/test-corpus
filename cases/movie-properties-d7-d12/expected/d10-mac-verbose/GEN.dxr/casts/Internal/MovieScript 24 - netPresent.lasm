@@ -1,0 +1,9 @@
+on test24
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 49 .............................. <netPresent()>
+  [  4] setlocal 0 .............................. set x to netPresent()
+  [  6] pushint8 37 ............................. <37>
+  [  8] get 7 ................................... <the netPresent>
+  [ 10] setlocal 0 .............................. set x to the netPresent
+  [ 12] ret
+end

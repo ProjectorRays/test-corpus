@@ -1,0 +1,5 @@
+on test21
+  [  0] getmovieprop 42 ......................... <the movieCopyrightInfo>
+  [  3] setlocal 0 .............................. x = the movieCopyrightInfo
+  [  5] ret
+end

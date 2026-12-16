@@ -1,0 +1,9 @@
+on test11
+  [  0] gettoplevelprop 8 ....................... <_movie>
+  [  2] getobjprop 22 ........................... <_movie.actorList>
+  [  4] setlocal 0 .............................. x = _movie.actorList
+  [  6] gettoplevelprop 8 ....................... <_movie>
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 22 ........................... _movie.actorList = x
+  [ 12] ret
+end

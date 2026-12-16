@@ -1,0 +1,7 @@
+on test13
+  [  0] getmovieprop 18 ......................... <the frameScript>
+  [  2] setlocal 0 .............................. set x to the frameScript
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 18 ......................... set the frameScript to x
+  [  8] ret
+end
