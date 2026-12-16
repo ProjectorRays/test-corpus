@@ -112,6 +112,7 @@
         "min": "d7",
         "max": "d12"
       },
+      "note": "The set of member(N).P starts at d8 in verbose (d7 win verbose rejects a dotted set target); at d7 the d7-only form l*-set-d7 sets it with 'the P of member(N)' in verbose and with member(N).P in dot, which d7 dot accepts (compile probes). The two d7 spellings are different programs (old set instruction against setobjprop).",
       "forms": [
         {
           "id": "l1-get",
@@ -122,6 +123,16 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to (member 1).alignment"
+        },
+        {
+          "id": "l1-set-d7",
+          "verbose": "set x to 1\nset the alignment of member(1) to x",
+          "dot": "x = 1\nmember(1).alignment = x",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to 1\nset the alignment of member 1 to x"
         },
         {
           "id": "l1-set",
@@ -4533,6 +4544,7 @@
         "min": "d5",
         "max": "d12"
       },
+      "note": "The set of member(N).P starts at d8 in verbose (d7 win verbose rejects a dotted set target); at d7 the d7-only form l*-set-d7 sets it with 'the P of member(N)' in verbose and with member(N).P in dot, which d7 dot accepts (compile probes). The two d7 spellings are different programs (old set instruction against setobjprop).",
       "forms": [
         {
           "id": "l1-get",
@@ -4563,6 +4575,16 @@
           "canonical_verbose": "set x to (member 1).font"
         },
         {
+          "id": "l2-set-d7",
+          "verbose": "set x to 1\nset the font of member(1) to x",
+          "dot": "x = 1\nmember(1).font = x",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to 1\nset the font of member 1 to x"
+        },
+        {
           "id": "l2-set",
           "verbose": "set x to 1\nset member(1).font to x",
           "dot": "x = 1\nmember(1).font = x",
@@ -4580,6 +4602,7 @@
         "min": "d5",
         "max": "d12"
       },
+      "note": "The set of member(N).P starts at d8 in verbose (d7 win verbose rejects a dotted set target); at d7 the d7-only form l*-set-d7 sets it with 'the P of member(N)' in verbose and with member(N).P in dot, which d7 dot accepts (compile probes). The two d7 spellings are different programs (old set instruction against setobjprop).",
       "forms": [
         {
           "id": "l1-get",
@@ -4608,6 +4631,16 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to (member 1).fontSize"
+        },
+        {
+          "id": "l2-set-d7",
+          "verbose": "set x to 1\nset the fontSize of member(1) to x",
+          "dot": "x = 1\nmember(1).fontSize = x",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to 1\nset the fontSize of member 1 to x"
         },
         {
           "id": "l2-set",
@@ -4658,6 +4691,16 @@
           "canonical_verbose": "set x to (member 1).fontStyle"
         },
         {
+          "id": "l2-set-d7",
+          "verbose": "set x to 1\nset the fontStyle of member(1) to x",
+          "dot": "x = 1\nmember(1).fontStyle = x",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to 1\nset the fontStyle of member 1 to x"
+        },
+        {
           "id": "l2-set",
           "verbose": "set x to 1\nset member(1).fontStyle to x",
           "dot": "x = 1\nmember(1).fontStyle = x",
@@ -4675,6 +4718,16 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to (member 1).char[5].fontStyle"
+        },
+        {
+          "id": "l3-set-d7",
+          "verbose": "set x to 1\nset the fontStyle of char 5 of member(1) to x",
+          "dot": "x = 1\nmember(1).char[5].fontStyle = x",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to 1\nset the fontStyle of char 5 of member 1 to x"
         },
         {
           "id": "l3-set",
@@ -4714,6 +4767,16 @@
           "canonical_verbose": "set x to (member 1).word[5].fontStyle"
         },
         {
+          "id": "l5-set-d7",
+          "verbose": "set x to 1\nset the fontStyle of word 5 of member(1) to x",
+          "dot": "x = 1\nmember(1).word[5].fontStyle = x",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to 1\nset the fontStyle of word 5 of member 1 to x"
+        },
+        {
           "id": "l5-set",
           "verbose": "set x to 1\nset member(1).word[5].fontStyle to x",
           "dot": "x = 1\nmember(1).word[5].fontStyle = x",
@@ -4751,6 +4814,16 @@
           "canonical_verbose": "set x to (member 1).line[5].fontStyle"
         },
         {
+          "id": "l7-set-d7",
+          "verbose": "set x to 1\nset the fontStyle of line 5 of member(1) to x",
+          "dot": "x = 1\nmember(1).line[5].fontStyle = x",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to 1\nset the fontStyle of line 5 of member 1 to x"
+        },
+        {
           "id": "l7-set",
           "verbose": "set x to 1\nset member(1).line[5].fontStyle to x",
           "dot": "x = 1\nmember(1).line[5].fontStyle = x",
@@ -4786,6 +4859,7 @@
         "min": "d4",
         "max": "d12"
       },
+      "note": "The set of member(N).P starts at d8 in verbose (d7 win verbose rejects a dotted set target); at d7 the d7-only form l*-set-d7 sets it with 'the P of member(N)' in verbose and with member(N).P in dot, which d7 dot accepts (compile probes). The two d7 spellings are different programs (old set instruction against setobjprop).",
       "forms": [
         {
           "id": "l1-get",
@@ -4843,6 +4917,17 @@
             "d7": "x = member(1).forecolor",
             "d8": "x = member(1).foreColor"
           }
+        },
+        {
+          "id": "l3-set-d7",
+          "verbose": "set x to 1\nset the foreColor of member(1) to x",
+          "dot": "x = 1\nmember(1).foreColor = x",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to 1\nset the foreColor of member 1 to x",
+          "canonical_dot": "x = 1\nmember(1).forecolor = x"
         },
         {
           "id": "l3-set",
@@ -6248,6 +6333,7 @@
         "min": "d5",
         "max": "d12"
       },
+      "note": "The set of member(N).P starts at d8 in verbose (d7 win verbose rejects a dotted set target); at d7 the d7-only form l*-set-d7 sets it with 'the P of member(N)' in verbose and with member(N).P in dot, which d7 dot accepts (compile probes). The two d7 spellings are different programs (old set instruction against setobjprop).",
       "forms": [
         {
           "id": "l1-get",
@@ -6276,6 +6362,16 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to (member 1).lineHeight"
+        },
+        {
+          "id": "l2-set-d7",
+          "verbose": "set x to 1\nset the lineHeight of member(1) to x",
+          "dot": "x = 1\nmember(1).lineHeight = x",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to 1\nset the lineHeight of member 1 to x"
         },
         {
           "id": "l2-set",

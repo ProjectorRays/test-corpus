@@ -1222,6 +1222,69 @@
           "covers": [
             "member-properties/originPoint/l2-set-d7"
           ]
+        },
+        {
+          "number": 130,
+          "name": "alignment",
+          "type": "movie",
+          "source": "m130.ls",
+          "canonical": "m130.canonical.ls",
+          "covers": [
+            "member-properties/alignment/l1-set-d7"
+          ]
+        },
+        {
+          "number": 131,
+          "name": "font",
+          "type": "movie",
+          "source": "m131.ls",
+          "canonical": "m131.canonical.ls",
+          "covers": [
+            "member-properties/font/l2-set-d7"
+          ]
+        },
+        {
+          "number": 132,
+          "name": "fontSize",
+          "type": "movie",
+          "source": "m132.ls",
+          "canonical": "m132.canonical.ls",
+          "covers": [
+            "member-properties/fontSize/l2-set-d7"
+          ]
+        },
+        {
+          "number": 133,
+          "name": "fontStyle",
+          "type": "movie",
+          "source": "m133.ls",
+          "canonical": "m133.canonical.ls",
+          "covers": [
+            "member-properties/fontStyle/l2-set-d7",
+            "member-properties/fontStyle/l3-set-d7",
+            "member-properties/fontStyle/l5-set-d7",
+            "member-properties/fontStyle/l7-set-d7"
+          ]
+        },
+        {
+          "number": 134,
+          "name": "foreColor",
+          "type": "movie",
+          "source": "m134.ls",
+          "canonical": "m134.canonical.ls",
+          "covers": [
+            "member-properties/foreColor/l3-set-d7"
+          ]
+        },
+        {
+          "number": 135,
+          "name": "lineHeight",
+          "type": "movie",
+          "source": "m135.ls",
+          "canonical": "m135.canonical.ls",
+          "covers": [
+            "member-properties/lineHeight/l2-set-d7"
+          ]
         }
       ]
     }
