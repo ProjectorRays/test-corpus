@@ -256,6 +256,15 @@
           }
         },
         {
+          "id": "l1-set",
+          "verbose": "set x to 1\nset the bottom of sprite 1 to x",
+          "dot": "x = 1\nthe bottom of sprite 1 = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
           "id": "l2-get",
           "verbose": "set x to sprite(1).bottom",
           "dot": "x = sprite(1).bottom",
@@ -633,7 +642,7 @@
         "min": "d7",
         "max": "d12"
       },
-      "note": "D7 prints the property without the (fieldOfView of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "note": "D7 prints the property without the (fieldOfView of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d7 and d8 win dot); the form reads it with the",
       "forms": [
         {
           "id": "l1-get",
@@ -906,7 +915,7 @@
         "min": "d7",
         "max": "d12"
       },
-      "note": "D7 prints the property without the (hotSpotEnterCallback of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "note": "D7 prints the property without the (hotSpotEnterCallback of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d7 and d8 win dot); the form reads it with the",
       "forms": [
         {
           "id": "l1-get",
@@ -958,7 +967,7 @@
         "min": "d7",
         "max": "d12"
       },
-      "note": "D7 prints the property without the (hotSpotExitCallback of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "note": "D7 prints the property without the (hotSpotExitCallback of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d7 and d8 win dot); the form reads it with the",
       "forms": [
         {
           "id": "l1-get",
@@ -1065,6 +1074,15 @@
           "dot": "x = the left of sprite 1",
           "versions": {
             "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x to 1\nset the left of sprite 1 to x",
+          "dot": "x = 1\nthe left of sprite 1 = x",
+          "versions": {
+            "min": "d8",
             "max": "d12"
           }
         },
@@ -1475,7 +1493,7 @@
         "min": "d7",
         "max": "d12"
       },
-      "note": "D7 prints the property without the (motionQuality of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "note": "D7 prints the property without the (motionQuality of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d7 and d8 win dot); the form reads it with the",
       "forms": [
         {
           "id": "l1-get",
@@ -1797,7 +1815,7 @@
         "min": "d7",
         "max": "d12"
       },
-      "note": "D7 prints the property without the (node of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "note": "D7 prints the property without the (node of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d7 and d8 win dot); the form reads it with the",
       "forms": [
         {
           "id": "l1-get",
@@ -1849,7 +1867,7 @@
         "min": "d7",
         "max": "d12"
       },
-      "note": "D7 prints the property without the (nodeEnterCallback of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "note": "D7 prints the property without the (nodeEnterCallback of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d7 and d8 win dot); the form reads it with the",
       "forms": [
         {
           "id": "l1-get",
@@ -1901,7 +1919,7 @@
         "min": "d7",
         "max": "d12"
       },
-      "note": "D7 prints the property without the (nodeExitCallback of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "note": "D7 prints the property without the (nodeExitCallback of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d7 and d8 win dot); the form reads it with the",
       "forms": [
         {
           "id": "l1-get",
@@ -1953,7 +1971,7 @@
         "min": "d7",
         "max": "d12"
       },
-      "note": "D7 prints the property without the (nodeType of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "note": "D7 prints the property without the (nodeType of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d7 and d8 win dot); the form reads it with the",
       "forms": [
         {
           "id": "l1-get",
@@ -1985,7 +2003,7 @@
         "min": "d7",
         "max": "d12"
       },
-      "note": "D7 prints the property without the (pan of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "note": "D7 prints the property without the (pan of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d7 and d8 win dot); the form reads it with the",
       "forms": [
         {
           "id": "l1-get",
@@ -2234,6 +2252,15 @@
           }
         },
         {
+          "id": "l1-set",
+          "verbose": "set x to 1\nset the right of sprite 1 to x",
+          "dot": "x = 1\nthe right of sprite 1 = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        },
+        {
           "id": "l2-get",
           "verbose": "set x to sprite(1).right",
           "dot": "x = sprite(1).right",
@@ -2298,6 +2325,15 @@
           "dot": "x = the scoreColor of sprite 1",
           "versions": {
             "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x to 1\nset the scoreColor of sprite 1 to x",
+          "dot": "x = 1\nthe scoreColor of sprite 1 = x",
+          "versions": {
+            "min": "d8",
             "max": "d12"
           }
         },
@@ -2429,7 +2465,7 @@
         "min": "d4",
         "max": "d12"
       },
-      "note": "D7 prints the property without the (scriptNum of sprite N), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "note": "D4 prints the property without the (scriptNum of sprite N), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d5 and d6 win verbose, d7 win dot); the form reads it with the",
       "forms": [
         {
           "id": "l1-get",
@@ -2437,6 +2473,15 @@
           "dot": "x = the scriptNum of sprite 1",
           "versions": {
             "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x to 1\nset the scriptNum of sprite 1 to x",
+          "dot": "x = 1\nthe scriptNum of sprite 1 = x",
+          "versions": {
+            "min": "d8",
             "max": "d12"
           }
         },
@@ -2634,7 +2679,7 @@
         "min": "d7",
         "max": "d12"
       },
-      "note": "D7 prints the property without the (staticQuality of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "note": "D7 prints the property without the (staticQuality of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d7 and d8 win dot); the form reads it with the",
       "forms": [
         {
           "id": "l1-get",
@@ -2769,7 +2814,7 @@
         "min": "d7",
         "max": "d12"
       },
-      "note": "D7 prints the property without the (tilt of sprite N), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "note": "D7 prints the property without the (tilt of sprite N), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d7 and d8 win dot); the form reads it with the",
       "forms": [
         {
           "id": "l1-get",
@@ -2848,6 +2893,15 @@
           "dot": "x = the top of sprite 1",
           "versions": {
             "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set x to 1\nset the top of sprite 1 to x",
+          "dot": "x = 1\nthe top of sprite 1 = x",
+          "versions": {
+            "min": "d8",
             "max": "d12"
           }
         },
@@ -3229,7 +3283,7 @@
         "min": "d7",
         "max": "d12"
       },
-      "note": "D7 prints the property without the (triggerCallback of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "note": "D7 prints the property without the (triggerCallback of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d7 and d8 win dot); the form reads it with the",
       "forms": [
         {
           "id": "l1-get",
@@ -3545,7 +3599,7 @@
         "min": "d7",
         "max": "d12"
       },
-      "note": "D7 prints the property without the (warpMode of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d4.0.4 to d6 and d7 to d8 win); the form reads it with the",
+      "note": "D7 prints the property without the (warpMode of sprite whichQTVRSprite), which does not compile (Variable used before assigned a value: compile probes 2026-12-15, d7 and d8 win dot); the form reads it with the",
       "forms": [
         {
           "id": "l1-get",

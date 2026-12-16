@@ -162,6 +162,7 @@
           "source": "m14.ls",
           "canonical": "m14.canonical.ls",
           "covers": [
+            "sprite-properties/scriptNum/l1-set",
             "sprite-properties/scriptNum/l2-get",
             "sprite-properties/scriptNum/l2-set"
           ]
@@ -298,6 +299,51 @@
           "covers": [
             "sprite-properties/warpMode/l2-get",
             "sprite-properties/warpMode/l2-set"
+          ]
+        },
+        {
+          "number": 29,
+          "name": "bottom",
+          "type": "movie",
+          "source": "m29.ls",
+          "covers": [
+            "sprite-properties/bottom/l1-set"
+          ]
+        },
+        {
+          "number": 30,
+          "name": "left",
+          "type": "movie",
+          "source": "m30.ls",
+          "covers": [
+            "sprite-properties/left/l1-set"
+          ]
+        },
+        {
+          "number": 31,
+          "name": "right",
+          "type": "movie",
+          "source": "m31.ls",
+          "covers": [
+            "sprite-properties/right/l1-set"
+          ]
+        },
+        {
+          "number": 32,
+          "name": "scoreColor",
+          "type": "movie",
+          "source": "m32.ls",
+          "covers": [
+            "sprite-properties/scoreColor/l1-set"
+          ]
+        },
+        {
+          "number": 33,
+          "name": "top",
+          "type": "movie",
+          "source": "m33.ls",
+          "covers": [
+            "sprite-properties/top/l1-set"
           ]
         }
       ]
