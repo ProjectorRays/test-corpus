@@ -21,7 +21,8 @@
           "source": "m1.ls",
           "canonical": "m1.canonical.ls",
           "covers": [
-            "sprite-properties/currentTime (property#sprite)/l4-get"
+            "sprite-properties/currentTime (property#sprite)/l4-get",
+            "sprite-properties/currentTime (property#sprite)/l4-set"
           ]
         },
         {

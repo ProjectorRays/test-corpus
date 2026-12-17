@@ -4,5 +4,10 @@ on test26
   [  4] extcall 43 .............................. <castLib(1)>
   [  6] getobjprop 44 ........................... <castLib(1).fileName>
   [  8] setlocal 0 .............................. x = castLib(1).fileName
-  [ 10] ret
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglist 1 ........................... <1>
+  [ 14] extcall 43 .............................. <castLib(1)>
+  [ 16] getlocal 0 .............................. <x>
+  [ 18] setobjprop 44 ........................... castLib(1).fileName = x
+  [ 20] ret
 end

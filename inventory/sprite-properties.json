@@ -479,6 +479,15 @@
           "canonical_verbose": "set x to the currentTime of sprite(1)"
         },
         {
+          "id": "l1-set",
+          "verbose": "set the currentTime of sprite(1) to x",
+          "dot": "sprite(1).currentTime = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
           "id": "l2-get",
           "verbose": "set x to the currentTime of sprite 1",
           "dot": "x = the currentTime of sprite 1",
@@ -488,6 +497,17 @@
           },
           "canonical_verbose": "set x to the currentTime of sprite(1)",
           "canonical_dot": "x = sprite(1).currentTime"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the currentTime of sprite 1 to x",
+          "dot": "the currentTime of sprite 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the currentTime of sprite(1) to x",
+          "canonical_dot": "sprite(1).currentTime = x"
         },
         {
           "id": "l3-get",
@@ -501,6 +521,17 @@
           "canonical_dot": "x = sound(5).currentTime"
         },
         {
+          "id": "l3-set",
+          "verbose": "set the currentTime of sound 5 to x",
+          "dot": "the currentTime of sound 5 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the currentTime of sound(5) to x",
+          "canonical_dot": "sound(5).currentTime = x"
+        },
+        {
           "id": "l4-get",
           "verbose": "set x to sound(1).currentTime",
           "dot": "x = sound(1).currentTime",
@@ -509,6 +540,15 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to the currentTime of sound(1)"
+        },
+        {
+          "id": "l4-set",
+          "verbose": "set the currentTime of sound(1) to x",
+          "dot": "sound(1).currentTime = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
         }
       ]
     },

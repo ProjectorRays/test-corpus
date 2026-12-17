@@ -162,7 +162,8 @@
           "source": "m15.ls",
           "canonical": "m15.canonical.ls",
           "covers": [
-            "movie-properties/name/l3-get"
+            "movie-properties/name/l3-get",
+            "movie-properties/name/l3-set"
           ]
         }
       ]

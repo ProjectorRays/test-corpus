@@ -6,8 +6,17 @@ on test18
   [  8] setlocal 0 .............................. set x to the width of member 1
   [ 10] pushint8 1 .............................. <1>
   [ 12] pusharglist 1 ........................... <1>
-  [ 14] extcall 3 ............................... <sprite(1)>
-  [ 16] getobjprop 38 ........................... <the width of sprite(1)>
-  [ 18] setlocal 0 .............................. set x to the width of sprite(1)
-  [ 20] ret
+  [ 14] extcall 1 ............................... <member 1>
+  [ 16] getlocal 0 .............................. <x>
+  [ 18] setobjprop 38 ........................... set the width of member 1 to x
+  [ 20] pushint8 1 .............................. <1>
+  [ 22] pusharglist 1 ........................... <1>
+  [ 24] extcall 3 ............................... <sprite(1)>
+  [ 26] getobjprop 38 ........................... <the width of sprite(1)>
+  [ 28] setlocal 0 .............................. set x to the width of sprite(1)
+  [ 30] pushint8 1 .............................. <1>
+  [ 32] getlocal 0 .............................. <x>
+  [ 34] pushint8 27 ............................. <27>
+  [ 36] set 6 ................................... set the width of sprite 1 to x
+  [ 38] ret
 end

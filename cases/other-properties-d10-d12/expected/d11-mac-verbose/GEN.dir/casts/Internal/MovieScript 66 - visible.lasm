@@ -2,12 +2,12 @@ on test66
   [  0] pushcons 0 .............................. <"abc">
   [  2] pusharglist 1 ........................... <"abc">
   [  4] extcall 7 ............................... <window "abc">
-  [  6] getobjprop 134 .......................... <the visible of window "abc">
+  [  6] getobjprop 135 .......................... <the visible of window "abc">
   [  8] setlocal 0 .............................. set x to the visible of window "abc"
   [ 10] pushcons 0 .............................. <"abc">
   [ 12] pusharglist 1 ........................... <"abc">
   [ 14] extcall 7 ............................... <window "abc">
   [ 16] getlocal 0 .............................. <x>
-  [ 18] setobjprop 134 .......................... set the visible of window "abc" to x
+  [ 18] setobjprop 135 .......................... set the visible of window "abc" to x
   [ 20] ret
 end

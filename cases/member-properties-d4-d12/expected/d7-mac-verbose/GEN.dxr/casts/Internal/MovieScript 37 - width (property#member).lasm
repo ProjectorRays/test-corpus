@@ -4,5 +4,10 @@ on test37
   [  5] extcall 1 ............................... <cast 1>
   [  7] getobjprop 66 ........................... <the width of cast 1>
   [ 10] setlocal 0 .............................. set x to the width of cast 1
-  [ 12] ret
+  [ 12] pushint8 1 .............................. <1>
+  [ 15] pusharglist 1 ........................... <1>
+  [ 17] extcall 1 ............................... <cast 1>
+  [ 19] getlocal 0 .............................. <x>
+  [ 21] setobjprop 66 ........................... set the width of cast 1 to x
+  [ 24] ret
 end

@@ -720,6 +720,15 @@
             "commands/zoomBox/l1",
             "commands/zoomBox/l1-short"
           ]
+        },
+        {
+          "number": 80,
+          "name": "add",
+          "type": "movie",
+          "source": "m80.ls",
+          "covers": [
+            "commands/add/l1"
+          ]
         }
       ]
     }

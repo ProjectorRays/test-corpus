@@ -1285,6 +1285,56 @@
           "covers": [
             "member-properties/lineHeight/l2-set-d7"
           ]
+        },
+        {
+          "number": 136,
+          "name": "castLibNum",
+          "type": "movie",
+          "source": "m136.ls",
+          "canonical": "m136.canonical.ls",
+          "covers": [
+            "member-properties/castLibNum/l2-set-d7"
+          ]
+        },
+        {
+          "number": 137,
+          "name": "height",
+          "type": "movie",
+          "source": "m137.ls",
+          "canonical": "m137.canonical.ls",
+          "covers": [
+            "member-properties/height/l3-set-d7"
+          ]
+        },
+        {
+          "number": 138,
+          "name": "hilite",
+          "type": "movie",
+          "source": "m138.ls",
+          "canonical": "m138.canonical.ls",
+          "covers": [
+            "member-properties/hilite/l3-set-d7"
+          ]
+        },
+        {
+          "number": 139,
+          "name": "rect",
+          "type": "movie",
+          "source": "m139.ls",
+          "canonical": "m139.canonical.ls",
+          "covers": [
+            "member-properties/rect/l3-set-d7"
+          ]
+        },
+        {
+          "number": 140,
+          "name": "width (property#member)",
+          "type": "movie",
+          "source": "m140.ls",
+          "canonical": "m140.canonical.ls",
+          "covers": [
+            "member-properties/width (property#member)/l3-set-d7"
+          ]
         }
       ]
     }

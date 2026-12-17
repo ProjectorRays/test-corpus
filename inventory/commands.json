@@ -59,6 +59,34 @@
       ]
     },
     {
+      "name": "add",
+      "kind": "command",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "add [1, 2], 5",
+          "dot": "add [1, 2], 5",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "([1, 2]).add(5)",
+          "dot": "([1, 2]).add(5)",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
       "name": "addAt",
       "kind": "command",
       "versions": {

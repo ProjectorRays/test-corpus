@@ -3,7 +3,13 @@ on test16
   [  2] getobjprop 28 ........................... <the script of x>
   [  4] setlocal 0 .............................. set x to the script of x
   [  6] getlocal 0 .............................. <x>
-  [  8] getobjprop 28 ........................... <the script of x>
-  [ 10] setlocal 0 .............................. set x to the script of x
-  [ 12] ret
+  [  8] getlocal 0 .............................. <x>
+  [ 10] setobjprop 28 ........................... set the script of x to x
+  [ 12] getlocal 0 .............................. <x>
+  [ 14] getobjprop 28 ........................... <the script of x>
+  [ 16] setlocal 0 .............................. set x to the script of x
+  [ 18] getlocal 0 .............................. <x>
+  [ 20] getlocal 0 .............................. <x>
+  [ 22] setobjprop 28 ........................... set the script of x to x
+  [ 24] ret
 end

@@ -11509,7 +11509,7 @@
         "min": "d8.5",
         "max": "d12"
       },
-      "note": "D8.5 breaks the member line before [backdropIndex] Verbose rejects a dotted set of a chain that starts at sprite(N) (Expected a variable, d8.5 to d12 win), so the verbose case of the set forms l1-set is the rewrite `set the P of <chain> to x`, not the book form. For a chain of two or more properties that is a different program (getobjprop where the dotted set compiles to getchainedprop); the dot case keeps the book form.",
+      "note": "D8.5 breaks the member line before [backdropIndex]. Verbose rejects a dotted set of a chain that starts at sprite(N) (Expected a variable, d8.5 to d12 win), so the verbose case of the set forms l1-set is the rewrite `set the P of <chain> to x`, not the book form. For a chain of two or more properties that is a different program (getobjprop where the dotted set compiles to getchainedprop); the dot case keeps the book form.",
       "forms": [
         {
           "id": "l1-get",
@@ -12467,7 +12467,7 @@
         "min": "d8.5",
         "max": "d12"
       },
-      "note": "D8.5 breaks the member lines before [backdropIndex] and [overlayIndex] Verbose rejects a dotted set of a chain that starts at sprite(N) (Expected a variable, d8.5 to d12 win), so the verbose case of the set forms l1-set, l3-set is the rewrite `set the P of <chain> to x`, not the book form. For a chain of two or more properties that is a different program (getobjprop where the dotted set compiles to getchainedprop); the dot case keeps the book form.",
+      "note": "D8.5 breaks the member lines before [backdropIndex] and [overlayIndex]. Verbose rejects a dotted set of a chain that starts at sprite(N) (Expected a variable, d8.5 to d12 win), so the verbose case of the set forms l1-set, l3-set is the rewrite `set the P of <chain> to x`, not the book form. For a chain of two or more properties that is a different program (getobjprop where the dotted set compiles to getchainedprop); the dot case keeps the book form.",
       "forms": [
         {
           "id": "l1-get",
@@ -13597,7 +13597,7 @@
         "min": "d8.5",
         "max": "d12"
       },
-      "note": "D8.5 breaks the member lines before [backdropIndex] and [overlayIndex] Verbose rejects a dotted set of a chain that starts at sprite(N) (Expected a variable, d8.5 to d12 win), so the verbose case of the set forms l1-set, l3-set is the rewrite `set the P of <chain> to x`, not the book form. For a chain of two or more properties that is a different program (getobjprop where the dotted set compiles to getchainedprop); the dot case keeps the book form.",
+      "note": "D8.5 breaks the member lines before [backdropIndex] and [overlayIndex]. Verbose rejects a dotted set of a chain that starts at sprite(N) (Expected a variable, d8.5 to d12 win), so the verbose case of the set forms l1-set, l3-set is the rewrite `set the P of <chain> to x`, not the book form. For a chain of two or more properties that is a different program (getobjprop where the dotted set compiles to getchainedprop); the dot case keeps the book form.",
       "forms": [
         {
           "id": "l1-get",

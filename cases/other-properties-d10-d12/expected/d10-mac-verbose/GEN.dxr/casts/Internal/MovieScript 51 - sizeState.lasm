@@ -2,7 +2,7 @@ on test51
   [  0] pushcons 0 .............................. <"abc">
   [  2] pusharglist 1 ........................... <"abc">
   [  4] extcall 7 ............................... <window "abc">
-  [  6] getobjprop 104 .......................... <the sizeState of window "abc">
+  [  6] getobjprop 105 .......................... <the sizeState of window "abc">
   [  8] setlocal 0 .............................. set x to the sizeState of window "abc"
   [ 10] ret
 end

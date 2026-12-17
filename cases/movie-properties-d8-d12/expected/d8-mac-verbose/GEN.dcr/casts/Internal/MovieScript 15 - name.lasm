@@ -4,5 +4,10 @@ on test15
   [  5] extcall 29 .............................. <xtra(5)>
   [  7] getobjprop 30 ........................... <the name of xtra(5)>
   [  9] setlocal 0 .............................. set x to the name of xtra(5)
-  [ 11] ret
+  [ 11] pushint8 5 .............................. <5>
+  [ 14] pusharglist 1 ........................... <5>
+  [ 16] extcall 29 .............................. <xtra(5)>
+  [ 18] getlocal 0 .............................. <x>
+  [ 20] setobjprop 30 ........................... set the name of xtra(5) to x
+  [ 22] ret
 end

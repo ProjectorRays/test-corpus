@@ -3135,6 +3135,17 @@
           "canonical_dot": "x = xtra(5).name"
         },
         {
+          "id": "l1-set",
+          "verbose": "set the name of Xtra 5 to x",
+          "dot": "the name of Xtra 5 = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the name of xtra(5) to x",
+          "canonical_dot": "xtra(5).name = x"
+        },
+        {
           "id": "l2-get",
           "verbose": "set x to the name of xtra 5",
           "dot": "x = the name of xtra 5",
@@ -3146,6 +3157,17 @@
           "canonical_dot": "x = xtra(5).name"
         },
         {
+          "id": "l2-set",
+          "verbose": "set the name of xtra 5 to x",
+          "dot": "the name of xtra 5 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the name of xtra(5) to x",
+          "canonical_dot": "xtra(5).name = x"
+        },
+        {
           "id": "l3-get",
           "verbose": "set x to xtra(5).name",
           "dot": "x = xtra(5).name",
@@ -3154,6 +3176,16 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to the name of xtra(5)"
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set xtra(5).name to x",
+          "dot": "xtra(5).name = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the name of xtra(5) to x"
         }
       ]
     },

@@ -4,5 +4,9 @@ on test7
   [  4] extcall 3 ............................... <sprite(1)>
   [  6] getobjprop 16 ........................... <the height of sprite(1)>
   [  8] setlocal 0 .............................. set x to the height of sprite(1)
-  [ 10] ret
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] getlocal 0 .............................. <x>
+  [ 14] pushint8 8 .............................. <8>
+  [ 16] set 6 ................................... set the height of sprite 1 to x
+  [ 18] ret
 end

@@ -991,6 +991,25 @@
       ]
     },
     {
+      "name": "factory",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to factory(\"abc\")",
+          "dot": "x = factory(\"abc\")",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
       "name": "findEmpty",
       "kind": "function",
       "versions": {
@@ -4446,6 +4465,34 @@
           "dot": "x = the pauseState",
           "versions": {
             "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "PI",
+      "kind": "function",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1",
+          "verbose": "set x to pi()",
+          "dot": "x = pi()",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to PI",
+          "dot": "x = PI",
+          "versions": {
+            "min": "d7",
             "max": "d12"
           }
         }

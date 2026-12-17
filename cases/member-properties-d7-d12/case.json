@@ -294,7 +294,9 @@
           "covers": [
             "member-properties/castLibNum/l2-get",
             "member-properties/castLibNum/l3-get",
-            "member-properties/castLibNum/l4-get"
+            "member-properties/castLibNum/l3-set",
+            "member-properties/castLibNum/l4-get",
+            "member-properties/castLibNum/l4-set"
           ]
         },
         {
@@ -813,7 +815,9 @@
           "covers": [
             "member-properties/height/l3-get",
             "member-properties/height/l4-get",
-            "member-properties/height/l5-get"
+            "member-properties/height/l4-set",
+            "member-properties/height/l5-get",
+            "member-properties/height/l5-set"
           ]
         },
         {

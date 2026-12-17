@@ -98,8 +98,11 @@
           "canonical": "m7.canonical.ls",
           "covers": [
             "sprite-properties/currentTime (property#sprite)/l1-get",
+            "sprite-properties/currentTime (property#sprite)/l1-set",
             "sprite-properties/currentTime (property#sprite)/l2-get",
-            "sprite-properties/currentTime (property#sprite)/l3-get"
+            "sprite-properties/currentTime (property#sprite)/l2-set",
+            "sprite-properties/currentTime (property#sprite)/l3-get",
+            "sprite-properties/currentTime (property#sprite)/l3-set"
           ]
         },
         {

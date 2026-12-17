@@ -5,5 +5,11 @@ on test48
   [  6] pusharglist 3 ........................... <_movie, #script, 5>
   [  8] objcall 71 .............................. <_movie.script[5]>
   [ 10] setlocal 0 .............................. set x to _movie.script[5]
-  [ 12] ret
+  [ 12] gettoplevelprop 97 ...................... <_movie>
+  [ 14] pushsymb 98 ............................. <#script>
+  [ 16] pushint8 5 .............................. <5>
+  [ 18] getlocal 0 .............................. <x>
+  [ 20] pusharglistnoret 4 ...................... <_movie, #script, 5, x>
+  [ 22] objcall 99 .............................. set _movie.script[5] to x
+  [ 24] ret
 end

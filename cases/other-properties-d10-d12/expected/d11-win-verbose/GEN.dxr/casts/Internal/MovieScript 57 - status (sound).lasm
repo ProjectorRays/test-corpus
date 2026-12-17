@@ -2,7 +2,7 @@ on test57
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 31 .............................. <sound(1)>
-  [  6] getobjprop 116 .......................... <the status of sound(1)>
+  [  6] getobjprop 117 .......................... <the status of sound(1)>
   [  8] setlocal 0 .............................. set x to the status of sound(1)
   [ 10] ret
 end

@@ -1553,6 +1553,15 @@
           }
         },
         {
+          "id": "l1-set",
+          "verbose": "set the castLibNum of sprite 1 to x",
+          "dot": "the castLibNum of sprite 1 = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        },
+        {
           "id": "l2-get",
           "verbose": "set x to member(1).castLibNum",
           "dot": "x = member(1).castLibNum",
@@ -1561,6 +1570,26 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to the castLibNum of member 1"
+        },
+        {
+          "id": "l2-set-d7",
+          "verbose": "set x to 1\nset the castLibNum of member(1) to x",
+          "dot": "x = 1\nmember(1).castLibNum = x",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to 1\nset the castLibNum of member 1 to x"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set x to 1\nset member(1).castLibNum to x",
+          "dot": "x = 1\nmember(1).castLibNum = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to 1\nset the castLibNum of member 1 to x"
         },
         {
           "id": "l3-get",
@@ -1573,6 +1602,16 @@
           "canonical_dot": "x = member(1).castLibNum"
         },
         {
+          "id": "l3-set",
+          "verbose": "set the castLibNum of member 1 to x",
+          "dot": "the castLibNum of member 1 = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_dot": "member(1).castLibNum = x"
+        },
+        {
           "id": "l4-get",
           "verbose": "set x to sprite(1).castLibNum",
           "dot": "x = sprite(1).castLibNum",
@@ -1581,6 +1620,16 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to the castLibNum of sprite(1)"
+        },
+        {
+          "id": "l4-set",
+          "verbose": "set the castLibNum of sprite(1) to x",
+          "dot": "sprite(1).castLibNum = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the castLibNum of sprite 1 to x"
         }
       ]
     },
@@ -2591,6 +2640,16 @@
           "canonical_verbose": "set x to the creationDate of member 1"
         },
         {
+          "id": "l1-set",
+          "verbose": "set member(1).creationDate to x",
+          "dot": "member(1).creationDate = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the creationDate of member 1 to x"
+        },
+        {
           "id": "l2-get",
           "verbose": "set x to the creationDate of member 1",
           "dot": "x = the creationDate of member 1",
@@ -2599,6 +2658,16 @@
             "max": "d12"
           },
           "canonical_dot": "x = member(1).creationDate"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the creationDate of member 1 to x",
+          "dot": "the creationDate of member 1 = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_dot": "member(1).creationDate = x"
         }
       ]
     },
@@ -5117,6 +5186,16 @@
           "canonical_dot": "x = cast(1).height"
         },
         {
+          "id": "l1-set",
+          "verbose": "set the height of cast 1 to x",
+          "dot": "the height of cast 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "cast(1).height = x"
+        },
+        {
           "id": "l2-get",
           "verbose": "set x to the height of member 1",
           "dot": "x = the height of member 1",
@@ -5125,6 +5204,16 @@
             "max": "d12"
           },
           "canonical_dot": "x = member(1).height"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the height of member 1 to x",
+          "dot": "the height of member 1 = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "member(1).height = x"
         },
         {
           "id": "l3-get",
@@ -5137,6 +5226,26 @@
           "canonical_verbose": "set x to the height of member 1"
         },
         {
+          "id": "l3-set-d7",
+          "verbose": "set x to 1\nset the height of member(1) to x",
+          "dot": "x = 1\nmember(1).height = x",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to 1\nset the height of member 1 to x"
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set x to 1\nset member(1).height to x",
+          "dot": "x = 1\nmember(1).height = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to 1\nset the height of member 1 to x"
+        },
+        {
           "id": "l4-get",
           "verbose": "set x to sprite(1).height",
           "dot": "x = sprite(1).height",
@@ -5147,9 +5256,28 @@
           "canonical_verbose": "set x to the height of sprite(1)"
         },
         {
+          "id": "l4-set",
+          "verbose": "set the height of sprite(1) to x",
+          "dot": "sprite(1).height = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the height of sprite 1 to x"
+        },
+        {
           "id": "l5-get",
           "verbose": "set x to the height of sprite 1",
           "dot": "x = the height of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l5-set",
+          "verbose": "set the height of sprite 1 to x",
+          "dot": "the height of sprite 1 = x",
           "versions": {
             "min": "d7",
             "max": "d12"
@@ -5166,6 +5294,16 @@
           "canonical_verbose": "set x to the height of x"
         },
         {
+          "id": "l6-set",
+          "verbose": "set x.height to x",
+          "dot": "x.height = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the height of x to x"
+        },
+        {
           "id": "l7-get",
           "verbose": "set x to Sprite(1).height",
           "dot": "x = Sprite(1).height",
@@ -5174,6 +5312,97 @@
             "max": "d12"
           },
           "canonical_dot": "x = sprite(1).height"
+        },
+        {
+          "id": "l7-set",
+          "verbose": "set the height of Sprite(1) to x",
+          "dot": "Sprite(1).height = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the height of sprite 1 to x",
+          "canonical_dot": "sprite(1).height = x"
+        }
+      ]
+    },
+    {
+      "name": "hilite",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the hilite of cast 1",
+          "dot": "x = the hilite of cast 1",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "x = cast(1).hilite"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the hilite of cast 1 to x",
+          "dot": "the hilite of cast 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "cast(1).hilite = x"
+        },
+        {
+          "id": "l2-get",
+          "verbose": "set x to the hilite of member 1",
+          "dot": "x = the hilite of member 1",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "x = member(1).hilite"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the hilite of member 1 to x",
+          "dot": "the hilite of member 1 = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "member(1).hilite = x"
+        },
+        {
+          "id": "l3-get",
+          "verbose": "set x to member(1).hilite",
+          "dot": "x = member(1).hilite",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the hilite of member 1"
+        },
+        {
+          "id": "l3-set-d7",
+          "verbose": "set x to 1\nset the hilite of member(1) to x",
+          "dot": "x = 1\nmember(1).hilite = x",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to 1\nset the hilite of member 1 to x"
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set x to 1\nset member(1).hilite to x",
+          "dot": "x = 1\nmember(1).hilite = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to 1\nset the hilite of member 1 to x"
         }
       ]
     },
@@ -9798,6 +10027,16 @@
           "canonical_dot": "x = cast(1).rect"
         },
         {
+          "id": "l1-set",
+          "verbose": "set the rect of cast 1 to x",
+          "dot": "the rect of cast 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "cast(1).rect = x"
+        },
+        {
           "id": "l2-get",
           "verbose": "set x to the rect of member 1",
           "dot": "x = the rect of member 1",
@@ -9808,6 +10047,16 @@
           "canonical_dot": "x = member(1).rect"
         },
         {
+          "id": "l2-set",
+          "verbose": "set the rect of member 1 to x",
+          "dot": "the rect of member 1 = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "member(1).rect = x"
+        },
+        {
           "id": "l3-get",
           "verbose": "set x to member(1).rect",
           "dot": "x = member(1).rect",
@@ -9816,6 +10065,26 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to the rect of member 1"
+        },
+        {
+          "id": "l3-set-d7",
+          "verbose": "set x to 1\nset the rect of member(1) to x",
+          "dot": "x = 1\nmember(1).rect = x",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to 1\nset the rect of member 1 to x"
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set x to 1\nset member(1).rect to x",
+          "dot": "x = 1\nmember(1).rect = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to 1\nset the rect of member 1 to x"
         }
       ]
     },
@@ -13444,6 +13713,16 @@
           "canonical_verbose": "set x to the width of member 1"
         },
         {
+          "id": "l1-set",
+          "verbose": "set member(1).width to x",
+          "dot": "member(1).width = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the width of member 1 to x"
+        },
+        {
           "id": "l2-get",
           "verbose": "set x to Sprite(1).width",
           "dot": "x = Sprite(1).width",
@@ -13452,6 +13731,17 @@
             "max": "d12"
           },
           "canonical_dot": "x = sprite(1).width"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the width of Sprite(1) to x",
+          "dot": "Sprite(1).width = x",
+          "versions": {
+            "min": "d11.5",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the width of sprite 1 to x",
+          "canonical_dot": "sprite(1).width = x"
         }
       ]
     },
@@ -13474,6 +13764,16 @@
           "canonical_dot": "x = cast(1).width"
         },
         {
+          "id": "l1-set",
+          "verbose": "set the width of cast 1 to x",
+          "dot": "the width of cast 1 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          },
+          "canonical_dot": "cast(1).width = x"
+        },
+        {
           "id": "l2-get",
           "verbose": "set x to the width of member 1",
           "dot": "x = the width of member 1",
@@ -13482,6 +13782,16 @@
             "max": "d12"
           },
           "canonical_dot": "x = member(1).width"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set the width of member 1 to x",
+          "dot": "the width of member 1 = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "member(1).width = x"
         },
         {
           "id": "l3-get",
@@ -13494,6 +13804,26 @@
           "canonical_verbose": "set x to the width of member 1"
         },
         {
+          "id": "l3-set-d7",
+          "verbose": "set x to 1\nset the width of member(1) to x",
+          "dot": "x = 1\nmember(1).width = x",
+          "versions": {
+            "min": "d7",
+            "max": "d7"
+          },
+          "canonical_verbose": "set x to 1\nset the width of member 1 to x"
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set x to 1\nset member(1).width to x",
+          "dot": "x = 1\nmember(1).width = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to 1\nset the width of member 1 to x"
+        },
+        {
           "id": "l4-get",
           "verbose": "set x to sprite(1).width",
           "dot": "x = sprite(1).width",
@@ -13504,9 +13834,28 @@
           "canonical_verbose": "set x to the width of sprite(1)"
         },
         {
+          "id": "l4-set",
+          "verbose": "set the width of sprite(1) to x",
+          "dot": "sprite(1).width = x",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the width of sprite 1 to x"
+        },
+        {
           "id": "l5-get",
           "verbose": "set x to the width of sprite 1",
           "dot": "x = the width of sprite 1",
+          "versions": {
+            "min": "d7",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l5-set",
+          "verbose": "set the width of sprite 1 to x",
+          "dot": "the width of sprite 1 = x",
           "versions": {
             "min": "d7",
             "max": "d12"
@@ -13523,6 +13872,16 @@
           "canonical_verbose": "set x to the width of x"
         },
         {
+          "id": "l6-set",
+          "verbose": "set x.width to x",
+          "dot": "x.width = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the width of x to x"
+        },
+        {
           "id": "l7-get",
           "verbose": "set x to member(1).image.width",
           "dot": "x = member(1).image.width",
@@ -13531,6 +13890,15 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to (member 1).image.width"
+        },
+        {
+          "id": "l7-set",
+          "verbose": "set member(1).image.width to x",
+          "dot": "member(1).image.width = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
         }
       ]
     },

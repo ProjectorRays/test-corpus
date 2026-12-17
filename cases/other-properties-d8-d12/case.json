@@ -171,7 +171,9 @@
           "canonical": "m16.canonical.ls",
           "covers": [
             "other-properties/script/l2-get",
-            "other-properties/script/l3-get"
+            "other-properties/script/l2-set",
+            "other-properties/script/l3-get",
+            "other-properties/script/l3-set"
           ]
         },
         {
@@ -257,7 +259,8 @@
           "source": "m26.ls",
           "canonical": "m26.canonical.ls",
           "covers": [
-            "other-properties/fileName (castLib)/l2-get"
+            "other-properties/fileName (castLib)/l2-get",
+            "other-properties/fileName (castLib)/l2-set"
           ]
         },
         {

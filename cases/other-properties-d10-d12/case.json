@@ -295,8 +295,11 @@
           "canonical": "m27.canonical.ls",
           "covers": [
             "other-properties/height/l1-get",
+            "other-properties/height/l1-set",
             "other-properties/height/l2-get",
-            "other-properties/height/l3-get"
+            "other-properties/height/l2-set",
+            "other-properties/height/l3-get",
+            "other-properties/height/l3-set"
           ]
         },
         {
@@ -512,7 +515,8 @@
           "type": "movie",
           "source": "m48.ls",
           "covers": [
-            "other-properties/script/l4-get"
+            "other-properties/script/l4-get",
+            "other-properties/script/l4-set"
           ]
         },
         {

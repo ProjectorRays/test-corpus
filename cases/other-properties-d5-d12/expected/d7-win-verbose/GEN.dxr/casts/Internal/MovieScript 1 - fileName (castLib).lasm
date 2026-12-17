@@ -4,5 +4,10 @@ on test1
   [  5] extcall 1 ............................... <castLib 1>
   [  7] getobjprop 2 ............................ <the fileName of castLib 1>
   [  9] setlocal 0 .............................. set x to the fileName of castLib 1
-  [ 11] ret
+  [ 11] pushint8 1 .............................. <1>
+  [ 14] pusharglist 1 ........................... <1>
+  [ 16] extcall 1 ............................... <castLib 1>
+  [ 18] getlocal 0 .............................. <x>
+  [ 20] setobjprop 2 ............................ set the fileName of castLib 1 to x
+  [ 22] ret
 end

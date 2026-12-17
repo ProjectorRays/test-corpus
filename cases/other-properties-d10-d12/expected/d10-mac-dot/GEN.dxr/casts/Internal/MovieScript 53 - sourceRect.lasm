@@ -2,7 +2,7 @@ on test53
   [  0] pushcons 0 .............................. <"abc">
   [  2] pusharglist 1 ........................... <"abc">
   [  4] extcall 7 ............................... <window("abc")>
-  [  6] getobjprop 109 .......................... <window("abc").sourceRect>
+  [  6] getobjprop 110 .......................... <window("abc").sourceRect>
   [  8] setlocal 0 .............................. x = window("abc").sourceRect
   [ 10] ret
 end

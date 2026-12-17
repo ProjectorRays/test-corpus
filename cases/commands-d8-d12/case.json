@@ -701,6 +701,15 @@
           "covers": [
             "commands/unLoadMember/l4"
           ]
+        },
+        {
+          "number": 68,
+          "name": "add",
+          "type": "movie",
+          "source": "m68.ls",
+          "covers": [
+            "commands/add/l2"
+          ]
         }
       ]
     }

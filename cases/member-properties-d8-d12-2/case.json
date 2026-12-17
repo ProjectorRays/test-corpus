@@ -71,7 +71,9 @@
           "source": "m6.ls",
           "canonical": "m6.canonical.ls",
           "covers": [
-            "member-properties/width (property#member)/l6-get"
+            "member-properties/width (property#member)/l3-set",
+            "member-properties/width (property#member)/l6-get",
+            "member-properties/width (property#member)/l6-set"
           ]
         },
         {
@@ -92,6 +94,36 @@
           "covers": [
             "member-properties/paragraph/l1-set",
             "member-properties/paragraph/l2-set"
+          ]
+        },
+        {
+          "number": 9,
+          "name": "castLibNum",
+          "type": "movie",
+          "source": "m9.ls",
+          "canonical": "m9.canonical.ls",
+          "covers": [
+            "member-properties/castLibNum/l2-set"
+          ]
+        },
+        {
+          "number": 10,
+          "name": "hilite",
+          "type": "movie",
+          "source": "m10.ls",
+          "canonical": "m10.canonical.ls",
+          "covers": [
+            "member-properties/hilite/l3-set"
+          ]
+        },
+        {
+          "number": 11,
+          "name": "rect",
+          "type": "movie",
+          "source": "m11.ls",
+          "canonical": "m11.canonical.ls",
+          "covers": [
+            "member-properties/rect/l3-set"
           ]
         }
       ]

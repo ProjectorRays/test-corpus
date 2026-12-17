@@ -121,7 +121,8 @@
           "type": "movie",
           "source": "m11.ls",
           "covers": [
-            "other-properties/script/l1-get"
+            "other-properties/script/l1-get",
+            "other-properties/script/l1-set"
           ]
         },
         {

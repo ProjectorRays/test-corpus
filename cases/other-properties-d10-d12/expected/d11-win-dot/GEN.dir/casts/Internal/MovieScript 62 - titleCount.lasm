@@ -2,7 +2,7 @@ on test62
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <sprite(1)>
-  [  6] getobjprop 126 .......................... <sprite(1).titleCount>
+  [  6] getobjprop 127 .......................... <sprite(1).titleCount>
   [  8] setlocal 0 .............................. x = sprite(1).titleCount
   [ 10] ret
 end

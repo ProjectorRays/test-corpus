@@ -21,7 +21,8 @@
           "source": "m1.ls",
           "canonical": "m1.canonical.ls",
           "covers": [
-            "other-properties/fileName (castLib)/l1-get"
+            "other-properties/fileName (castLib)/l1-get",
+            "other-properties/fileName (castLib)/l1-set"
           ]
         },
         {

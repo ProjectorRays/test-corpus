@@ -1,9 +1,9 @@
 on test52
-  [  0] gettoplevelprop 106 ..................... <_sound>
-  [  2] getobjprop 107 .......................... <_sound.soundMixMedia>
+  [  0] gettoplevelprop 107 ..................... <_sound>
+  [  2] getobjprop 108 .......................... <_sound.soundMixMedia>
   [  4] setlocal 0 .............................. x = _sound.soundMixMedia
-  [  6] gettoplevelprop 106 ..................... <_sound>
+  [  6] gettoplevelprop 107 ..................... <_sound>
   [  8] getlocal 0 .............................. <x>
-  [ 10] setobjprop 107 .......................... _sound.soundMixMedia = x
+  [ 10] setobjprop 108 .......................... _sound.soundMixMedia = x
   [ 12] ret
 end

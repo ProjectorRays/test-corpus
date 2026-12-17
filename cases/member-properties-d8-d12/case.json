@@ -384,7 +384,9 @@
           "canonical": "m36.canonical.ls",
           "covers": [
             "member-properties/creationDate/l1-get",
-            "member-properties/creationDate/l2-get"
+            "member-properties/creationDate/l1-set",
+            "member-properties/creationDate/l2-get",
+            "member-properties/creationDate/l2-set"
           ]
         },
         {
@@ -684,7 +686,9 @@
           "source": "m66.ls",
           "canonical": "m66.canonical.ls",
           "covers": [
-            "member-properties/height/l6-get"
+            "member-properties/height/l3-set",
+            "member-properties/height/l6-get",
+            "member-properties/height/l6-set"
           ]
         },
         {

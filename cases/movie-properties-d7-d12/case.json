@@ -233,7 +233,8 @@
           "source": "m23.ls",
           "canonical": "m23.canonical.ls",
           "covers": [
-            "movie-properties/name/l2-get"
+            "movie-properties/name/l2-get",
+            "movie-properties/name/l2-set"
           ]
         },
         {

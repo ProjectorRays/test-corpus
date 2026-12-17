@@ -94,7 +94,8 @@
           "source": "m7.ls",
           "canonical": "m7.canonical.ls",
           "covers": [
-            "member-properties/height/l7-get"
+            "member-properties/height/l7-get",
+            "member-properties/height/l7-set"
           ]
         },
         {
@@ -226,7 +227,9 @@
           "canonical": "m18.canonical.ls",
           "covers": [
             "member-properties/width (property#member#2)/l1-get",
-            "member-properties/width (property#member#2)/l2-get"
+            "member-properties/width (property#member#2)/l1-set",
+            "member-properties/width (property#member#2)/l2-get",
+            "member-properties/width (property#member#2)/l2-set"
           ]
         }
       ]

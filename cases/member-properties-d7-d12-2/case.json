@@ -185,7 +185,9 @@
           "covers": [
             "member-properties/width (property#member)/l3-get",
             "member-properties/width (property#member)/l4-get",
-            "member-properties/width (property#member)/l5-get"
+            "member-properties/width (property#member)/l4-set",
+            "member-properties/width (property#member)/l5-get",
+            "member-properties/width (property#member)/l5-set"
           ]
         },
         {
@@ -196,6 +198,16 @@
           "canonical": "m15.canonical.ls",
           "covers": [
             "member-properties/wordWrap/l2-get"
+          ]
+        },
+        {
+          "number": 16,
+          "name": "hilite",
+          "type": "movie",
+          "source": "m16.ls",
+          "canonical": "m16.canonical.ls",
+          "covers": [
+            "member-properties/hilite/l3-get"
           ]
         }
       ]

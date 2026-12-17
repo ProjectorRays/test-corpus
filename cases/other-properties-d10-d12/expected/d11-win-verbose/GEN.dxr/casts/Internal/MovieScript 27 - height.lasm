@@ -8,12 +8,27 @@ on test27
   [ 12] pushint8 1 .............................. <1>
   [ 14] pusharglist 1 ........................... <1>
   [ 16] extcall 56 .............................. <member 1>
-  [ 18] getobjprop 58 ........................... <the height of member 1>
-  [ 20] setlocal 0 .............................. set x to the height of member 1
-  [ 22] pushint8 1 .............................. <1>
-  [ 24] pusharglist 1 ........................... <1>
-  [ 26] extcall 1 ............................... <sprite(1)>
-  [ 28] getobjprop 58 ........................... <the height of sprite(1)>
-  [ 30] setlocal 0 .............................. set x to the height of sprite(1)
-  [ 32] ret
+  [ 18] getchainedprop 57 ....................... <the image of member 1>
+  [ 20] getlocal 0 .............................. <x>
+  [ 22] setobjprop 58 ........................... set the height of the image of member 1 to x
+  [ 24] pushint8 1 .............................. <1>
+  [ 26] pusharglist 1 ........................... <1>
+  [ 28] extcall 56 .............................. <member 1>
+  [ 30] getobjprop 58 ........................... <the height of member 1>
+  [ 32] setlocal 0 .............................. set x to the height of member 1
+  [ 34] pushint8 1 .............................. <1>
+  [ 36] pusharglist 1 ........................... <1>
+  [ 38] extcall 56 .............................. <member 1>
+  [ 40] getlocal 0 .............................. <x>
+  [ 42] setobjprop 58 ........................... set the height of member 1 to x
+  [ 44] pushint8 1 .............................. <1>
+  [ 46] pusharglist 1 ........................... <1>
+  [ 48] extcall 1 ............................... <sprite(1)>
+  [ 50] getobjprop 58 ........................... <the height of sprite(1)>
+  [ 52] setlocal 0 .............................. set x to the height of sprite(1)
+  [ 54] pushint8 1 .............................. <1>
+  [ 56] getlocal 0 .............................. <x>
+  [ 58] pushint8 8 .............................. <8>
+  [ 60] set 6 ................................... set the height of sprite 1 to x
+  [ 62] ret
 end

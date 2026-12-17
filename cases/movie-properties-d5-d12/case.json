@@ -157,7 +157,8 @@
           "source": "m14.ls",
           "canonical": "m14.canonical.ls",
           "covers": [
-            "movie-properties/name/l1-get"
+            "movie-properties/name/l1-get",
+            "movie-properties/name/l1-set"
           ]
         },
         {

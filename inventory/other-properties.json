@@ -1289,6 +1289,16 @@
           "canonical_dot": "x = castLib(1).fileName"
         },
         {
+          "id": "l1-set",
+          "verbose": "set the fileName of castLib 1 to x",
+          "dot": "the fileName of castLib 1 = x",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          },
+          "canonical_dot": "castLib(1).fileName = x"
+        },
+        {
           "id": "l2-get",
           "verbose": "set x to castLib(1).fileName",
           "dot": "x = castLib(1).fileName",
@@ -1297,6 +1307,16 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to the fileName of castLib 1"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set castLib(1).fileName to x",
+          "dot": "castLib(1).fileName = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the fileName of castLib 1 to x"
         }
       ]
     },
@@ -1521,6 +1541,15 @@
           "canonical_verbose": "set x to (member 1).image.height"
         },
         {
+          "id": "l1-set",
+          "verbose": "set member(1).image.height to x",
+          "dot": "member(1).image.height = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
           "id": "l2-get",
           "verbose": "set x to member(1).height",
           "dot": "x = member(1).height",
@@ -1531,6 +1560,15 @@
           "canonical_verbose": "set x to the height of member 1"
         },
         {
+          "id": "l2-set",
+          "verbose": "set member(1).height to x",
+          "dot": "member(1).height = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
           "id": "l3-get",
           "verbose": "set x to sprite(1).height",
           "dot": "x = sprite(1).height",
@@ -1539,6 +1577,15 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to the height of sprite(1)"
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set the height of sprite(1) to x",
+          "dot": "sprite(1).height = x",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
         }
       ]
     },
@@ -3443,6 +3490,15 @@
           }
         },
         {
+          "id": "l1-set",
+          "verbose": "set the script of menuItem 5 of menu 6 to x",
+          "dot": "the script of menuItem 5 of menu 6 = x",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        },
+        {
           "id": "l2-get",
           "verbose": "set x to x.script",
           "dot": "x = x.script",
@@ -3451,6 +3507,16 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to the script of x"
+        },
+        {
+          "id": "l2-set",
+          "verbose": "set x.script to x",
+          "dot": "x.script = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the script of x to x"
         },
         {
           "id": "l3-get",
@@ -3463,9 +3529,28 @@
           "canonical_dot": "x = x.script"
         },
         {
+          "id": "l3-set",
+          "verbose": "set the script of x to x",
+          "dot": "the script of x = x",
+          "versions": {
+            "min": "d8",
+            "max": "d12"
+          },
+          "canonical_dot": "x.script = x"
+        },
+        {
           "id": "l4-get",
           "verbose": "set x to _movie.script[5]",
           "dot": "x = _movie.script[5]",
+          "versions": {
+            "min": "d10",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l4-set",
+          "verbose": "set _movie.script[5] to x",
+          "dot": "_movie.script[5] = x",
           "versions": {
             "min": "d10",
             "max": "d12"

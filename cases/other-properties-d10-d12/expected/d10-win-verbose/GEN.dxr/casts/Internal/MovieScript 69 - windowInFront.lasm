@@ -2,7 +2,7 @@ on test69
   [  0] pushcons 0 .............................. <"abc">
   [  2] pusharglist 1 ........................... <"abc">
   [  4] extcall 7 ............................... <window "abc">
-  [  6] getobjprop 140 .......................... <the windowInFront of window "abc">
+  [  6] getobjprop 141 .......................... <the windowInFront of window "abc">
   [  8] setlocal 0 .............................. set x to the windowInFront of window "abc"
   [ 10] ret
 end

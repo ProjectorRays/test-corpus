@@ -1,0 +1,7 @@
+on test120
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 238 ............................. <factory("abc")>
+  [  7] setlocal 0 .............................. set x to factory("abc")
+  [  9] ret
+end

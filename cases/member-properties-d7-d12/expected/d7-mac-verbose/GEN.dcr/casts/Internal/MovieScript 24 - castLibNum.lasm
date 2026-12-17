@@ -11,8 +11,17 @@ on test24
   [ 22] setlocal 0 .............................. set x to the castLibNum of member 1
   [ 24] pushint8 1 .............................. <1>
   [ 27] pusharglist 1 ........................... <1>
-  [ 29] extcall 9 ............................... <sprite(1)>
-  [ 31] getobjprop 50 ........................... <the castLibNum of sprite(1)>
-  [ 34] setlocal 0 .............................. set x to the castLibNum of sprite(1)
-  [ 36] ret
+  [ 29] extcall 1 ............................... <member 1>
+  [ 31] getlocal 0 .............................. <x>
+  [ 33] setobjprop 50 ........................... set the castLibNum of member 1 to x
+  [ 36] pushint8 1 .............................. <1>
+  [ 39] pusharglist 1 ........................... <1>
+  [ 41] extcall 9 ............................... <sprite(1)>
+  [ 43] getobjprop 50 ........................... <the castLibNum of sprite(1)>
+  [ 46] setlocal 0 .............................. set x to the castLibNum of sprite(1)
+  [ 48] pushint8 1 .............................. <1>
+  [ 51] getlocal 0 .............................. <x>
+  [ 53] pushint8 36 ............................. <36>
+  [ 56] set 6 ................................... set the castLibNum of sprite 1 to x
+  [ 58] ret
 end

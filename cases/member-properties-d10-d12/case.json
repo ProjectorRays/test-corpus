@@ -124,7 +124,8 @@
           "source": "m14.ls",
           "canonical": "m14.canonical.ls",
           "covers": [
-            "member-properties/width (property#member)/l7-get"
+            "member-properties/width (property#member)/l7-get",
+            "member-properties/width (property#member)/l7-set"
           ]
         },
         {

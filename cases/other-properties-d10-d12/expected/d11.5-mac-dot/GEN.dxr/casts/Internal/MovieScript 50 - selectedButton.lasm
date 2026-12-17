@@ -2,7 +2,7 @@ on test50
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <sprite(1)>
-  [  6] getobjprop 102 .......................... <sprite(1).selectedButton>
+  [  6] getobjprop 103 .......................... <sprite(1).selectedButton>
   [  8] setlocal 0 .............................. x = sprite(1).selectedButton
   [ 10] ret
 end

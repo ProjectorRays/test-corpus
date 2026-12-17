@@ -101,7 +101,8 @@
           "type": "movie",
           "source": "m8.ls",
           "covers": [
-            "member-properties/castLibNum/l1-get"
+            "member-properties/castLibNum/l1-get",
+            "member-properties/castLibNum/l1-set"
           ]
         },
         {
@@ -311,7 +312,8 @@
           "source": "m28.ls",
           "canonical": "m28.canonical.ls",
           "covers": [
-            "member-properties/height/l2-get"
+            "member-properties/height/l2-get",
+            "member-properties/height/l2-set"
           ]
         },
         {
@@ -545,7 +547,8 @@
           "source": "m49.ls",
           "canonical": "m49.canonical.ls",
           "covers": [
-            "member-properties/rect/l2-get"
+            "member-properties/rect/l2-get",
+            "member-properties/rect/l2-set"
           ]
         },
         {
@@ -756,7 +759,8 @@
           "source": "m69.ls",
           "canonical": "m69.canonical.ls",
           "covers": [
-            "member-properties/width (property#member)/l2-get"
+            "member-properties/width (property#member)/l2-get",
+            "member-properties/width (property#member)/l2-set"
           ]
         },
         {
@@ -768,6 +772,17 @@
           "covers": [
             "member-properties/wordWrap/l1-get",
             "member-properties/wordWrap/l1-set"
+          ]
+        },
+        {
+          "number": 71,
+          "name": "hilite",
+          "type": "movie",
+          "source": "m71.ls",
+          "canonical": "m71.canonical.ls",
+          "covers": [
+            "member-properties/hilite/l2-get",
+            "member-properties/hilite/l2-set"
           ]
         }
       ]

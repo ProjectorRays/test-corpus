@@ -147,7 +147,8 @@
           "source": "m12.ls",
           "canonical": "m12.canonical.ls",
           "covers": [
-            "member-properties/height/l1-get"
+            "member-properties/height/l1-get",
+            "member-properties/height/l1-set"
           ]
         },
         {
@@ -271,7 +272,8 @@
           "source": "m23.ls",
           "canonical": "m23.canonical.ls",
           "covers": [
-            "member-properties/rect/l1-get"
+            "member-properties/rect/l1-get",
+            "member-properties/rect/l1-set"
           ]
         },
         {
@@ -415,7 +417,19 @@
           "source": "m37.ls",
           "canonical": "m37.canonical.ls",
           "covers": [
-            "member-properties/width (property#member)/l1-get"
+            "member-properties/width (property#member)/l1-get",
+            "member-properties/width (property#member)/l1-set"
+          ]
+        },
+        {
+          "number": 38,
+          "name": "hilite",
+          "type": "movie",
+          "source": "m38.ls",
+          "canonical": "m38.canonical.ls",
+          "covers": [
+            "member-properties/hilite/l1-get",
+            "member-properties/hilite/l1-set"
           ]
         }
       ]

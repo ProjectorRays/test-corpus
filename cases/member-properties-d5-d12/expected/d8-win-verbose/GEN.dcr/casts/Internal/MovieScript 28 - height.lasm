@@ -4,5 +4,10 @@ on test28
   [  5] extcall 1 ............................... <member 1>
   [  7] getobjprop 52 ........................... <the height of member 1>
   [ 10] setlocal 0 .............................. set x to the height of member 1
-  [ 12] ret
+  [ 12] pushint8 1 .............................. <1>
+  [ 15] pusharglist 1 ........................... <1>
+  [ 17] extcall 1 ............................... <member 1>
+  [ 19] getlocal 0 .............................. <x>
+  [ 21] setobjprop 52 ........................... set the height of member 1 to x
+  [ 24] ret
 end
