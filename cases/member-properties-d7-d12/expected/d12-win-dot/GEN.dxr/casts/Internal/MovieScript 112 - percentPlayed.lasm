@@ -4,10 +4,5 @@ on test112
   [  4] extcall 1 ............................... <member(1)>
   [  6] getobjprop 231 .......................... <member(1).percentPlayed>
   [  8] setlocal 0 .............................. x = member(1).percentPlayed
-  [ 10] pushint8 1 .............................. <1>
-  [ 12] pusharglist 1 ........................... <1>
-  [ 14] extcall 1 ............................... <member(1)>
-  [ 16] getobjprop 231 .......................... <member(1).percentPlayed>
-  [ 18] setlocal 0 .............................. x = member(1).percentPlayed
-  [ 20] ret
+  [ 10] ret
 end

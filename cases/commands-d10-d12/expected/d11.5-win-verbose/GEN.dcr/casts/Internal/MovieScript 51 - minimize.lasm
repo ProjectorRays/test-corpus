@@ -3,6 +3,6 @@ on test51
   [  2] pusharglist 1 ........................... <"abc">
   [  4] extcall 30 .............................. <window "abc">
   [  6] pusharglistnoret 1 ...................... <window "abc">
-  [  8] objcall 112 ............................. (window "abc").minimize()
+  [  8] objcall 110 ............................. (window "abc").minimize()
   [ 10] ret
 end

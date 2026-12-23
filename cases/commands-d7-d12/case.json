@@ -40,51 +40,6 @@
           ]
         },
         {
-          "number": 3,
-          "name": "browserName",
-          "type": "movie",
-          "source": "m3.ls",
-          "covers": [
-            "commands/browserName/l1",
-            "commands/browserName/l2",
-            "commands/browserName/l3"
-          ]
-        },
-        {
-          "number": 4,
-          "name": "cacheDocVerify",
-          "type": "movie",
-          "source": "m4.ls",
-          "canonical": {
-            "d7": "m4.d7.ls",
-            "d8.5": "m4.d8.5.ls"
-          },
-          "covers": [
-            "commands/cacheDocVerify/l1",
-            "commands/cacheDocVerify/l2"
-          ]
-        },
-        {
-          "number": 5,
-          "name": "cacheSize",
-          "type": "movie",
-          "source": "m5.ls",
-          "covers": [
-            "commands/cacheSize/l1",
-            "commands/cacheSize/l2"
-          ]
-        },
-        {
-          "number": 6,
-          "name": "callAncestor",
-          "type": "movie",
-          "source": "m6.ls",
-          "covers": [
-            "commands/callAncestor/l1",
-            "commands/callAncestor/l1-short"
-          ]
-        },
-        {
           "number": 7,
           "name": "checkNetMessages",
           "type": "movie",
@@ -98,15 +53,6 @@
             "commands/checkNetMessages/l1-short",
             "commands/checkNetMessages/l2",
             "commands/checkNetMessages/l2-short"
-          ]
-        },
-        {
-          "number": 8,
-          "name": "clearCache",
-          "type": "movie",
-          "source": "m8.ls",
-          "covers": [
-            "commands/clearCache/l1"
           ]
         },
         {
@@ -156,15 +102,6 @@
           ]
         },
         {
-          "number": 13,
-          "name": "deleteAll",
-          "type": "movie",
-          "source": "m13.ls",
-          "covers": [
-            "commands/deleteAll/l1"
-          ]
-        },
-        {
           "number": 14,
           "name": "deleteVertex",
           "type": "movie",
@@ -172,15 +109,6 @@
           "canonical": "m14.canonical.ls",
           "covers": [
             "commands/deleteVertex/l1"
-          ]
-        },
-        {
-          "number": 15,
-          "name": "downloadNetThing",
-          "type": "movie",
-          "source": "m15.ls",
-          "covers": [
-            "commands/downloadNetThing/l1"
           ]
         },
         {
@@ -194,15 +122,6 @@
           },
           "covers": [
             "commands/enableHotSpot/l1"
-          ]
-        },
-        {
-          "number": 17,
-          "name": "externalEvent",
-          "type": "movie",
-          "source": "m17.ls",
-          "covers": [
-            "commands/externalEvent/l1"
           ]
         },
         {
@@ -305,26 +224,6 @@
           ]
         },
         {
-          "number": 25,
-          "name": "gotoNetMovie",
-          "type": "movie",
-          "source": "m25.ls",
-          "covers": [
-            "commands/gotoNetMovie/l1",
-            "commands/gotoNetMovie/l2"
-          ]
-        },
-        {
-          "number": 26,
-          "name": "gotoNetPage",
-          "type": "movie",
-          "source": "m26.ls",
-          "covers": [
-            "commands/gotoNetPage/l1",
-            "commands/gotoNetPage/l1-short"
-          ]
-        },
-        {
           "number": 27,
           "name": "hold",
           "type": "movie",
@@ -344,25 +243,6 @@
           ]
         },
         {
-          "number": 29,
-          "name": "netAbort",
-          "type": "movie",
-          "source": "m29.ls",
-          "covers": [
-            "commands/netAbort/l1",
-            "commands/netAbort/l2"
-          ]
-        },
-        {
-          "number": 30,
-          "name": "netStatus",
-          "type": "movie",
-          "source": "m30.ls",
-          "covers": [
-            "commands/netStatus/l1"
-          ]
-        },
-        {
           "number": 31,
           "name": "nudge (qtvr)",
           "type": "movie",
@@ -370,16 +250,6 @@
           "canonical": "m31.canonical.ls",
           "covers": [
             "commands/nudge (qtvr)/l1"
-          ]
-        },
-        {
-          "number": 32,
-          "name": "pause member",
-          "type": "movie",
-          "source": "m32.ls",
-          "canonical": "m32.canonical.ls",
-          "covers": [
-            "commands/pause member/l1"
           ]
         },
         {
@@ -393,16 +263,6 @@
           ]
         },
         {
-          "number": 34,
-          "name": "play member",
-          "type": "movie",
-          "source": "m34.ls",
-          "canonical": "m34.canonical.ls",
-          "covers": [
-            "commands/play member/l1"
-          ]
-        },
-        {
           "number": 35,
           "name": "postNetText",
           "type": "movie",
@@ -412,40 +272,6 @@
             "commands/postNetText/l1-short",
             "commands/postNetText/l2",
             "commands/postNetText/l2-short"
-          ]
-        },
-        {
-          "number": 36,
-          "name": "preLoadBuffer member",
-          "type": "movie",
-          "source": "m36.ls",
-          "canonical": {
-            "d7": "m36.d7.ls",
-            "d8.5": "m36.d8.5.ls"
-          },
-          "covers": [
-            "commands/preLoadBuffer member/l1"
-          ]
-        },
-        {
-          "number": 37,
-          "name": "proxyServer",
-          "type": "movie",
-          "source": "m37.ls",
-          "covers": [
-            "commands/proxyServer/l1",
-            "commands/proxyServer/l2"
-          ]
-        },
-        {
-          "number": 38,
-          "name": "puppetSound",
-          "type": "movie",
-          "source": "m38.ls",
-          "canonical": "m38.canonical.ls",
-          "covers": [
-            "commands/puppetSound/l4",
-            "commands/puppetSound/l5"
           ]
         },
         {
@@ -505,15 +331,6 @@
           ]
         },
         {
-          "number": 44,
-          "name": "sendAllSprites",
-          "type": "movie",
-          "source": "m44.ls",
-          "covers": [
-            "commands/sendAllSprites/l1"
-          ]
-        },
-        {
           "number": 45,
           "name": "sendNetMessage",
           "type": "movie",
@@ -527,15 +344,6 @@
             "commands/sendNetMessage/l2",
             "commands/sendNetMessage/l3",
             "commands/sendNetMessage/l4"
-          ]
-        },
-        {
-          "number": 46,
-          "name": "sendSprite",
-          "type": "movie",
-          "source": "m46.ls",
-          "covers": [
-            "commands/sendSprite/l1"
           ]
         },
         {
@@ -569,26 +377,13 @@
           ]
         },
         {
-          "number": 49,
-          "name": "setPref (none)",
-          "type": "movie",
-          "source": "m49.ls",
-          "canonical": {
-            "d7": "m49.d7.ls",
-            "d8": "m49.d8.ls"
-          },
-          "covers": [
-            "commands/setPref (none)/l1"
-          ]
-        },
-        {
           "number": 50,
           "name": "setaProp",
           "type": "movie",
           "source": "m50.ls",
           "covers": [
-            "commands/setaProp/l2",
-            "commands/setaProp/l3"
+            "commands/setaProp/l3",
+            "commands/setaProp/l4"
           ]
         },
         {
@@ -610,25 +405,6 @@
           "canonical": "m52.canonical.ls",
           "covers": [
             "commands/stop (command#flash)/l1"
-          ]
-        },
-        {
-          "number": 53,
-          "name": "stop member",
-          "type": "movie",
-          "source": "m53.ls",
-          "canonical": "m53.canonical.ls",
-          "covers": [
-            "commands/stop member/l1"
-          ]
-        },
-        {
-          "number": 54,
-          "name": "stopEvent",
-          "type": "movie",
-          "source": "m54.ls",
-          "covers": [
-            "commands/stopEvent/l1"
           ]
         },
         {
@@ -664,6 +440,33 @@
             "commands/waitForNetConnection/l1-short",
             "commands/waitForNetConnection/l2",
             "commands/waitForNetConnection/l2-short"
+          ]
+        },
+        {
+          "number": 58,
+          "name": "gotoNetPage",
+          "type": "movie",
+          "source": "m58.ls",
+          "covers": [
+            "commands/gotoNetPage/l2-short"
+          ]
+        },
+        {
+          "number": 59,
+          "name": "sendAllSprites",
+          "type": "movie",
+          "source": "m59.ls",
+          "covers": [
+            "commands/sendAllSprites/l2"
+          ]
+        },
+        {
+          "number": 60,
+          "name": "sendSprite",
+          "type": "movie",
+          "source": "m60.ls",
+          "covers": [
+            "commands/sendSprite/l2"
           ]
         }
       ]

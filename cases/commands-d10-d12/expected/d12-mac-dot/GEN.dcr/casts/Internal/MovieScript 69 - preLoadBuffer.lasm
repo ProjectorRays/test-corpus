@@ -3,6 +3,6 @@ on test69
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 7 ............................... <member(1)>
   [  6] pusharglistnoret 1 ...................... <member(1)>
-  [  8] objcall 145 ............................. member(1).preloadBuffer()
+  [  8] objcall 143 ............................. member(1).preloadBuffer()
   [ 10] ret
 end

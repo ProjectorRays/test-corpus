@@ -1,5 +1,5 @@
 on test18
-  [  0] getmovieprop 36 ......................... <the milliSeconds>
+  [  0] getmovieprop 26 ......................... <the milliSeconds>
   [  2] setlocal 0 .............................. set x to the milliSeconds
   [  4] ret
 end

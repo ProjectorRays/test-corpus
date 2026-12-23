@@ -1,6 +1,6 @@
 on test73
   [  0] pushcons 0 .............................. <"abc">
-  [  2] getobjprop 160 .......................... <"abc".symbol>
+  [  2] getobjprop 151 .......................... <"abc".symbol>
   [  5] setlocal 0 .............................. x = "abc".symbol
   [  7] ret
 end

@@ -2,7 +2,7 @@ on test125
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <member 1>
-  [  6] getobjprop 257 .......................... <the sampleRate of member 1>
-  [  9] setlocal 0 .............................. set x to the sampleRate of member 1
-  [ 11] ret
+  [  6] getobjprop 255 .......................... <the sampleRate of member 1>
+  [  8] setlocal 0 .............................. set x to the sampleRate of member 1
+  [ 10] ret
 end

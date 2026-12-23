@@ -2,12 +2,12 @@ on test63
   [  0] pushint8 1 .............................. <1>
   [  3] pusharglist 1 ........................... <1>
   [  5] extcall 1 ............................... <sprite(1)>
-  [  7] getobjprop 106 .......................... <the pan of sprite(1)>
+  [  7] getobjprop 103 .......................... <the pan of sprite(1)>
   [ 10] setlocal 0 .............................. set x to the pan of sprite(1)
   [ 12] pushint8 1 .............................. <1>
   [ 15] pusharglist 1 ........................... <1>
   [ 17] extcall 1 ............................... <sprite(1)>
   [ 19] getlocal 0 .............................. <x>
-  [ 21] setobjprop 106 .......................... set the pan of sprite(1) to x
+  [ 21] setobjprop 103 .......................... set the pan of sprite(1) to x
   [ 24] ret
 end

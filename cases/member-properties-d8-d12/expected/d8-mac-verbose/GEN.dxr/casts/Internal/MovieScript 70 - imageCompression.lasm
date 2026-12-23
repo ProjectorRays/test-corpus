@@ -2,22 +2,22 @@ on test70
   [  0] pushint8 1 .............................. <1>
   [  3] pusharglist 1 ........................... <1>
   [  5] extcall 1 ............................... <member 1>
-  [  7] getobjprop 147 .......................... <the imageCompression of member 1>
+  [  7] getobjprop 135 .......................... <the imageCompression of member 1>
   [ 10] setlocal 0 .............................. set x to the imageCompression of member 1
   [ 12] pushint8 1 .............................. <1>
   [ 15] pusharglist 1 ........................... <1>
   [ 17] extcall 1 ............................... <member 1>
   [ 19] getlocal 0 .............................. <x>
-  [ 21] setobjprop 147 .......................... set the imageCompression of member 1 to x
+  [ 21] setobjprop 135 .......................... set the imageCompression of member 1 to x
   [ 24] pushint8 1 .............................. <1>
   [ 27] pusharglist 1 ........................... <1>
   [ 29] extcall 1 ............................... <member 1>
-  [ 31] getobjprop 147 .......................... <the imageCompression of member 1>
+  [ 31] getobjprop 135 .......................... <the imageCompression of member 1>
   [ 34] setlocal 0 .............................. set x to the imageCompression of member 1
   [ 36] pushint8 1 .............................. <1>
   [ 39] pusharglist 1 ........................... <1>
   [ 41] extcall 1 ............................... <member 1>
   [ 43] getlocal 0 .............................. <x>
-  [ 45] setobjprop 147 .......................... set the imageCompression of member 1 to x
+  [ 45] setobjprop 135 .......................... set the imageCompression of member 1 to x
   [ 48] ret
 end

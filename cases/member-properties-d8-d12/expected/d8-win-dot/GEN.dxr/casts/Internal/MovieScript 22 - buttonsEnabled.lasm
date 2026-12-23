@@ -5,6 +5,6 @@ on test22
   [  8] pusharglist 1 ........................... <1>
   [ 10] extcall 1 ............................... <member(1)>
   [ 12] getlocal 0 .............................. <x>
-  [ 14] setobjprop 44 ........................... member(1).buttonsEnabled = x
+  [ 14] setobjprop 38 ........................... member(1).buttonsEnabled = x
   [ 17] ret
 end

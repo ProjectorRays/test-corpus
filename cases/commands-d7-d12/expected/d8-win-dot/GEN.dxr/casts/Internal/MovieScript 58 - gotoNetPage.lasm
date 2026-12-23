@@ -1,0 +1,6 @@
+on test58
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglistnoret 1 ...................... <"abc">
+  [  4] extcall 78 .............................. gotoNetPage("abc")
+  [  7] ret
+end

@@ -2,7 +2,7 @@ on test131
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <member(1)>
-  [  6] getobjprop 269 .......................... <member(1).scriptsEnabled>
+  [  6] getobjprop 265 .......................... <member(1).scriptsEnabled>
   [  9] setlocal 0 .............................. x = member(1).scriptsEnabled
   [ 11] ret
 end

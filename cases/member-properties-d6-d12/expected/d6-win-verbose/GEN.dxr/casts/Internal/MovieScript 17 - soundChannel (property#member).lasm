@@ -1,0 +1,13 @@
+on test17
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 1 ............................... <member 1>
+  [  6] getobjprop 32 ........................... <the soundChannel of member 1>
+  [  8] setlocal 0 .............................. set x to the soundChannel of member 1
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglist 1 ........................... <1>
+  [ 14] extcall 1 ............................... <member 1>
+  [ 16] getlocal 0 .............................. <x>
+  [ 18] setobjprop 32 ........................... set the soundChannel of member 1 to x
+  [ 20] ret
+end

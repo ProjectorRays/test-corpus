@@ -2,22 +2,22 @@ on test72
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <member(1)>
-  [  6] getobjprop 151 .......................... <member(1).imageQuality>
+  [  6] getobjprop 139 .......................... <member(1).imageQuality>
   [  8] setlocal 0 .............................. x = member(1).imageQuality
   [ 10] pushint8 1 .............................. <1>
   [ 12] pusharglist 1 ........................... <1>
   [ 14] extcall 1 ............................... <member(1)>
   [ 16] getlocal 0 .............................. <x>
-  [ 18] setobjprop 151 .......................... member(1).imageQuality = x
+  [ 18] setobjprop 139 .......................... member(1).imageQuality = x
   [ 20] pushint8 1 .............................. <1>
   [ 22] pusharglist 1 ........................... <1>
   [ 24] extcall 1 ............................... <member(1)>
-  [ 26] getobjprop 151 .......................... <member(1).imageQuality>
+  [ 26] getobjprop 139 .......................... <member(1).imageQuality>
   [ 28] setlocal 0 .............................. x = member(1).imageQuality
   [ 30] pushint8 1 .............................. <1>
   [ 32] pusharglist 1 ........................... <1>
   [ 34] extcall 1 ............................... <member(1)>
   [ 36] getlocal 0 .............................. <x>
-  [ 38] setobjprop 151 .......................... member(1).imageQuality = x
+  [ 38] setobjprop 139 .......................... member(1).imageQuality = x
   [ 40] ret
 end

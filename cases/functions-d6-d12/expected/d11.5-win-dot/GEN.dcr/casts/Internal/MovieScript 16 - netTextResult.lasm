@@ -1,0 +1,10 @@
+on test16
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 33 .............................. <netTextResult()>
+  [  4] setlocal 0 .............................. x = netTextResult()
+  [  6] pushint8 5 .............................. <5>
+  [  8] pusharglist 1 ........................... <5>
+  [ 10] extcall 33 .............................. <netTextResult(5)>
+  [ 12] setlocal 0 .............................. x = netTextResult(5)
+  [ 14] ret
+end

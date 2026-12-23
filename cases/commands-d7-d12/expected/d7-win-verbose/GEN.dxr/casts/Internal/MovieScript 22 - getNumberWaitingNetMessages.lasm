@@ -1,9 +1,9 @@
 on test22
   [  0] getglobal 6 ............................. <gMU>
   [  2] pusharglistnoret 1 ...................... <gMU>
-  [  4] extcall 51 .............................. GetNumberWaitingNetMessages(gMU)
+  [  4] extcall 33 .............................. GetNumberWaitingNetMessages(gMU)
   [  7] getglobal 6 ............................. <gMU>
-  [  9] getobjprop 51 ........................... <the GetNumberWaitingNetMessages of gMU>
+  [  9] getobjprop 33 ........................... <the GetNumberWaitingNetMessages of gMU>
   [ 12] setlocal 0 .............................. set x to the GetNumberWaitingNetMessages of gMU
   [ 14] ret
 end

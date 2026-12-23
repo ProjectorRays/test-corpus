@@ -5,12 +5,12 @@ on test147
   [  8] pusharglist 1 ........................... <1>
   [ 10] extcall 1 ............................... <member 1>
   [ 12] getlocal 0 .............................. <x>
-  [ 14] setobjprop 298 .......................... set the useAlpha of member 1 to x
+  [ 14] setobjprop 278 .......................... set the useAlpha of member 1 to x
   [ 17] getlocal 0 .............................. <x>
-  [ 19] getobjprop 298 .......................... <the useAlpha of x>
+  [ 19] getobjprop 278 .......................... <the useAlpha of x>
   [ 22] setlocal 0 .............................. set x to the useAlpha of x
   [ 24] getlocal 0 .............................. <x>
   [ 26] getlocal 0 .............................. <x>
-  [ 28] setobjprop 298 .......................... set the useAlpha of x to x
+  [ 28] setobjprop 278 .......................... set the useAlpha of x to x
   [ 31] ret
 end

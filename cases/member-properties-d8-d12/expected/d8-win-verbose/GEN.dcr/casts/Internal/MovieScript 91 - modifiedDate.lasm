@@ -2,12 +2,12 @@ on test91
   [  0] pushint8 1 .............................. <1>
   [  3] pusharglist 1 ........................... <1>
   [  5] extcall 1 ............................... <member 1>
-  [  7] getobjprop 188 .......................... <the modifiedDate of member 1>
+  [  7] getobjprop 176 .......................... <the modifiedDate of member 1>
   [ 10] setlocal 0 .............................. set x to the modifiedDate of member 1
   [ 12] pushint8 1 .............................. <1>
   [ 15] pusharglist 1 ........................... <1>
   [ 17] extcall 1 ............................... <member 1>
-  [ 19] getobjprop 188 .......................... <the modifiedDate of member 1>
+  [ 19] getobjprop 176 .......................... <the modifiedDate of member 1>
   [ 22] setlocal 0 .............................. set x to the modifiedDate of member 1
   [ 24] ret
 end

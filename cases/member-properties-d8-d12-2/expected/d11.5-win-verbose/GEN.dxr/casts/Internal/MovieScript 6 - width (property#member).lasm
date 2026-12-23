@@ -5,12 +5,12 @@ on test6
   [  6] pusharglist 1 ........................... <1>
   [  8] extcall 1 ............................... <member 1>
   [ 10] getlocal 0 .............................. <x>
-  [ 12] setobjprop 13 ........................... set the width of member 1 to x
+  [ 12] setobjprop 11 ........................... set the width of member 1 to x
   [ 14] getlocal 0 .............................. <x>
-  [ 16] getobjprop 13 ........................... <the width of x>
+  [ 16] getobjprop 11 ........................... <the width of x>
   [ 18] setlocal 0 .............................. set x to the width of x
   [ 20] getlocal 0 .............................. <x>
   [ 22] getlocal 0 .............................. <x>
-  [ 24] setobjprop 13 ........................... set the width of x to x
+  [ 24] setobjprop 11 ........................... set the width of x to x
   [ 26] ret
 end

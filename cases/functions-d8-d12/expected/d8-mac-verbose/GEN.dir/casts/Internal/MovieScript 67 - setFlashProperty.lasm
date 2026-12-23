@@ -3,10 +3,10 @@ on test67
   [  3] pusharglist 1 ........................... <1>
   [  5] extcall 34 .............................. <sprite(1)>
   [  8] pushcons 0 .............................. <"abc">
-  [ 10] pushsymb 52 ............................. <#abc>
+  [ 10] pushsymb 48 ............................. <#abc>
   [ 13] pushint8 5 .............................. <5>
   [ 16] pusharglist 4 ........................... <sprite(1), "abc", #abc, 5>
-  [ 18] objcall 148 ............................. <sprite(1).setFlashProperty("abc", #abc, 5)>
+  [ 18] objcall 139 ............................. <sprite(1).setFlashProperty("abc", #abc, 5)>
   [ 21] setlocal 0 .............................. set x to sprite(1).setFlashProperty("abc", #abc, 5)
   [ 23] ret
 end

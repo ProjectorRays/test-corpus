@@ -1,7 +1,7 @@
 on test43
-  [  0] getmovieprop 60 ......................... <the traceLoad>
+  [  0] getmovieprop 59 ......................... <the traceLoad>
   [  2] setlocal 0 .............................. x = the traceLoad
   [  4] getlocal 0 .............................. <x>
-  [  6] setmovieprop 60 ......................... the traceLoad = x
+  [  6] setmovieprop 59 ......................... the traceLoad = x
   [  8] ret
 end

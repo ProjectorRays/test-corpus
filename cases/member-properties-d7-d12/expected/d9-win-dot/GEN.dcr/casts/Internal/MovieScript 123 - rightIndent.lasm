@@ -1,6 +1,6 @@
 on test123
   [  0] getlocal 0 .............................. <x>
-  [  2] getobjprop 253 .......................... <x.rightIndent>
+  [  2] getobjprop 251 .......................... <x.rightIndent>
   [  4] setlocal 0 .............................. x = x.rightIndent
   [  6] ret
 end

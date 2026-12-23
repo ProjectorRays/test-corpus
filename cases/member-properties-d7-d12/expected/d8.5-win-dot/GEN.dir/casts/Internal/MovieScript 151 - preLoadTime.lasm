@@ -1,0 +1,8 @@
+on test151
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 1 ............................... <member(1)>
+  [  6] getobjprop 304 .......................... <member(1).preloadTime>
+  [  9] setlocal 0 .............................. x = member(1).preloadTime
+  [ 11] ret
+end

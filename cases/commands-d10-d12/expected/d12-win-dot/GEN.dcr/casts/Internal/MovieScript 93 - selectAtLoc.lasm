@@ -7,6 +7,6 @@ on test93
   [ 10] pusharglist 2 ........................... <5, 6>
   [ 12] extcall 2 ............................... <point(5, 6)>
   [ 14] pusharglistnoret 2 ...................... <sprite(1), point(5, 6)>
-  [ 16] objcall 193 ............................. sprite(1).selectAtLoc(point(5, 6))
+  [ 16] objcall 191 ............................. sprite(1).selectAtLoc(point(5, 6))
   [ 18] ret
 end

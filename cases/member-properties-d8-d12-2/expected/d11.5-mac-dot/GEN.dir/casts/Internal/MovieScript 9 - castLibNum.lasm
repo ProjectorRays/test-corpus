@@ -5,6 +5,6 @@ on test9
   [  6] pusharglist 1 ........................... <1>
   [  8] extcall 1 ............................... <member(1)>
   [ 10] getlocal 0 .............................. <x>
-  [ 12] setobjprop 20 ........................... member(1).castLibNum = x
+  [ 12] setobjprop 18 ........................... member(1).castLibNum = x
   [ 14] ret
 end

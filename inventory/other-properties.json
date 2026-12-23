@@ -1117,7 +1117,7 @@
         "min": "d11.5",
         "max": "d12"
       },
-      "note": "no kind in D11.5; enabled is a property in audioFilter()'s property list, so the form is the call",
+      "note": "no kind in D11.5; enabled is a property in audioFilter()'s property list, so the form is the call. D6 prints an entry for enabled of a member with the same name, with a line that is no audio filter call; the min stays d11.5, where the call starts",
       "forms": [
         {
           "id": "l1-get",
@@ -3605,7 +3605,7 @@
         "min": "d5",
         "max": "d12"
       },
-      "note": "D5 to D8 print the set lines with unbalanced brackets around the value; the get lines give the same forms. D7 prints castLib whichCast.selection, which does not compile (Number expected, compile probes, d7 to d12 win verbose and dot); castLib(whichCast).selection gives the form",
+      "note": "D6 breaks the set line after the equals sign, and its first half is no statement. D5 to D8 print the set lines with unbalanced brackets around the value; the get lines give the same forms. D7 prints castLib whichCast.selection, which does not compile (Number expected, compile probes, d7 to d12 win verbose and dot); castLib(whichCast).selection gives the form",
       "forms": [
         {
           "id": "l1-get",

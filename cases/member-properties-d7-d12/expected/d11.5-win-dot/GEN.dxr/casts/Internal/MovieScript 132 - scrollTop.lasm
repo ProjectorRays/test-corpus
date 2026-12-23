@@ -2,7 +2,7 @@ on test132
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <member(1)>
-  [  6] getobjprop 271 .......................... <member(1).scrollTop>
+  [  6] getobjprop 267 .......................... <member(1).scrollTop>
   [  9] setlocal 0 .............................. x = member(1).scrollTop
   [ 11] ret
 end

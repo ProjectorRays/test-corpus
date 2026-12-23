@@ -1,5 +1,0 @@
-on test10
-  [  0] getmovieprop 20 ......................... <the applicationPath>
-  [  2] setlocal 0 .............................. x = the applicationPath
-  [  4] ret
-end

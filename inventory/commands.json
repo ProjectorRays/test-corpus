@@ -473,17 +473,17 @@
       "name": "browserName",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
-      "note": "listed as a movie property, but every line is a command or a call: browserName pathName, browserName(), browserName(#enabled, trueOrFalse)",
+      "note": "listed as a movie property, but every line is a command or a call: browserName pathName, browserName(), browserName(#enabled, trueOrFalse). The book's own corrections add the third call, which the D6 entry omits, so all three go in at D6",
       "forms": [
         {
           "id": "l1",
           "verbose": "browserName \"abc\"",
           "dot": "browserName \"abc\"",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -492,7 +492,7 @@
           "verbose": "browserName()",
           "dot": "browserName()",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -501,7 +501,7 @@
           "verbose": "browserName(#enabled, 5)",
           "dot": "browserName(#enabled, 5)",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -564,7 +564,7 @@
       "name": "cacheDocVerify",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "note": "listed as a function, but cacheDocVerify #setting sets the setting: a command, and cacheDocVerify() a call",
@@ -574,7 +574,7 @@
           "verbose": "cacheDocVerify #abc",
           "dot": "cacheDocVerify #abc",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_verbose": {
@@ -589,7 +589,7 @@
           "verbose": "cacheDocVerify()",
           "dot": "cacheDocVerify()",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_verbose": {
@@ -605,7 +605,7 @@
       "name": "cacheSize",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "note": "listed as a function, but cacheSize Size sets the cache: a command, and cacheSize() a call",
@@ -615,7 +615,7 @@
           "verbose": "cacheSize 5",
           "dot": "cacheSize 5",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -624,7 +624,7 @@
           "verbose": "cacheSize()",
           "dot": "cacheSize()",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -634,7 +634,7 @@
       "name": "callAncestor",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -643,7 +643,7 @@
           "verbose": "callAncestor \"abc\", 5, 6",
           "dot": "callAncestor \"abc\", 5, 6",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -652,7 +652,7 @@
           "verbose": "callAncestor \"abc\", 5",
           "dot": "callAncestor \"abc\", 5",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -864,7 +864,7 @@
       "name": "clearCache",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -873,7 +873,7 @@
           "verbose": "clearCache",
           "dot": "clearCache",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -1660,7 +1660,7 @@
       "name": "deleteAll",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -1669,7 +1669,7 @@
           "verbose": "deleteAll [1, 2]",
           "dot": "deleteAll [1, 2]",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -1953,7 +1953,7 @@
       "name": "downloadNetThing",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -1962,7 +1962,7 @@
           "verbose": "downloadNetThing \"abc\", \"abc\"",
           "dot": "downloadNetThing \"abc\", \"abc\"",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -2131,6 +2131,7 @@
         "min": "d5",
         "max": "d12"
       },
+      "note": "D6 prints the optional argument with no space before the bracket; the form that line gives, duplicate member 5[6], is a different program (a chunk of member 5), and the D5 line gives the call with the second argument",
       "forms": [
         {
           "id": "l1",
@@ -2375,7 +2376,7 @@
       "name": "externalEvent",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -2384,7 +2385,7 @@
           "verbose": "externalEvent \"abc\"",
           "dot": "externalEvent \"abc\"",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -3836,7 +3837,7 @@
       "name": "gotoNetMovie",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -3845,7 +3846,7 @@
           "verbose": "gotoNetMovie \"abc\"",
           "dot": "gotoNetMovie \"abc\"",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -3854,7 +3855,7 @@
           "verbose": "gotoNetMovie(\"abc\")",
           "dot": "gotoNetMovie(\"abc\")",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -3864,7 +3865,7 @@
       "name": "gotoNetPage",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -3873,12 +3874,12 @@
           "verbose": "gotoNetPage \"abc\", \"abc\"",
           "dot": "gotoNetPage \"abc\", \"abc\"",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
         {
-          "id": "l1-short",
+          "id": "l2-short",
           "verbose": "gotoNetPage \"abc\"",
           "dot": "gotoNetPage \"abc\"",
           "versions": {
@@ -3990,6 +3991,16 @@
         },
         {
           "id": "l4",
+          "verbose": "importFileInto(member 1, \"abc\")",
+          "dot": "importFileInto(member 1, \"abc\")",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "importFileInto(member(1), \"abc\")"
+        },
+        {
+          "id": "l5",
           "verbose": "member(1).importFileInto(\"abc\")",
           "dot": "member(1).importFileInto(\"abc\")",
           "versions": {
@@ -3999,7 +4010,7 @@
           "canonical_verbose": "(member 1).importFileInto(\"abc\")"
         },
         {
-          "id": "l5",
+          "id": "l6",
           "verbose": "member(1).importFileInto(\"abc\", [1, 2])",
           "dot": "member(1).importFileInto(\"abc\", [1, 2])",
           "versions": {
@@ -4725,7 +4736,7 @@
       "name": "netAbort",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -4734,7 +4745,7 @@
           "verbose": "netAbort(\"abc\")",
           "dot": "netAbort(\"abc\")",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -4743,7 +4754,7 @@
           "verbose": "netAbort(5)",
           "dot": "netAbort(5)",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -4772,7 +4783,7 @@
       "name": "netStatus",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -4781,7 +4792,7 @@
           "verbose": "netStatus \"abc\"",
           "dot": "netStatus \"abc\"",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -5412,7 +5423,7 @@
       "name": "pause member",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -5421,10 +5432,12 @@
           "verbose": "pause member(\"abc\")",
           "dot": "pause member(\"abc\")",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
-          "canonical_verbose": "pause member \"abc\""
+          "canonical_verbose": {
+            "d7": "pause member \"abc\""
+          }
         },
         {
           "id": "l2",
@@ -5739,7 +5752,7 @@
       "name": "play member",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -5748,7 +5761,7 @@
           "verbose": "play member 1",
           "dot": "play member 1",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_dot": "play member(1)"
@@ -6071,7 +6084,7 @@
       "name": "preLoadBuffer member",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -6080,7 +6093,7 @@
           "verbose": "preLoadBuffer member 1",
           "dot": "preLoadBuffer member 1",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_verbose": {
@@ -6383,7 +6396,7 @@
       "name": "proxyServer",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -6392,7 +6405,7 @@
           "verbose": "proxyServer #abc, \"abc\", 5",
           "dot": "proxyServer #abc, \"abc\", 5",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -6401,7 +6414,7 @@
           "verbose": "proxyServer()",
           "dot": "proxyServer()",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -6493,7 +6506,7 @@
           "verbose": "puppetSound member 1",
           "dot": "puppetSound member 1",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_dot": "puppetSound member(1)"
@@ -6503,7 +6516,7 @@
           "verbose": "puppetSound 1, 0",
           "dot": "puppetSound 1, 0",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -7830,12 +7843,22 @@
       "name": "sendAllSprites",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
+      "note": "the book's own corrections say the D6 event argument needs a symbol, and D7 prints one. The D6 line without a symbol still compiles at d6 and d6.5 (sendAllSprites(5, 6)), so both lines stay as forms",
       "forms": [
         {
           "id": "l1",
+          "verbose": "sendAllSprites(5, 6)",
+          "dot": "sendAllSprites(5, 6)",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
           "verbose": "sendAllSprites(#abc, 5)",
           "dot": "sendAllSprites(#abc, 5)",
           "versions": {
@@ -7844,7 +7867,7 @@
           }
         },
         {
-          "id": "l2",
+          "id": "l3",
           "verbose": "_movie.sendAllSprites(\"abc\", 5)",
           "dot": "_movie.sendAllSprites(\"abc\", 5)",
           "versions": {
@@ -7853,7 +7876,7 @@
           }
         },
         {
-          "id": "l2-short",
+          "id": "l3-short",
           "verbose": "_movie.sendAllSprites(\"abc\")",
           "dot": "_movie.sendAllSprites(\"abc\")",
           "versions": {
@@ -7945,12 +7968,22 @@
       "name": "sendSprite",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
+      "note": "the book's own corrections say the D6 message argument needs a symbol, and D7 prints one. The D6 line without a symbol still compiles at d6 and d6.5 (sendSprite(1, 5, 6)), so both lines stay as forms",
       "forms": [
         {
           "id": "l1",
+          "verbose": "sendSprite(1, 5, 6)",
+          "dot": "sendSprite(1, 5, 6)",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
           "verbose": "sendSprite(1, #abc, 5)",
           "dot": "sendSprite(1, #abc, 5)",
           "versions": {
@@ -7959,7 +7992,7 @@
           }
         },
         {
-          "id": "l2",
+          "id": "l3",
           "verbose": "_movie.sendSprite(1, 5, 6)",
           "dot": "_movie.sendSprite(1, 5, 6)",
           "versions": {
@@ -7968,7 +8001,7 @@
           }
         },
         {
-          "id": "l2-short",
+          "id": "l3-short",
           "verbose": "_movie.sendSprite(1, 5)",
           "dot": "_movie.sendSprite(1, 5)",
           "versions": {
@@ -7998,6 +8031,15 @@
         },
         {
           "id": "l2",
+          "verbose": "set x to 1\nsetaProp(x, 5, 6)",
+          "dot": "x = 1\nsetaProp(x, 5, 6)",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l3",
           "verbose": "setaProp [1, 2], [1, 2], 5",
           "dot": "setaProp [1, 2], [1, 2], 5",
           "versions": {
@@ -8006,7 +8048,7 @@
           }
         },
         {
-          "id": "l3",
+          "id": "l4",
           "verbose": "set x to 1\nsetaProp(x, [1, 2], 5)",
           "dot": "x = 1\nsetaProp(x, [1, 2], 5)",
           "versions": {
@@ -8358,7 +8400,7 @@
       "name": "setPref (none)",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -8367,7 +8409,7 @@
           "verbose": "setPref \"abc\", 5",
           "dot": "setPref \"abc\", 5",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_verbose": {
@@ -9244,7 +9286,7 @@
       "name": "stop member",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -9253,10 +9295,12 @@
           "verbose": "stop member(1)",
           "dot": "stop member(1)",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
-          "canonical_verbose": "stop member 1"
+          "canonical_verbose": {
+            "d7": "stop member 1"
+          }
         },
         {
           "id": "l2",
@@ -9274,7 +9318,7 @@
       "name": "stopEvent",
       "kind": "command",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -9283,7 +9327,7 @@
           "verbose": "stopEvent",
           "dot": "stopEvent",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },

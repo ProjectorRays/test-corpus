@@ -5,6 +5,6 @@ on test124
   [  8] pusharglist 1 ........................... <1>
   [ 10] extcall 1 ............................... <member(1)>
   [ 12] getlocal 0 .............................. <x>
-  [ 14] setobjprop 253 .......................... member(1).selectedText = x
+  [ 14] setobjprop 237 .......................... member(1).selectedText = x
   [ 17] ret
 end

@@ -2,22 +2,22 @@ on test132
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <member 1>
-  [  6] getobjprop 268 .......................... <the streaming of member 1>
-  [  9] setlocal 0 .............................. set x to the streaming of member 1
-  [ 11] pushint8 1 .............................. <1>
-  [ 13] pusharglist 1 ........................... <1>
-  [ 15] extcall 1 ............................... <member 1>
-  [ 17] getlocal 0 .............................. <x>
-  [ 19] setobjprop 268 .......................... set the streaming of member 1 to x
-  [ 22] pushint8 1 .............................. <1>
-  [ 24] pusharglist 1 ........................... <1>
-  [ 26] extcall 1 ............................... <member 1>
-  [ 28] getobjprop 268 .......................... <the streaming of member 1>
-  [ 31] setlocal 0 .............................. set x to the streaming of member 1
-  [ 33] pushint8 1 .............................. <1>
-  [ 35] pusharglist 1 ........................... <1>
-  [ 37] extcall 1 ............................... <member 1>
-  [ 39] getlocal 0 .............................. <x>
-  [ 41] setobjprop 268 .......................... set the streaming of member 1 to x
-  [ 44] ret
+  [  6] getobjprop 248 .......................... <the streaming of member 1>
+  [  8] setlocal 0 .............................. set x to the streaming of member 1
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] pusharglist 1 ........................... <1>
+  [ 14] extcall 1 ............................... <member 1>
+  [ 16] getlocal 0 .............................. <x>
+  [ 18] setobjprop 248 .......................... set the streaming of member 1 to x
+  [ 20] pushint8 1 .............................. <1>
+  [ 22] pusharglist 1 ........................... <1>
+  [ 24] extcall 1 ............................... <member 1>
+  [ 26] getobjprop 248 .......................... <the streaming of member 1>
+  [ 28] setlocal 0 .............................. set x to the streaming of member 1
+  [ 30] pushint8 1 .............................. <1>
+  [ 32] pusharglist 1 ........................... <1>
+  [ 34] extcall 1 ............................... <member 1>
+  [ 36] getlocal 0 .............................. <x>
+  [ 38] setobjprop 248 .......................... set the streaming of member 1 to x
+  [ 40] ret
 end

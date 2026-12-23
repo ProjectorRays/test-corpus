@@ -1,0 +1,9 @@
+on test10
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglistnoret 1 ...................... <"abc">
+  [  4] extcall 19 .............................. gotoNetMovie("abc")
+  [  6] pushcons 0 .............................. <"abc">
+  [  8] pusharglistnoret 1 ...................... <"abc">
+  [ 10] extcall 19 .............................. gotoNetMovie("abc")
+  [ 12] ret
+end

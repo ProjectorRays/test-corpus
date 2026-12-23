@@ -1,5 +1,5 @@
 on test37
-  [  0] getmovieprop 71 ......................... <the userName>
+  [  0] getmovieprop 54 ......................... <the userName>
   [  3] setlocal 0 .............................. x = the userName
   [  5] ret
 end

@@ -5,6 +5,6 @@ on test8
   [  8] pusharglist 1 ........................... <1>
   [ 10] extcall 1 ............................... <member(1)>
   [ 12] getlocal 0 .............................. <x>
-  [ 14] setobjprop 15 ........................... member(1).autoMask = x
+  [ 14] setobjprop 13 ........................... member(1).autoMask = x
   [ 16] ret
 end

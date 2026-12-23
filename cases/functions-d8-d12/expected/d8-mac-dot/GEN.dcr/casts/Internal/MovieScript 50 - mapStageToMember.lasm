@@ -7,7 +7,7 @@ on test50
   [ 14] pusharglist 2 ........................... <1, 2>
   [ 16] extcall 41 .............................. <point(1, 2)>
   [ 19] pusharglist 2 ........................... <sprite(1), point(1, 2)>
-  [ 21] objcall 107 ............................. <sprite(1).mapStageToMember(point(1, 2))>
+  [ 21] objcall 101 ............................. <sprite(1).mapStageToMember(point(1, 2))>
   [ 24] setlocal 0 .............................. x = sprite(1).mapStageToMember(point(1, 2))
   [ 26] ret
 end

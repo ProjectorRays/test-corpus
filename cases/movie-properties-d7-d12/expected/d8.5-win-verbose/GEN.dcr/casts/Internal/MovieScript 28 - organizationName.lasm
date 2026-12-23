@@ -1,5 +1,5 @@
 on test28
-  [  0] getmovieprop 55 ......................... <the organizationName>
+  [  0] getmovieprop 38 ......................... <the organizationName>
   [  2] setlocal 0 .............................. set x to the organizationName
   [  4] ret
 end

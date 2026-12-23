@@ -2,7 +2,7 @@ on test145
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <member(1)>
-  [  6] getobjprop 296 .......................... <member(1).strokeWidth>
+  [  6] getobjprop 292 .......................... <member(1).strokeWidth>
   [  9] setlocal 0 .............................. x = member(1).strokeWidth
   [ 11] ret
 end

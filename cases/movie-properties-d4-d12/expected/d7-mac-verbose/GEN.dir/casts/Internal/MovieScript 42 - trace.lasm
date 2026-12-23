@@ -1,7 +1,7 @@
 on test42
-  [  0] getmovieprop 58 ......................... <the trace>
+  [  0] getmovieprop 57 ......................... <the trace>
   [  3] setlocal 0 .............................. set x to the trace
   [  5] getlocal 0 .............................. <x>
-  [  7] setmovieprop 58 ......................... set the trace to x
+  [  7] setmovieprop 57 ......................... set the trace to x
   [ 10] ret
 end

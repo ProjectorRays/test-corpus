@@ -1,7 +1,7 @@
 on test13
-  [  0] getmovieprop 26 ......................... <the environment>
+  [  0] getmovieprop 16 ......................... <the environment>
   [  2] setlocal 0 .............................. x = the environment
   [  4] getlocal 0 .............................. <x>
-  [  6] setmovieprop 26 ......................... the environment = x
+  [  6] setmovieprop 16 ......................... the environment = x
   [  8] ret
 end

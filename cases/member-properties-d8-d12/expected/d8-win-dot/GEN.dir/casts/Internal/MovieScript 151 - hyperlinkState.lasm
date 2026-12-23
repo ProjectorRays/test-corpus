@@ -3,9 +3,9 @@ on test151
   [  3] setlocal 0 .............................. x = 1
   [  5] getlocal 0 .............................. <x>
   [  7] getlocal 0 .............................. <x>
-  [  9] setobjprop 306 .......................... x.hyperlinkState = x
+  [  9] setobjprop 286 .......................... x.hyperlinkState = x
   [ 12] pushcons 0 .............................. <"abc">
-  [ 14] getobjprop 306 .......................... <"abc".hyperlinkState>
+  [ 14] getobjprop 286 .......................... <"abc".hyperlinkState>
   [ 17] setlocal 0 .............................. x = "abc".hyperlinkState
   [ 19] ret
 end

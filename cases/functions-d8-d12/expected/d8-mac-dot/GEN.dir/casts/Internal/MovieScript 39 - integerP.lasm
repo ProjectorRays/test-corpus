@@ -1,9 +1,9 @@
 on test39
   [  0] getlocal 0 .............................. <x>
-  [  2] getobjprop 84 ........................... <x.integerp>
+  [  2] getobjprop 78 ........................... <x.integerp>
   [  5] setlocal 0 .............................. x = x.integerp
   [  7] pushint8 5 .............................. <5>
-  [ 10] getobjprop 84 ........................... <5.integerp>
+  [ 10] getobjprop 78 ........................... <5.integerp>
   [ 13] setlocal 0 .............................. x = 5.integerp
   [ 15] ret
 end

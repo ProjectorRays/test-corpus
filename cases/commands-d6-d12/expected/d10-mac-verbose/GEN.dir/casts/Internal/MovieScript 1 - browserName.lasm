@@ -1,0 +1,12 @@
+on test1
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglistnoret 1 ...................... <"abc">
+  [  4] extcall 1 ............................... browserName("abc")
+  [  6] pusharglistnoret 0 ...................... <>
+  [  8] extcall 1 ............................... browserName()
+  [ 10] pushsymb 2 .............................. <#enabled>
+  [ 12] pushint8 5 .............................. <5>
+  [ 14] pusharglistnoret 2 ...................... <#enabled, 5>
+  [ 16] extcall 1 ............................... browserName(#enabled, 5)
+  [ 18] ret
+end

@@ -1,6 +1,6 @@
 on test36
   [  0] pusharglist 0 ........................... <>
-  [  2] thebuiltin 69 ........................... <the systemDate>
+  [  2] thebuiltin 52 ........................... <the systemDate>
   [  4] setlocal 0 .............................. x = the systemDate
   [  6] ret
 end

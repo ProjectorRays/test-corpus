@@ -1,7 +1,0 @@
-on test21
-  [  0] pushcons 0 .............................. <"abc">
-  [  2] pusharglist 1 ........................... <"abc">
-  [  4] extcall 46 .............................. <getPref("abc")>
-  [  6] setlocal 0 .............................. set x to getPref("abc")
-  [  8] ret
-end

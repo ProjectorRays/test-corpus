@@ -3,6 +3,6 @@ on test60
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <sprite(1)>
   [  6] pusharglistnoret 1 ...................... <sprite(1)>
-  [  8] objcall 130 ............................. sprite(1).pause()
+  [  8] objcall 128 ............................. sprite(1).pause()
   [ 10] ret
 end

@@ -4,7 +4,7 @@ on test45
   [  4] extcall 15 .............................. <member(1)>
   [  6] pushint8 5 .............................. <5>
   [  8] pusharglist 2 ........................... <member(1), 5>
-  [ 10] objcall 97 .............................. <member(1).linePosToLocV(5)>
+  [ 10] objcall 91 .............................. <member(1).linePosToLocV(5)>
   [ 12] setlocal 0 .............................. x = member(1).linePosToLocV(5)
   [ 14] ret
 end

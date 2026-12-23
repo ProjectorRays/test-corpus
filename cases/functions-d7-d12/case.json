@@ -88,33 +88,6 @@
           ]
         },
         {
-          "number": 8,
-          "name": "externalParamCount",
-          "type": "movie",
-          "source": "m8.ls",
-          "covers": [
-            "functions/externalParamCount/l1"
-          ]
-        },
-        {
-          "number": 9,
-          "name": "externalParamName",
-          "type": "movie",
-          "source": "m9.ls",
-          "covers": [
-            "functions/externalParamName/l1"
-          ]
-        },
-        {
-          "number": 10,
-          "name": "externalParamValue",
-          "type": "movie",
-          "source": "m10.ls",
-          "covers": [
-            "functions/externalParamValue/l1"
-          ]
-        },
-        {
           "number": 11,
           "name": "findLabel",
           "type": "movie",
@@ -141,30 +114,7 @@
           "source": "m13.ls",
           "canonical": "m13.canonical.ls",
           "covers": [
-            "functions/frameReady/l1",
-            "functions/frameReady/l2",
-            "functions/frameReady/l3",
             "functions/frameReady/l4"
-          ]
-        },
-        {
-          "number": 15,
-          "name": "getError (none)",
-          "type": "movie",
-          "source": "m15.ls",
-          "canonical": "m15.canonical.ls",
-          "covers": [
-            "functions/getError (none)/l1"
-          ]
-        },
-        {
-          "number": 16,
-          "name": "getErrorString",
-          "type": "movie",
-          "source": "m16.ls",
-          "canonical": "m16.canonical.ls",
-          "covers": [
-            "functions/getErrorString/l1"
           ]
         },
         {
@@ -205,19 +155,9 @@
           "type": "movie",
           "source": "m20.ls",
           "covers": [
-            "functions/getNetText/l1",
-            "functions/getNetText/l1-short",
             "functions/getNetText/l2",
-            "functions/getNetText/l2-short"
-          ]
-        },
-        {
-          "number": 21,
-          "name": "getPref",
-          "type": "movie",
-          "source": "m21.ls",
-          "covers": [
-            "functions/getPref/l1"
+            "functions/getNetText/l3",
+            "functions/getNetText/l3-short"
           ]
         },
         {
@@ -251,19 +191,6 @@
           ]
         },
         {
-          "number": 25,
-          "name": "isPastCuePoint",
-          "type": "movie",
-          "source": "m25.ls",
-          "canonical": {
-            "d7": "m25.d7.ls",
-            "d8": "m25.d8.ls"
-          },
-          "covers": [
-            "functions/isPastCuePoint/l1"
-          ]
-        },
-        {
           "number": 26,
           "name": "keyPressed",
           "type": "movie",
@@ -291,15 +218,6 @@
           "canonical": "m28.canonical.ls",
           "covers": [
             "functions/mapStageToMember/l1"
-          ]
-        },
-        {
-          "number": 29,
-          "name": "marker",
-          "type": "movie",
-          "source": "m29.ls",
-          "covers": [
-            "functions/marker/l2"
           ]
         },
         {
@@ -347,73 +265,6 @@
           "canonical": "m34.canonical.ls",
           "covers": [
             "functions/moveVertexHandle/l1"
-          ]
-        },
-        {
-          "number": 35,
-          "name": "netDone",
-          "type": "movie",
-          "source": "m35.ls",
-          "covers": [
-            "functions/netDone/l1",
-            "functions/netDone/l2"
-          ]
-        },
-        {
-          "number": 36,
-          "name": "netError",
-          "type": "movie",
-          "source": "m36.ls",
-          "covers": [
-            "functions/netError/l1",
-            "functions/netError/l2"
-          ]
-        },
-        {
-          "number": 37,
-          "name": "netLastModDate",
-          "type": "movie",
-          "source": "m37.ls",
-          "covers": [
-            "functions/netLastModDate/l1"
-          ]
-        },
-        {
-          "number": 38,
-          "name": "netMIME",
-          "type": "movie",
-          "source": "m38.ls",
-          "canonical": {
-            "d7": "m38.d7.ls",
-            "d8.5": "m38.d8.5.ls"
-          },
-          "covers": [
-            "functions/netMIME/l1"
-          ]
-        },
-        {
-          "number": 39,
-          "name": "netTextResult",
-          "type": "movie",
-          "source": "m39.ls",
-          "canonical": {
-            "d7": "m39.d7.ls",
-            "d8.5": "m39.d8.5.ls",
-            "d10": "m39.d10.ls"
-          },
-          "covers": [
-            "functions/netTextResult/l1",
-            "functions/netTextResult/l2"
-          ]
-        },
-        {
-          "number": 40,
-          "name": "new",
-          "type": "movie",
-          "source": "m40.ls",
-          "canonical": "m40.canonical.ls",
-          "covers": [
-            "functions/new/l6"
           ]
         },
         {
@@ -486,43 +337,12 @@
           ]
         },
         {
-          "number": 48,
-          "name": "preloadNetThing",
-          "type": "movie",
-          "source": "m48.ls",
-          "covers": [
-            "functions/preloadNetThing/l1"
-          ]
-        },
-        {
           "number": 49,
           "name": "ptToHotSpotID",
           "type": "movie",
           "source": "m49.ls",
           "covers": [
             "functions/ptToHotSpotID/l1"
-          ]
-        },
-        {
-          "number": 50,
-          "name": "rollOver",
-          "type": "movie",
-          "source": "m50.ls",
-          "canonical": {
-            "d7": "m50.d7.ls",
-            "d8": "m50.d8.ls"
-          },
-          "covers": [
-            "functions/rollOver/l2"
-          ]
-        },
-        {
-          "number": 51,
-          "name": "runMode",
-          "type": "movie",
-          "source": "m51.ls",
-          "covers": [
-            "functions/runMode/l1"
           ]
         },
         {
@@ -555,24 +375,6 @@
           ]
         },
         {
-          "number": 55,
-          "name": "symbol",
-          "type": "movie",
-          "source": "m55.ls",
-          "covers": [
-            "functions/symbol/l1"
-          ]
-        },
-        {
-          "number": 56,
-          "name": "tellStreamStatus",
-          "type": "movie",
-          "source": "m56.ls",
-          "covers": [
-            "functions/tellStreamStatus/l1"
-          ]
-        },
-        {
           "number": 57,
           "name": "union",
           "type": "movie",
@@ -582,22 +384,21 @@
           ]
         },
         {
-          "number": 58,
-          "name": "xtra (function#none)",
-          "type": "movie",
-          "source": "m58.ls",
-          "canonical": "m58.canonical.ls",
-          "covers": [
-            "functions/xtra (function#none)/l2"
-          ]
-        },
-        {
           "number": 59,
           "name": "PI",
           "type": "movie",
           "source": "m59.ls",
           "covers": [
             "functions/PI/l2"
+          ]
+        },
+        {
+          "number": 62,
+          "name": "tellStreamStatus",
+          "type": "movie",
+          "source": "m62.ls",
+          "covers": [
+            "functions/tellStreamStatus/l2"
           ]
         }
       ]

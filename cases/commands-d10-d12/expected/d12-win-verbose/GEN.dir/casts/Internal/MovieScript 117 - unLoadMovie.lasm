@@ -2,6 +2,6 @@ on test117
   [  0] gettoplevelprop 18 ...................... <_movie>
   [  2] pushcons 0 .............................. <"abc">
   [  4] pusharglistnoret 2 ...................... <_movie, "abc">
-  [  6] objcall 238 ............................. _movie.unloadMovie("abc")
+  [  6] objcall 232 ............................. _movie.unloadMovie("abc")
   [  8] ret
 end

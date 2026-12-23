@@ -5,12 +5,12 @@ on test66
   [  8] pusharglist 1 ........................... <1>
   [ 10] extcall 1 ............................... <member 1>
   [ 12] getlocal 0 .............................. <x>
-  [ 14] setobjprop 139 .......................... set the height of member 1 to x
+  [ 14] setobjprop 127 .......................... set the height of member 1 to x
   [ 17] getlocal 0 .............................. <x>
-  [ 19] getobjprop 139 .......................... <the height of x>
+  [ 19] getobjprop 127 .......................... <the height of x>
   [ 22] setlocal 0 .............................. set x to the height of x
   [ 24] getlocal 0 .............................. <x>
   [ 26] getlocal 0 .............................. <x>
-  [ 28] setobjprop 139 .......................... set the height of x to x
+  [ 28] setobjprop 127 .......................... set the height of x to x
   [ 31] ret
 end

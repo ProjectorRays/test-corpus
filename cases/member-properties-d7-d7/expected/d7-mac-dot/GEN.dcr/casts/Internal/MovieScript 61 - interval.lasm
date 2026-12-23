@@ -5,6 +5,6 @@ on test61
   [  8] pusharglist 1 ........................... <1>
   [ 10] extcall 1 ............................... <member(1)>
   [ 12] getlocal 0 .............................. <x>
-  [ 14] setobjprop 113 .......................... member(1).interval = x
+  [ 14] setobjprop 103 .......................... member(1).interval = x
   [ 17] ret
 end

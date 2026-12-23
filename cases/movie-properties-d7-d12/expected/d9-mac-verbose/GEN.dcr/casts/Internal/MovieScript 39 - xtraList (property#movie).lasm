@@ -1,5 +1,5 @@
 on test39
-  [  0] getmovieprop 73 ......................... <the xtraList>
+  [  0] getmovieprop 56 ......................... <the xtraList>
   [  2] setlocal 0 .............................. set x to the xtraList
   [  4] ret
 end

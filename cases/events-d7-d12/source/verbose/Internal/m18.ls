@@ -1,3 +1,3 @@
-on streamStatus a, b, c, d, e
+on getPropertyDescriptionList
   nothing
 end

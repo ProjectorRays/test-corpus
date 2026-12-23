@@ -4,10 +4,5 @@ on test98
   [  4] extcall 1 ............................... <member(1)>
   [  6] getobjprop 202 .......................... <member(1).numChannels>
   [  8] setlocal 0 .............................. x = member(1).numChannels
-  [ 10] pushint8 1 .............................. <1>
-  [ 12] pusharglist 1 ........................... <1>
-  [ 14] extcall 1 ............................... <member(1)>
-  [ 16] getobjprop 202 .......................... <member(1).numChannels>
-  [ 18] setlocal 0 .............................. x = member(1).numChannels
-  [ 20] ret
+  [ 10] ret
 end

@@ -6,18 +6,13 @@ on test93
   [  8] setlocal 0 .............................. set x to the mediaReady of member 1
   [ 10] pushint8 1 .............................. <1>
   [ 12] pusharglist 1 ........................... <1>
-  [ 14] extcall 1 ............................... <member 1>
-  [ 16] getobjprop 191 .......................... <the mediaReady of member 1>
-  [ 18] setlocal 0 .............................. set x to the mediaReady of member 1
+  [ 14] extcall 9 ............................... <sprite(1)>
+  [ 16] getobjprop 191 .......................... <the mediaReady of sprite(1)>
+  [ 18] setlocal 0 .............................. set x to the mediaReady of sprite(1)
   [ 20] pushint8 1 .............................. <1>
   [ 22] pusharglist 1 ........................... <1>
   [ 24] extcall 9 ............................... <sprite(1)>
   [ 26] getobjprop 191 .......................... <the mediaReady of sprite(1)>
   [ 28] setlocal 0 .............................. set x to the mediaReady of sprite(1)
-  [ 30] pushint8 1 .............................. <1>
-  [ 32] pusharglist 1 ........................... <1>
-  [ 34] extcall 9 ............................... <sprite(1)>
-  [ 36] getobjprop 191 .......................... <the mediaReady of sprite(1)>
-  [ 38] setlocal 0 .............................. set x to the mediaReady of sprite(1)
-  [ 40] ret
+  [ 30] ret
 end

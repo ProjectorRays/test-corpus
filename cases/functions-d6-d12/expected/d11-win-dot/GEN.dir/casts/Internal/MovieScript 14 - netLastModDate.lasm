@@ -1,0 +1,6 @@
+on test14
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 29 .............................. <netLastModDate()>
+  [  4] setlocal 0 .............................. x = netLastModDate()
+  [  6] ret
+end

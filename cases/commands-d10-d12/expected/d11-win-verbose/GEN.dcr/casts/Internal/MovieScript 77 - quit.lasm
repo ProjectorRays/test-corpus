@@ -1,6 +1,6 @@
 on test77
   [  0] gettoplevelprop 10 ...................... <_player>
   [  2] pusharglistnoret 1 ...................... <_player>
-  [  4] objcall 161 ............................. _player.quit()
+  [  4] objcall 159 ............................. _player.quit()
   [  6] ret
 end

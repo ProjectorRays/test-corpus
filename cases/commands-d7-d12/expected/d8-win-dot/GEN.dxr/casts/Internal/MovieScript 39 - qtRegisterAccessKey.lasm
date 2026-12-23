@@ -2,6 +2,6 @@ on test39
   [  0] pushcons 0 .............................. <"abc">
   [  2] pushcons 8 .............................. <"abc">
   [  4] pusharglistnoret 2 ...................... <"abc", "abc">
-  [  6] extcall 84 .............................. QTRegisterAccessKey("abc", "abc")
+  [  6] extcall 50 .............................. QTRegisterAccessKey("abc", "abc")
   [  9] ret
 end

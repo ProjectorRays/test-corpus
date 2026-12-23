@@ -1,6 +1,6 @@
 on test107
-  [  0] gettoplevelprop 177 ..................... <_system>
+  [  0] gettoplevelprop 175 ..................... <_system>
   [  2] pusharglistnoret 1 ...................... <_system>
-  [  4] objcall 220 ............................. _system.shutDown()
+  [  4] objcall 214 ............................. _system.shutDown()
   [  6] ret
 end

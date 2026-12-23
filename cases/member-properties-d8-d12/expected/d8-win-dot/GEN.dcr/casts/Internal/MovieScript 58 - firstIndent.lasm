@@ -3,6 +3,6 @@ on test58
   [  3] setlocal 0 .............................. x = 1
   [  5] getlocal 0 .............................. <x>
   [  7] getlocal 0 .............................. <x>
-  [  9] setobjprop 119 .......................... x.firstIndent = x
+  [  9] setobjprop 107 .......................... x.firstIndent = x
   [ 12] ret
 end

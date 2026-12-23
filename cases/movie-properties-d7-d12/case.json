@@ -15,25 +15,6 @@
       "external": false,
       "members": [
         {
-          "number": 1,
-          "name": "activeCastLib",
-          "type": "movie",
-          "source": "m1.ls",
-          "covers": [
-            "movie-properties/activeCastLib/l1-get"
-          ]
-        },
-        {
-          "number": 2,
-          "name": "alertHook",
-          "type": "movie",
-          "source": "m2.ls",
-          "covers": [
-            "movie-properties/alertHook/l1-get",
-            "movie-properties/alertHook/l1-set"
-          ]
-        },
-        {
           "number": 3,
           "name": "allowCustomCaching",
           "type": "movie",
@@ -103,34 +84,6 @@
           ]
         },
         {
-          "number": 10,
-          "name": "applicationPath",
-          "type": "movie",
-          "source": "m10.ls",
-          "covers": [
-            "movie-properties/applicationPath/l1-get"
-          ]
-        },
-        {
-          "number": 11,
-          "name": "cpuHogTicks",
-          "type": "movie",
-          "source": "m11.ls",
-          "covers": [
-            "movie-properties/cpuHogTicks/l1-get",
-            "movie-properties/cpuHogTicks/l1-set"
-          ]
-        },
-        {
-          "number": 12,
-          "name": "currentSpriteNum",
-          "type": "movie",
-          "source": "m12.ls",
-          "covers": [
-            "movie-properties/currentSpriteNum/l1-get"
-          ]
-        },
-        {
           "number": 13,
           "name": "environment",
           "type": "movie",
@@ -189,15 +142,6 @@
           ]
         },
         {
-          "number": 19,
-          "name": "mouseMember",
-          "type": "movie",
-          "source": "m19.ls",
-          "covers": [
-            "movie-properties/mouseMember/l1-get"
-          ]
-        },
-        {
           "number": 20,
           "name": "movieAboutInfo",
           "type": "movie",
@@ -227,23 +171,11 @@
           ]
         },
         {
-          "number": 23,
-          "name": "name",
-          "type": "movie",
-          "source": "m23.ls",
-          "canonical": "m23.canonical.ls",
-          "covers": [
-            "movie-properties/name/l2-get",
-            "movie-properties/name/l2-set"
-          ]
-        },
-        {
           "number": 24,
           "name": "netPresent",
           "type": "movie",
           "source": "m24.ls",
           "covers": [
-            "movie-properties/netPresent/l1-get",
             "movie-properties/netPresent/l2-get"
           ]
         },
@@ -264,15 +196,6 @@
           "source": "m26.ls",
           "covers": [
             "movie-properties/number/l1-get"
-          ]
-        },
-        {
-          "number": 27,
-          "name": "number of xtras",
-          "type": "movie",
-          "source": "m27.ls",
-          "covers": [
-            "movie-properties/number of xtras/l2-get"
           ]
         },
         {

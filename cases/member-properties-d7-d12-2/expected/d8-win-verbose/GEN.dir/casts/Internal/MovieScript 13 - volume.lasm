@@ -4,15 +4,5 @@ on test13
   [  5] extcall 4 ............................... <member 1>
   [  7] getobjprop 28 ........................... <the volume of member 1>
   [  9] setlocal 0 .............................. set x to the volume of member 1
-  [ 11] pushint8 1 .............................. <1>
-  [ 14] pusharglist 1 ........................... <1>
-  [ 16] extcall 4 ............................... <member 1>
-  [ 18] getobjprop 28 ........................... <the volume of member 1>
-  [ 20] setlocal 0 .............................. set x to the volume of member 1
-  [ 22] pushint8 1 .............................. <1>
-  [ 25] pusharglist 1 ........................... <1>
-  [ 27] extcall 4 ............................... <member 1>
-  [ 29] getlocal 0 .............................. <x>
-  [ 31] setobjprop 28 ........................... set the volume of member 1 to x
-  [ 33] ret
+  [ 11] ret
 end

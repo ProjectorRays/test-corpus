@@ -3,7 +3,7 @@ on test46
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 15 .............................. <member 1>
   [  6] pusharglist 1 ........................... <member 1>
-  [  8] objcall 99 .............................. <(member 1).linkAs()>
+  [  8] objcall 93 .............................. <(member 1).linkAs()>
   [ 10] setlocal 0 .............................. set x to (member 1).linkAs()
   [ 12] ret
 end

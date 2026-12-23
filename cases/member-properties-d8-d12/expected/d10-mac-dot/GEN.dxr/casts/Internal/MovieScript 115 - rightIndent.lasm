@@ -3,6 +3,6 @@ on test115
   [  2] setlocal 0 .............................. x = 1
   [  4] getlocal 0 .............................. <x>
   [  6] getlocal 0 .............................. <x>
-  [  8] setobjprop 235 .......................... x.rightIndent = x
+  [  8] setobjprop 219 .......................... x.rightIndent = x
   [ 10] ret
 end

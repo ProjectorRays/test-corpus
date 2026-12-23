@@ -4,7 +4,7 @@ on test17
   [  4] extcall 17 .............................. <sprite(1)>
   [  6] pushint8 5 .............................. <5>
   [  8] pusharglist 2 ........................... <sprite(1), 5>
-  [ 10] extcall 38 .............................. <getFrameLabel(sprite(1), 5)>
+  [ 10] extcall 27 .............................. <getFrameLabel(sprite(1), 5)>
   [ 12] setlocal 0 .............................. set x to getFrameLabel(sprite(1), 5)
   [ 14] ret
 end

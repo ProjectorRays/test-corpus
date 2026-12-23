@@ -8,7 +8,7 @@ on test10
   [ 13] pushint8 6 .............................. <6>
   [ 16] pushint8 7 .............................. <7>
   [ 19] pusharglistnoret 8 ...................... <gMU, "abc", "abc", "abc", 5, "abc", 6, 7>
-  [ 21] extcall 24 .............................. ConnectToNetServer(gMU, "abc", "abc", "abc", 5, "abc", 6, 7)
+  [ 21] extcall 12 .............................. ConnectToNetServer(gMU, "abc", "abc", "abc", 5, "abc", 6, 7)
   [ 23] getglobal 6 ............................. <gMU>
   [ 25] pushcons 32 ............................. <"abc">
   [ 27] pushcons 40 ............................. <"abc">
@@ -16,7 +16,7 @@ on test10
   [ 31] pushint8 5 .............................. <5>
   [ 34] pushcons 56 ............................. <"abc">
   [ 36] pusharglistnoret 6 ...................... <gMU, "abc", "abc", "abc", 5, "abc">
-  [ 38] extcall 24 .............................. ConnectToNetServer(gMU, "abc", "abc", "abc", 5, "abc")
+  [ 38] extcall 12 .............................. ConnectToNetServer(gMU, "abc", "abc", "abc", 5, "abc")
   [ 40] getglobal 6 ............................. <gMU>
   [ 42] pushcons 64 ............................. <"abc">
   [ 44] pushcons 72 ............................. <"abc">
@@ -26,7 +26,7 @@ on test10
   [ 53] pushint8 6 .............................. <6>
   [ 56] pushint8 7 .............................. <7>
   [ 59] pusharglistnoret 8 ...................... <gMU, "abc", "abc", "abc", 5, "abc", 6, 7>
-  [ 61] objcall 24 .............................. gMU.ConnectToNetServer("abc", "abc", "abc", 5, "abc", 6, 7)
+  [ 61] objcall 12 .............................. gMU.ConnectToNetServer("abc", "abc", "abc", 5, "abc", 6, 7)
   [ 63] getglobal 6 ............................. <gMU>
   [ 65] pushcons 96 ............................. <"abc">
   [ 67] pushcons 104 ............................ <"abc">
@@ -34,6 +34,6 @@ on test10
   [ 71] pushint8 5 .............................. <5>
   [ 74] pushcons 120 ............................ <"abc">
   [ 76] pusharglistnoret 6 ...................... <gMU, "abc", "abc", "abc", 5, "abc">
-  [ 78] objcall 24 .............................. gMU.ConnectToNetServer("abc", "abc", "abc", 5, "abc")
+  [ 78] objcall 12 .............................. gMU.ConnectToNetServer("abc", "abc", "abc", 5, "abc")
   [ 80] ret
 end

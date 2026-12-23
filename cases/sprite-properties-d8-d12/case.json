@@ -15,17 +15,6 @@
       "external": false,
       "members": [
         {
-          "number": 1,
-          "name": "currentTime (property#sprite)",
-          "type": "movie",
-          "source": "m1.ls",
-          "canonical": "m1.canonical.ls",
-          "covers": [
-            "sprite-properties/currentTime (property#sprite)/l4-get",
-            "sprite-properties/currentTime (property#sprite)/l4-set"
-          ]
-        },
-        {
           "number": 2,
           "name": "fieldOfView",
           "type": "movie",
@@ -345,6 +334,17 @@
           "source": "m33.ls",
           "covers": [
             "sprite-properties/top/l1-set"
+          ]
+        },
+        {
+          "number": 34,
+          "name": "currentTime (property#sprite)",
+          "type": "movie",
+          "source": "m34.ls",
+          "canonical": "m34.canonical.ls",
+          "covers": [
+            "sprite-properties/currentTime (property#sprite)/l5-get",
+            "sprite-properties/currentTime (property#sprite)/l5-set"
           ]
         }
       ]

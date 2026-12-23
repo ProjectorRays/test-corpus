@@ -9,13 +9,5 @@ on test41
   [ 17] extcall 1 ............................... <sprite(1)>
   [ 19] getlocal 0 .............................. <x>
   [ 21] setobjprop 67 ........................... sprite(1).scriptInstanceList = x
-  [ 24] pushint8 1 .............................. <1>
-  [ 27] pushint8 38 ............................. <38>
-  [ 30] get 6 ................................... <the scriptInstanceList of sprite 1>
-  [ 32] setlocal 0 .............................. x = the scriptInstanceList of sprite 1
-  [ 34] pushint8 1 .............................. <1>
-  [ 37] getlocal 0 .............................. <x>
-  [ 39] pushint8 38 ............................. <38>
-  [ 42] set 6 ................................... set the scriptInstanceList of sprite 1 to x
-  [ 44] ret
+  [ 24] ret
 end

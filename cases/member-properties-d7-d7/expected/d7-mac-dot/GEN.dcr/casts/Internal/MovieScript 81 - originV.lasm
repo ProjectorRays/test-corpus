@@ -5,6 +5,6 @@ on test81
   [  8] pusharglist 1 ........................... <1>
   [ 10] extcall 1 ............................... <member(1)>
   [ 12] getlocal 0 .............................. <x>
-  [ 14] setobjprop 148 .......................... member(1).originV = x
+  [ 14] setobjprop 138 .......................... member(1).originV = x
   [ 17] ret
 end

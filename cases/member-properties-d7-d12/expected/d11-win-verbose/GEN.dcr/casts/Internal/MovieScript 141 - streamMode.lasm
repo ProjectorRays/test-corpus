@@ -2,17 +2,17 @@ on test141
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <member 1>
-  [  6] getobjprop 288 .......................... <the streamMode of member 1>
+  [  6] getobjprop 284 .......................... <the streamMode of member 1>
   [  9] setlocal 0 .............................. set x to the streamMode of member 1
   [ 11] pushint8 1 .............................. <1>
   [ 13] pusharglist 1 ........................... <1>
   [ 15] extcall 1 ............................... <member 1>
-  [ 17] getobjprop 288 .......................... <the streamMode of member 1>
+  [ 17] getobjprop 284 .......................... <the streamMode of member 1>
   [ 20] setlocal 0 .............................. set x to the streamMode of member 1
   [ 22] pushint8 1 .............................. <1>
   [ 24] pusharglist 1 ........................... <1>
   [ 26] extcall 1 ............................... <member 1>
   [ 28] getlocal 0 .............................. <x>
-  [ 30] setobjprop 288 .......................... set the streamMode of member 1 to x
+  [ 30] setobjprop 284 .......................... set the streamMode of member 1 to x
   [ 33] ret
 end

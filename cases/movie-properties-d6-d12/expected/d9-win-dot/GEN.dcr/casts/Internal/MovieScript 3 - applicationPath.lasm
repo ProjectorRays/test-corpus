@@ -1,0 +1,5 @@
+on test3
+  [  0] getmovieprop 6 .......................... <the applicationPath>
+  [  2] setlocal 0 .............................. x = the applicationPath
+  [  4] ret
+end

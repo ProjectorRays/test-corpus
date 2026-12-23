@@ -4,17 +4,17 @@ on test76
   [  4] pusharglist 1 ........................... <1>
   [  6] extcall 7 ............................... <member 1>
   [  8] pusharglistnoret 2 ...................... <_movie, member 1>
-  [ 10] objcall 159 ............................. _movie.puppetTransition(member 1)
+  [ 10] objcall 157 ............................. _movie.puppetTransition(member 1)
   [ 12] gettoplevelprop 18 ...................... <_movie>
   [ 14] pushint8 5 .............................. <5>
   [ 16] pushint8 6 .............................. <6>
   [ 18] pushint8 7 .............................. <7>
   [ 20] pushint8 8 .............................. <8>
   [ 22] pusharglistnoret 5 ...................... <_movie, 5, 6, 7, 8>
-  [ 24] objcall 159 ............................. _movie.puppetTransition(5, 6, 7, 8)
+  [ 24] objcall 157 ............................. _movie.puppetTransition(5, 6, 7, 8)
   [ 26] gettoplevelprop 18 ...................... <_movie>
   [ 28] pushint8 5 .............................. <5>
   [ 30] pusharglistnoret 2 ...................... <_movie, 5>
-  [ 32] objcall 159 ............................. _movie.puppetTransition(5)
+  [ 32] objcall 157 ............................. _movie.puppetTransition(5)
   [ 34] ret
 end

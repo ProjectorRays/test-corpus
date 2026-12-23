@@ -1,5 +1,5 @@
 on test30
-  [  0] getmovieprop 58 ......................... <the serialNumber>
+  [  0] getmovieprop 41 ......................... <the serialNumber>
   [  3] setlocal 0 .............................. set x to the serialNumber
   [  5] ret
 end

@@ -1,9 +1,9 @@
 on test17
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
-  [  4] extcall 5 ............................... <sprite(1)>
+  [  4] extcall 1 ............................... <sprite(1)>
   [  6] pusharglist 1 ........................... <sprite(1)>
-  [  8] objcall 36 .............................. <sprite(1).trackCount()>
+  [  8] objcall 34 .............................. <sprite(1).trackCount()>
   [ 10] setlocal 0 .............................. set x to sprite(1).trackCount()
   [ 12] ret
 end

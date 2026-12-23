@@ -4,7 +4,7 @@ on test142
   [  5] extcall 1 ............................... <member 1>
   [  7] pushint8 5 .............................. <5>
   [ 10] pusharglist 2 ........................... <member 1, 5>
-  [ 12] objcall 288 ............................. <(member 1).trackStopTime(5)>
+  [ 12] objcall 268 ............................. <(member 1).trackStopTime(5)>
   [ 15] setlocal 0 .............................. set x to (member 1).trackStopTime(5)
   [ 17] ret
 end

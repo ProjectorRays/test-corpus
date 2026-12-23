@@ -3,6 +3,6 @@ on test84
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 21 .............................. <channel(1)>
   [  6] pusharglistnoret 1 ...................... <channel(1)>
-  [  8] objcall 175 ............................. channel(1).removeScriptedSprite()
+  [  8] objcall 173 ............................. channel(1).removeScriptedSprite()
   [ 10] ret
 end

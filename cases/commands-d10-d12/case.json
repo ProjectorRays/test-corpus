@@ -437,16 +437,6 @@
           ]
         },
         {
-          "number": 45,
-          "name": "importFileInto",
-          "type": "movie",
-          "source": "m45.ls",
-          "canonical": "m45.canonical.ls",
-          "covers": [
-            "commands/importFileInto/l4"
-          ]
-        },
-        {
           "number": 46,
           "name": "insertFrame",
           "type": "movie",
@@ -931,26 +921,6 @@
           ]
         },
         {
-          "number": 96,
-          "name": "sendAllSprites",
-          "type": "movie",
-          "source": "m96.ls",
-          "covers": [
-            "commands/sendAllSprites/l2",
-            "commands/sendAllSprites/l2-short"
-          ]
-        },
-        {
-          "number": 97,
-          "name": "sendSprite",
-          "type": "movie",
-          "source": "m97.ls",
-          "covers": [
-            "commands/sendSprite/l2",
-            "commands/sendSprite/l2-short"
-          ]
-        },
-        {
           "number": 98,
           "name": "setCallback (flash)",
           "type": "movie",
@@ -1191,6 +1161,36 @@
           "source": "m123.ls",
           "covers": [
             "commands/writeString (fileio)/l1"
+          ]
+        },
+        {
+          "number": 124,
+          "name": "importFileInto",
+          "type": "movie",
+          "source": "m124.ls",
+          "canonical": "m124.canonical.ls",
+          "covers": [
+            "commands/importFileInto/l5"
+          ]
+        },
+        {
+          "number": 125,
+          "name": "sendAllSprites",
+          "type": "movie",
+          "source": "m125.ls",
+          "covers": [
+            "commands/sendAllSprites/l3",
+            "commands/sendAllSprites/l3-short"
+          ]
+        },
+        {
+          "number": 126,
+          "name": "sendSprite",
+          "type": "movie",
+          "source": "m126.ls",
+          "covers": [
+            "commands/sendSprite/l3",
+            "commands/sendSprite/l3-short"
           ]
         }
       ]

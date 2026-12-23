@@ -1,5 +1,0 @@
-on test51
-  [  0] getmovieprop 108 ........................ <the runMode>
-  [  3] setlocal 0 .............................. x = the runMode
-  [  5] ret
-end

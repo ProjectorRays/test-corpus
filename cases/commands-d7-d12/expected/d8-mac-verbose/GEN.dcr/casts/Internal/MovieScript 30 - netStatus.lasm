@@ -1,6 +1,0 @@
-on test30
-  [  0] pushcons 0 .............................. <"abc">
-  [  2] pusharglistnoret 1 ...................... <"abc">
-  [  4] extcall 67 .............................. netStatus("abc")
-  [  7] ret
-end

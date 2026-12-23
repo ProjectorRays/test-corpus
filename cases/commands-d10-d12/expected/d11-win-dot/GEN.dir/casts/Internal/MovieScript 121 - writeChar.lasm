@@ -4,6 +4,6 @@ on test121
   [  4] getlocal 0 .............................. <x>
   [  6] pushcons 0 .............................. <"abc">
   [  8] pusharglistnoret 2 ...................... <x, "abc">
-  [ 10] objcall 246 ............................. x.writeChar("abc")
+  [ 10] objcall 240 ............................. x.writeChar("abc")
   [ 12] ret
 end

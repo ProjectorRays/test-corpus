@@ -4,10 +4,5 @@ on test113
   [  5] extcall 1 ............................... <member 1>
   [  7] getobjprop 233 .......................... <the percentStreamed of member 1>
   [ 10] setlocal 0 .............................. set x to the percentStreamed of member 1
-  [ 12] pushint8 1 .............................. <1>
-  [ 15] pusharglist 1 ........................... <1>
-  [ 17] extcall 1 ............................... <member 1>
-  [ 19] getobjprop 233 .......................... <the percentStreamed of member 1>
-  [ 22] setlocal 0 .............................. set x to the percentStreamed of member 1
-  [ 24] ret
+  [ 12] ret
 end

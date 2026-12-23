@@ -5,6 +5,6 @@ on test26
   [  6] pusharglist 1 ........................... <1>
   [  8] extcall 1 ............................... <member(1)>
   [ 10] getlocal 0 .............................. <x>
-  [ 12] setobjprop 52 ........................... member(1).changeArea = x
+  [ 12] setobjprop 46 ........................... member(1).changeArea = x
   [ 14] ret
 end

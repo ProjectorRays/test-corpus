@@ -4,7 +4,7 @@ on test26
   [  5] extcall 34 .............................. <sprite(1)>
   [  8] pushint8 5 .............................. <5>
   [ 11] pusharglist 2 ........................... <sprite(1), 5>
-  [ 13] objcall 57 .............................. <sprite(1).getHotSpotRect(5)>
+  [ 13] objcall 53 .............................. <sprite(1).getHotSpotRect(5)>
   [ 16] setlocal 0 .............................. x = sprite(1).getHotSpotRect(5)
   [ 18] ret
 end

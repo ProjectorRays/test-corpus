@@ -4,7 +4,7 @@ on test32
   [  4] extcall 34 .............................. <sprite(1)>
   [  6] pushcons 0 .............................. <"abc">
   [  8] pusharglist 2 ........................... <sprite(1), "abc">
-  [ 10] extcall 69 .............................. <getVariable(sprite(1), "abc")>
+  [ 10] extcall 63 .............................. <getVariable(sprite(1), "abc")>
   [ 12] setlocal 0 .............................. x = getVariable(sprite(1), "abc")
   [ 14] ret
 end

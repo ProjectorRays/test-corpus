@@ -4,6 +4,6 @@ on test64
   [  4] extcall 87 .............................. <sound(1)>
   [  6] pushcons 0 .............................. <"abc">
   [  8] pusharglistnoret 2 ...................... <sound(1), "abc">
-  [ 10] objcall 136 ............................. sound(1).playFile("abc")
+  [ 10] objcall 134 ............................. sound(1).playFile("abc")
   [ 12] ret
 end

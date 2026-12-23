@@ -3,6 +3,6 @@ on test12
   [  3] pusharglist 1 ........................... <1>
   [  5] extcall 2 ............................... <member(1)>
   [  7] pusharglistnoret 1 ...................... <member(1)>
-  [  9] extcall 29 .............................. cursor(member(1))
+  [  9] extcall 17 .............................. cursor(member(1))
   [ 11] ret
 end

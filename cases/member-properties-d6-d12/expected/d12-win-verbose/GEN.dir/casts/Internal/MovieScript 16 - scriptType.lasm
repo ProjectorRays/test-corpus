@@ -1,0 +1,13 @@
+on test16
+  [  0] pushint8 5 .............................. <5>
+  [  2] pusharglist 1 ........................... <5>
+  [  4] extcall 1 ............................... <member 5>
+  [  6] getobjprop 30 ........................... <the scriptType of member 5>
+  [  8] setlocal 0 .............................. set x to the scriptType of member 5
+  [ 10] pushint8 5 .............................. <5>
+  [ 12] pusharglist 1 ........................... <5>
+  [ 14] extcall 1 ............................... <member 5>
+  [ 16] getlocal 0 .............................. <x>
+  [ 18] setobjprop 30 ........................... set the scriptType of member 5 to x
+  [ 20] ret
+end

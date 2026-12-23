@@ -1,13 +1,13 @@
 on test8
   [  0] pushint8 1 .............................. <1>
   [  3] pusharglist 1 ........................... <1>
-  [  5] extcall 5 ............................... <sprite(1)>
-  [  7] getobjprop 18 ........................... <the motionQuality of sprite(1)>
+  [  5] extcall 1 ............................... <sprite(1)>
+  [  7] getobjprop 15 ........................... <the motionQuality of sprite(1)>
   [  9] setlocal 0 .............................. set x to the motionQuality of sprite(1)
   [ 11] pushint8 1 .............................. <1>
   [ 14] pusharglist 1 ........................... <1>
-  [ 16] extcall 5 ............................... <sprite(1)>
+  [ 16] extcall 1 ............................... <sprite(1)>
   [ 18] getlocal 0 .............................. <x>
-  [ 20] setobjprop 18 ........................... set the motionQuality of sprite(1) to x
+  [ 20] setobjprop 15 ........................... set the motionQuality of sprite(1) to x
   [ 22] ret
 end

@@ -1,5 +1,0 @@
-on test54
-  [  0] pusharglistnoret 0 ...................... <>
-  [  2] extcall 113 ............................. stopEvent()
-  [  4] ret
-end

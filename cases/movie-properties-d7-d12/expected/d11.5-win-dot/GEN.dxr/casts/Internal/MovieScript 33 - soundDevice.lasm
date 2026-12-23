@@ -1,7 +1,7 @@
 on test33
-  [  0] getmovieprop 64 ......................... <the soundDevice>
+  [  0] getmovieprop 47 ......................... <the soundDevice>
   [  2] setlocal 0 .............................. x = the soundDevice
   [  4] getlocal 0 .............................. <x>
-  [  6] setmovieprop 64 ......................... the soundDevice = x
+  [  6] setmovieprop 47 ......................... the soundDevice = x
   [  8] ret
 end

@@ -1,3 +1,3 @@
-on stepFrame
+on getBehaviorDescription
   nothing
 end

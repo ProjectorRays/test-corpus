@@ -1,6 +1,6 @@
 on test43
   [  0] pushcons 0 .............................. <"abc">
-  [  2] getobjprop 93 ........................... <the length of "abc">
+  [  2] getobjprop 87 ........................... <the length of "abc">
   [  5] setlocal 0 .............................. set x to the length of "abc"
   [  7] ret
 end

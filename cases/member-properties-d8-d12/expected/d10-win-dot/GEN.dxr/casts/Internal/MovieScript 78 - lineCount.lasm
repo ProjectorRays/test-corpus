@@ -5,6 +5,6 @@ on test78
   [  6] pusharglist 1 ........................... <1>
   [  8] extcall 1 ............................... <member(1)>
   [ 10] getlocal 0 .............................. <x>
-  [ 12] setobjprop 163 .......................... member(1).lineCount = x
+  [ 12] setobjprop 151 .......................... member(1).lineCount = x
   [ 14] ret
 end

@@ -1,6 +1,6 @@
 on test74
   [  0] getlocal 0 .............................. <x>
-  [  2] getobjprop 162 .......................... <x.symbolp>
+  [  2] getobjprop 153 .......................... <x.symbolp>
   [  4] setlocal 0 .............................. x = x.symbolp
   [  6] ret
 end

@@ -5,6 +5,6 @@ on test49
   [  6] pusharglist 2 ........................... <[1, 2]>
   [  8] pushlist ................................ <[1, 2]>
   [  9] pusharglistnoret 2 ...................... <_movie, [1, 2]>
-  [ 11] objcall 108 ............................. _movie.mergeDisplayTemplate([1, 2])
+  [ 11] objcall 106 ............................. _movie.mergeDisplayTemplate([1, 2])
   [ 13] ret
 end

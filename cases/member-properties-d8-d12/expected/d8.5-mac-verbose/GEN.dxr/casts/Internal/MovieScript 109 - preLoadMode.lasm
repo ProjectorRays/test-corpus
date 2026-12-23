@@ -1,13 +1,13 @@
 on test109
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
-  [  4] extcall 222 ............................. <castLib 1>
-  [  6] getobjprop 223 .......................... <the preloadMode of castLib 1>
+  [  4] extcall 208 ............................. <castLib 1>
+  [  6] getobjprop 209 .......................... <the preloadMode of castLib 1>
   [  8] setlocal 0 .............................. set x to the preloadMode of castLib 1
   [ 10] pushint8 1 .............................. <1>
   [ 12] pusharglist 1 ........................... <1>
-  [ 14] extcall 222 ............................. <castLib 1>
+  [ 14] extcall 208 ............................. <castLib 1>
   [ 16] getlocal 0 .............................. <x>
-  [ 18] setobjprop 223 .......................... set the preloadMode of castLib 1 to x
+  [ 18] setobjprop 209 .......................... set the preloadMode of castLib 1 to x
   [ 20] ret
 end

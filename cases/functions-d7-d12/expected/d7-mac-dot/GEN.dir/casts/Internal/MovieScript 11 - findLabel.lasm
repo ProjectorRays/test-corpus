@@ -4,7 +4,7 @@ on test11
   [  5] extcall 17 .............................. <sprite(1)>
   [  7] pushcons 0 .............................. <"abc">
   [  9] pusharglist 2 ........................... <sprite(1), "abc">
-  [ 11] extcall 26 .............................. <findLabel(sprite(1), "abc")>
+  [ 11] extcall 20 .............................. <findLabel(sprite(1), "abc")>
   [ 13] setlocal 0 .............................. x = findLabel(sprite(1), "abc")
   [ 15] ret
 end

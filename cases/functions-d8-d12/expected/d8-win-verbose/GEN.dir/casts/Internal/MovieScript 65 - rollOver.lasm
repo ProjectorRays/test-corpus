@@ -1,6 +1,6 @@
 on test65
   [  0] pusharglist 0 ........................... <>
-  [  2] thebuiltin 144 .......................... <the rollover>
+  [  2] thebuiltin 135 .......................... <the rollover>
   [  5] setlocal 0 .............................. set x to the rollover
   [  7] ret
 end

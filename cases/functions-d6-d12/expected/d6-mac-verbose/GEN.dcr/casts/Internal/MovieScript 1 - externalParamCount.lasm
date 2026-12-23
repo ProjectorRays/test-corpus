@@ -1,0 +1,6 @@
+on test1
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 1 ............................... <externalParamCount()>
+  [  4] setlocal 0 .............................. set x to externalParamCount()
+  [  6] ret
+end

@@ -5,6 +5,6 @@ on test55
   [  8] pusharglist 1 ........................... <1>
   [ 10] extcall 1 ............................... <member(1)>
   [ 12] getlocal 0 .............................. <x>
-  [ 14] setobjprop 113 .......................... member(1).fillOffset = x
+  [ 14] setobjprop 101 .......................... member(1).fillOffset = x
   [ 17] ret
 end

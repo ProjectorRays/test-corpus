@@ -8,13 +8,5 @@ on test41
   [ 12] getlocal 0 .............................. <x>
   [ 14] pushint8 38 ............................. <38>
   [ 16] set 6 ................................... set the scriptInstanceList of sprite 1 to x
-  [ 18] pushint8 1 .............................. <1>
-  [ 20] pushint8 38 ............................. <38>
-  [ 22] get 6 ................................... <the scriptInstanceList of sprite 1>
-  [ 24] setlocal 0 .............................. set x to the scriptInstanceList of sprite 1
-  [ 26] pushint8 1 .............................. <1>
-  [ 28] getlocal 0 .............................. <x>
-  [ 30] pushint8 38 ............................. <38>
-  [ 32] set 6 ................................... set the scriptInstanceList of sprite 1 to x
-  [ 34] ret
+  [ 18] ret
 end

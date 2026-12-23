@@ -1,7 +1,7 @@
 on test5
-  [  0] getmovieprop 10 ......................... <the allowSaveLocal>
+  [  0] getmovieprop 6 .......................... <the allowSaveLocal>
   [  2] setlocal 0 .............................. x = the allowSaveLocal
   [  4] getlocal 0 .............................. <x>
-  [  6] setmovieprop 10 ......................... the allowSaveLocal = x
+  [  6] setmovieprop 6 .......................... the allowSaveLocal = x
   [  8] ret
 end

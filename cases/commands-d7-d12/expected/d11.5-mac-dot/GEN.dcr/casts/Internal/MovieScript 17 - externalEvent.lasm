@@ -1,6 +1,0 @@
-on test17
-  [  0] pushcons 0 .............................. <"abc">
-  [  2] pusharglistnoret 1 ...................... <"abc">
-  [  4] extcall 40 .............................. externalEvent("abc")
-  [  6] ret
-end

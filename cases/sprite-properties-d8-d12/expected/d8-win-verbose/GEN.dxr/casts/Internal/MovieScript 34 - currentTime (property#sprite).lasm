@@ -1,0 +1,13 @@
+on test34
+  [  0] pushint8 1 .............................. <1>
+  [  3] pusharglist 1 ........................... <1>
+  [  5] extcall 29 .............................. <sound(1)>
+  [  7] getobjprop 63 ........................... <the currentTime of sound(1)>
+  [ 10] setlocal 0 .............................. set x to the currentTime of sound(1)
+  [ 12] pushint8 1 .............................. <1>
+  [ 15] pusharglist 1 ........................... <1>
+  [ 17] extcall 29 .............................. <sound(1)>
+  [ 19] getlocal 0 .............................. <x>
+  [ 21] setobjprop 63 ........................... set the currentTime of sound(1) to x
+  [ 24] ret
+end

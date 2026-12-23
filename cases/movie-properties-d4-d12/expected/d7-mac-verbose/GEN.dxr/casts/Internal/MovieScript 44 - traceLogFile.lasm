@@ -1,7 +1,7 @@
 on test44
-  [  0] getmovieprop 62 ......................... <the traceLogFile>
+  [  0] getmovieprop 61 ......................... <the traceLogFile>
   [  3] setlocal 0 .............................. set x to the traceLogFile
   [  5] getlocal 0 .............................. <x>
-  [  7] setmovieprop 62 ......................... set the traceLogFile to x
+  [  7] setmovieprop 61 ......................... set the traceLogFile to x
   [ 10] ret
 end

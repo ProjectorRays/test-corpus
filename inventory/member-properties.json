@@ -109,13 +109,31 @@
       "name": "alignment",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "note": "The set of member(N).P starts at d8 in verbose (d7 win verbose rejects a dotted set target); at d7 the d7-only form l*-set-d7 sets it with 'the P of member(N)' in verbose and with member(N).P in dot, which d7 dot accepts (compile probes). The two d7 spellings are different programs (old set instruction against setobjprop).",
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the alignment of member 1",
+          "dot": "x = the alignment of member 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the alignment of member 1 to x",
+          "dot": "the alignment of member 1 = x",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to member(1).alignment",
           "dot": "x = member(1).alignment",
           "versions": {
@@ -125,7 +143,7 @@
           "canonical_verbose": "set x to (member 1).alignment"
         },
         {
-          "id": "l1-set-d7",
+          "id": "l2-set-d7",
           "verbose": "set x to 1\nset the alignment of member(1) to x",
           "dot": "x = 1\nmember(1).alignment = x",
           "versions": {
@@ -135,29 +153,11 @@
           "canonical_verbose": "set x to 1\nset the alignment of member 1 to x"
         },
         {
-          "id": "l1-set",
+          "id": "l2-set",
           "verbose": "set x to 1\nset member(1).alignment to x",
           "dot": "x = 1\nmember(1).alignment = x",
           "versions": {
             "min": "d8",
-            "max": "d12"
-          }
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the alignment of member 1",
-          "dot": "x = the alignment of member 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          }
-        },
-        {
-          "id": "l2-set",
-          "verbose": "set the alignment of member 1 to x",
-          "dot": "the alignment of member 1 = x",
-          "versions": {
-            "min": "d7",
             "max": "d12"
           }
         }
@@ -919,12 +919,32 @@
       "name": "bitRate",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the bitRate of member 1",
+          "dot": "x = the bitRate of member 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "x = member(1).bitRate"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the bitRate of member 1 to x",
+          "dot": "the bitRate of member 1 = x",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "member(1).bitRate = x"
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to member(1).bitRate",
           "dot": "x = member(1).bitRate",
           "versions": {
@@ -934,7 +954,7 @@
           "canonical_verbose": "set x to the bitRate of member 1"
         },
         {
-          "id": "l1-set-d7",
+          "id": "l2-set-d7",
           "verbose": "set x to 1\nset the bitRate of member(1) to x",
           "dot": "x = 1\nmember(1).bitRate = x",
           "versions": {
@@ -944,7 +964,7 @@
           "canonical_verbose": "set x to 1\nset the bitRate of member 1 to x"
         },
         {
-          "id": "l1-set",
+          "id": "l2-set",
           "verbose": "set x to 1\nset member(1).bitRate to x",
           "dot": "x = 1\nmember(1).bitRate = x",
           "versions": {
@@ -952,26 +972,6 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to 1\nset the bitRate of member 1 to x"
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the bitRate of member 1",
-          "dot": "x = the bitRate of member 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "x = member(1).bitRate"
-        },
-        {
-          "id": "l2-set",
-          "verbose": "set the bitRate of member 1 to x",
-          "dot": "the bitRate of member 1 = x",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "member(1).bitRate = x"
         }
       ]
     },
@@ -979,12 +979,22 @@
       "name": "bitsPerSample",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the bitsPerSample of member 1",
+          "dot": "x = the bitsPerSample of member 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "x = member(1).bitsPerSample"
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to member(1).bitsPerSample",
           "dot": "x = member(1).bitsPerSample",
           "versions": {
@@ -992,16 +1002,6 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to the bitsPerSample of member 1"
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the bitsPerSample of member 1",
-          "dot": "x = the bitsPerSample of member 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "x = member(1).bitsPerSample"
         }
       ]
     },
@@ -1542,6 +1542,7 @@
         "min": "d5",
         "max": "d12"
       },
+      "note": "D5 and D6 print the sprite's castLibNum as its own entry, with no kind; the entry keeps the sprite lines and the settable it had from D5",
       "forms": [
         {
           "id": "l1-get",
@@ -1596,7 +1597,7 @@
           "verbose": "set x to the castLibNum of member 1",
           "dot": "x = the castLibNum of member 1",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_dot": "x = member(1).castLibNum"
@@ -1606,7 +1607,7 @@
           "verbose": "set the castLibNum of member 1 to x",
           "dot": "the castLibNum of member 1 = x",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_dot": "member(1).castLibNum = x"
@@ -2564,13 +2565,33 @@
       "name": "copyrightInfo",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "note": "D7 and D8 print the property without the (copyrightInfo of member N), which does not compile (Variable used before assigned a value, compile probes, d7 to d12 win verbose and dot); the form reads it with the, which compiles",
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the copyrightInfo of member 1",
+          "dot": "x = the copyrightInfo of member 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "x = member(1).copyrightInfo"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the copyrightInfo of member 1 to x",
+          "dot": "the copyrightInfo of member 1 = x",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "member(1).copyrightInfo = x"
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to member(1).copyrightInfo",
           "dot": "x = member(1).copyrightInfo",
           "versions": {
@@ -2580,7 +2601,7 @@
           "canonical_verbose": "set x to the copyrightInfo of member 1"
         },
         {
-          "id": "l1-set-d7",
+          "id": "l2-set-d7",
           "verbose": "set x to 1\nset the copyrightInfo of member(1) to x",
           "dot": "x = 1\nmember(1).copyrightInfo = x",
           "versions": {
@@ -2590,7 +2611,7 @@
           "canonical_verbose": "set x to 1\nset the copyrightInfo of member 1 to x"
         },
         {
-          "id": "l1-set",
+          "id": "l2-set",
           "verbose": "set x to 1\nset member(1).copyrightInfo to x",
           "dot": "x = 1\nmember(1).copyrightInfo = x",
           "versions": {
@@ -2598,26 +2619,6 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to 1\nset the copyrightInfo of member 1 to x"
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the copyrightInfo of member 1",
-          "dot": "x = the copyrightInfo of member 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "x = member(1).copyrightInfo"
-        },
-        {
-          "id": "l2-set",
-          "verbose": "set the copyrightInfo of member 1 to x",
-          "dot": "the copyrightInfo of member 1 = x",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "member(1).copyrightInfo = x"
         }
       ]
     },
@@ -2755,12 +2756,32 @@
       "name": "cuePointNames",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the cuePointNames of member 1",
+          "dot": "x = the cuePointNames of member 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "x = member(1).cuePointNames"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the cuePointNames of member 1 to x",
+          "dot": "the cuePointNames of member 1 = x",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "member(1).cuePointNames = x"
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to member(1).cuePointNames",
           "dot": "x = member(1).cuePointNames",
           "versions": {
@@ -2770,7 +2791,7 @@
           "canonical_verbose": "set x to the cuePointNames of member 1"
         },
         {
-          "id": "l1-set-d7",
+          "id": "l2-set-d7",
           "verbose": "set x to 1\nset the cuePointNames of member(1) to x",
           "dot": "x = 1\nmember(1).cuePointNames = x",
           "versions": {
@@ -2780,7 +2801,7 @@
           "canonical_verbose": "set x to 1\nset the cuePointNames of member 1 to x"
         },
         {
-          "id": "l1-set",
+          "id": "l2-set",
           "verbose": "set x to 1\nset member(1).cuePointNames to x",
           "dot": "x = 1\nmember(1).cuePointNames = x",
           "versions": {
@@ -2788,26 +2809,6 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to 1\nset the cuePointNames of member 1 to x"
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the cuePointNames of member 1",
-          "dot": "x = the cuePointNames of member 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "x = member(1).cuePointNames"
-        },
-        {
-          "id": "l2-set",
-          "verbose": "set the cuePointNames of member 1 to x",
-          "dot": "the cuePointNames of member 1 = x",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "member(1).cuePointNames = x"
         }
       ]
     },
@@ -2815,12 +2816,32 @@
       "name": "cuePointTimes",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the cuePointTimes of member 1",
+          "dot": "x = the cuePointTimes of member 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "x = member(1).cuePointTimes"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the cuePointTimes of member 1 to x",
+          "dot": "the cuePointTimes of member 1 = x",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "member(1).cuePointTimes = x"
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to member(1).cuePointTimes",
           "dot": "x = member(1).cuePointTimes",
           "versions": {
@@ -2830,7 +2851,7 @@
           "canonical_verbose": "set x to the cuePointTimes of member 1"
         },
         {
-          "id": "l1-set-d7",
+          "id": "l2-set-d7",
           "verbose": "set x to 1\nset the cuePointTimes of member(1) to x",
           "dot": "x = 1\nmember(1).cuePointTimes = x",
           "versions": {
@@ -2840,7 +2861,7 @@
           "canonical_verbose": "set x to 1\nset the cuePointTimes of member 1 to x"
         },
         {
-          "id": "l1-set",
+          "id": "l2-set",
           "verbose": "set x to 1\nset member(1).cuePointTimes to x",
           "dot": "x = 1\nmember(1).cuePointTimes = x",
           "versions": {
@@ -2848,26 +2869,6 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to 1\nset the cuePointTimes of member 1 to x"
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the cuePointTimes of member 1",
-          "dot": "x = the cuePointTimes of member 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "x = member(1).cuePointTimes"
-        },
-        {
-          "id": "l2-set",
-          "verbose": "set the cuePointTimes of member 1 to x",
-          "dot": "the cuePointTimes of member 1 = x",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "member(1).cuePointTimes = x"
         }
       ]
     },
@@ -7327,12 +7328,22 @@
       "name": "mediaReady",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the mediaReady of member 1",
+          "dot": "x = the mediaReady of member 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "x = member(1).mediaReady"
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to member(1).mediaReady",
           "dot": "x = member(1).mediaReady",
           "versions": {
@@ -7340,16 +7351,6 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to the mediaReady of member 1"
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the mediaReady of member 1",
-          "dot": "x = the mediaReady of member 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "x = member(1).mediaReady"
         },
         {
           "id": "l3-get",
@@ -7558,12 +7559,30 @@
       "name": "mostRecentCuePoint",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the mostRecentCuePoint",
+          "dot": "x = the mostRecentCuePoint",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the mostRecentCuePoint to x",
+          "dot": "the mostRecentCuePoint = x",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to sprite(1).mostRecentCuePoint",
           "dot": "x = sprite(1).mostRecentCuePoint",
           "versions": {
@@ -7573,7 +7592,7 @@
           "canonical_verbose": "set x to the mostRecentCuePoint of sprite(1)"
         },
         {
-          "id": "l1-set",
+          "id": "l2-set",
           "verbose": "set the mostRecentCuePoint of sprite(1) to x",
           "dot": "sprite(1).mostRecentCuePoint = x",
           "versions": {
@@ -7582,7 +7601,7 @@
           }
         },
         {
-          "id": "l2-get",
+          "id": "l3-get",
           "verbose": "set x to the mostRecentCuePoint of sprite 1",
           "dot": "x = the mostRecentCuePoint of sprite 1",
           "versions": {
@@ -7593,7 +7612,7 @@
           "canonical_dot": "x = sprite(1).mostRecentCuePoint"
         },
         {
-          "id": "l2-set",
+          "id": "l3-set",
           "verbose": "set the mostRecentCuePoint of sprite 1 to x",
           "dot": "the mostRecentCuePoint of sprite 1 = x",
           "versions": {
@@ -7604,7 +7623,7 @@
           "canonical_dot": "sprite(1).mostRecentCuePoint = x"
         },
         {
-          "id": "l3-get",
+          "id": "l4-get",
           "verbose": "set x to the mostRecentCuePoint of sound 5",
           "dot": "x = the mostRecentCuePoint of sound 5",
           "versions": {
@@ -7615,7 +7634,7 @@
           "canonical_dot": "x = sound(5).mostRecentCuePoint"
         },
         {
-          "id": "l3-set",
+          "id": "l4-set",
           "verbose": "set the mostRecentCuePoint of sound 5 to x",
           "dot": "the mostRecentCuePoint of sound 5 = x",
           "versions": {
@@ -7626,7 +7645,7 @@
           "canonical_dot": "sound(5).mostRecentCuePoint = x"
         },
         {
-          "id": "l4-get",
+          "id": "l5-get",
           "verbose": "set x to sound(1).mostRecentCuePoint",
           "dot": "x = sound(1).mostRecentCuePoint",
           "versions": {
@@ -7636,7 +7655,7 @@
           "canonical_verbose": "set x to the mostRecentCuePoint of sound(1)"
         },
         {
-          "id": "l4-set",
+          "id": "l5-set",
           "verbose": "set the mostRecentCuePoint of sound(1) to x",
           "dot": "sound(1).mostRecentCuePoint = x",
           "versions": {
@@ -7645,7 +7664,7 @@
           }
         },
         {
-          "id": "l5-get",
+          "id": "l6-get",
           "verbose": "set x to the mostRecentCuePoint of sound 1",
           "dot": "x = the mostRecentCuePoint of sound 1",
           "versions": {
@@ -7656,7 +7675,7 @@
           "canonical_dot": "x = sound(1).mostRecentCuePoint"
         },
         {
-          "id": "l5-set",
+          "id": "l6-set",
           "verbose": "set the mostRecentCuePoint of sound 1 to x",
           "dot": "the mostRecentCuePoint of sound 1 = x",
           "versions": {
@@ -7873,12 +7892,30 @@
       "name": "numChannels",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the numChannels of member 1",
+          "dot": "x = the numChannels of member 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set x to the NumChannels of member 1",
+            "d8.5": "set x to the numChannels of member 1"
+          },
+          "canonical_dot": {
+            "d7": "x = member(1).numChannels",
+            "d8": "x = member(1).NumChannels",
+            "d8.5": "x = member(1).numChannels"
+          }
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to member(1).numChannels",
           "dot": "x = member(1).numChannels",
           "versions": {
@@ -7891,24 +7928,6 @@
             "d8.5": "set x to the numChannels of member 1"
           },
           "canonical_dot": {
-            "d8": "x = member(1).NumChannels",
-            "d8.5": "x = member(1).numChannels"
-          }
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the numChannels of member 1",
-          "dot": "x = the numChannels of member 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_verbose": {
-            "d8": "set x to the NumChannels of member 1",
-            "d8.5": "set x to the numChannels of member 1"
-          },
-          "canonical_dot": {
-            "d7": "x = member(1).numChannels",
             "d8": "x = member(1).NumChannels",
             "d8.5": "x = member(1).numChannels"
           }
@@ -8974,6 +8993,26 @@
         },
         {
           "id": "l3-get",
+          "verbose": "set x to the pausedAtStart of member 1",
+          "dot": "x = the pausedAtStart of member 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "x = member(1).pausedAtStart"
+        },
+        {
+          "id": "l3-set",
+          "verbose": "set the pausedAtStart of member 1 to x",
+          "dot": "the pausedAtStart of member 1 = x",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "member(1).pausedAtStart = x"
+        },
+        {
+          "id": "l4-get",
           "verbose": "set x to member(1).pausedAtStart",
           "dot": "x = member(1).pausedAtStart",
           "versions": {
@@ -8983,7 +9022,7 @@
           "canonical_verbose": "set x to the pausedAtStart of member 1"
         },
         {
-          "id": "l3-set-d7",
+          "id": "l4-set-d7",
           "verbose": "set x to 1\nset the pausedAtStart of member(1) to x",
           "dot": "x = 1\nmember(1).pausedAtStart = x",
           "versions": {
@@ -8993,7 +9032,7 @@
           "canonical_verbose": "set x to 1\nset the pausedAtStart of member 1 to x"
         },
         {
-          "id": "l3-set",
+          "id": "l4-set",
           "verbose": "set x to 1\nset member(1).pausedAtStart to x",
           "dot": "x = 1\nmember(1).pausedAtStart = x",
           "versions": {
@@ -9001,26 +9040,6 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to 1\nset the pausedAtStart of member 1 to x"
-        },
-        {
-          "id": "l4-get",
-          "verbose": "set x to the pausedAtStart of member 1",
-          "dot": "x = the pausedAtStart of member 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "x = member(1).pausedAtStart"
-        },
-        {
-          "id": "l4-set",
-          "verbose": "set the pausedAtStart of member 1 to x",
-          "dot": "the pausedAtStart of member 1 = x",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "member(1).pausedAtStart = x"
         },
         {
           "id": "l5-get",
@@ -9118,12 +9137,22 @@
       "name": "percentPlayed",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the percentPlayed of member 1",
+          "dot": "x = the percentPlayed of member 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "x = member(1).percentPlayed"
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to member(1).percentPlayed",
           "dot": "x = member(1).percentPlayed",
           "versions": {
@@ -9131,16 +9160,6 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to the percentPlayed of member 1"
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the percentPlayed of member 1",
-          "dot": "x = the percentPlayed of member 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "x = member(1).percentPlayed"
         }
       ]
     },
@@ -9197,12 +9216,22 @@
       "name": "percentStreamed (property#member)",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the percentStreamed of member 1",
+          "dot": "x = the percentStreamed of member 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "x = member(1).percentStreamed"
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to member(1).percentStreamed",
           "dot": "x = member(1).percentStreamed",
           "versions": {
@@ -9210,16 +9239,6 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to the percentStreamed of member 1"
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the percentStreamed of member 1",
-          "dot": "x = the percentStreamed of member 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "x = member(1).percentStreamed"
         },
         {
           "id": "l3-get",
@@ -9716,9 +9735,10 @@
       "name": "preLoadTime",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
+      "note": "the D6 line leaves out the before preLoadTime; the compiler rejects preLoadTime of member 1, so the line with the, which D7 prints, starts at D6",
       "forms": [
         {
           "id": "l1-get",
@@ -9767,7 +9787,7 @@
           "verbose": "set x to the preLoadTime of member 1",
           "dot": "x = the preLoadTime of member 1",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_verbose": {
@@ -9783,7 +9803,7 @@
           "verbose": "set the preLoadTime of member 1 to x",
           "dot": "the preLoadTime of member 1 = x",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_verbose": {
@@ -10855,7 +10875,7 @@
       "name": "scriptType",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -10864,7 +10884,7 @@
           "verbose": "set x to the scriptType of member 5",
           "dot": "x = the scriptType of member 5",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_dot": "x = member(5).scriptType"
@@ -10874,7 +10894,7 @@
           "verbose": "set the scriptType of member 5 to x",
           "dot": "the scriptType of member 5 = x",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_dot": "member(5).scriptType = x"
@@ -11420,12 +11440,48 @@
       "name": "soundChannel (property#member)",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the soundChannel of member 1",
+          "dot": "x = the soundChannel of member 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set x to the SoundChannel of member 1",
+            "d8.5": "set x to the soundChannel of member 1"
+          },
+          "canonical_dot": {
+            "d7": "x = member(1).soundChannel",
+            "d8": "x = member(1).SoundChannel",
+            "d8.5": "x = member(1).soundChannel"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the soundChannel of member 1 to x",
+          "dot": "the soundChannel of member 1 = x",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8": "set the SoundChannel of member 1 to x",
+            "d8.5": "set the soundChannel of member 1 to x"
+          },
+          "canonical_dot": {
+            "d7": "member(1).soundChannel = x",
+            "d8": "member(1).SoundChannel = x",
+            "d8.5": "member(1).soundChannel = x"
+          }
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to member(1).soundChannel",
           "dot": "x = member(1).soundChannel",
           "versions": {
@@ -11443,7 +11499,7 @@
           }
         },
         {
-          "id": "l1-set-d7",
+          "id": "l2-set-d7",
           "verbose": "set x to 1\nset the soundChannel of member(1) to x",
           "dot": "x = 1\nmember(1).soundChannel = x",
           "versions": {
@@ -11453,7 +11509,7 @@
           "canonical_verbose": "set x to 1\nset the soundChannel of member 1 to x"
         },
         {
-          "id": "l1-set",
+          "id": "l2-set",
           "verbose": "set x to 1\nset member(1).soundChannel to x",
           "dot": "x = 1\nmember(1).soundChannel = x",
           "versions": {
@@ -11467,42 +11523,6 @@
           "canonical_dot": {
             "d8": "x = 1\nmember(1).SoundChannel = x",
             "d8.5": "x = 1\nmember(1).soundChannel = x"
-          }
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the soundChannel of member 1",
-          "dot": "x = the soundChannel of member 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_verbose": {
-            "d8": "set x to the SoundChannel of member 1",
-            "d8.5": "set x to the soundChannel of member 1"
-          },
-          "canonical_dot": {
-            "d7": "x = member(1).soundChannel",
-            "d8": "x = member(1).SoundChannel",
-            "d8.5": "x = member(1).soundChannel"
-          }
-        },
-        {
-          "id": "l2-set",
-          "verbose": "set the soundChannel of member 1 to x",
-          "dot": "the soundChannel of member 1 = x",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_verbose": {
-            "d8": "set the SoundChannel of member 1 to x",
-            "d8.5": "set the soundChannel of member 1 to x"
-          },
-          "canonical_dot": {
-            "d7": "member(1).soundChannel = x",
-            "d8": "member(1).SoundChannel = x",
-            "d8.5": "member(1).soundChannel = x"
           }
         }
       ]
@@ -11571,13 +11591,23 @@
       "name": "state (property#member)",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "note": "D7 and D8 print the property without the (state of member N), which does not compile (Variable used before assigned a value, compile probes, d7 to d12 win verbose and dot); the form reads it with the, which compiles",
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the state of member 1",
+          "dot": "x = the state of member 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "x = member(1).state"
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to member(1).state",
           "dot": "x = member(1).state",
           "versions": {
@@ -11585,16 +11615,6 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to the state of member 1"
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the state of member 1",
-          "dot": "x = the state of member 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "x = member(1).state"
         }
       ]
     },
@@ -11813,12 +11833,32 @@
       "name": "streamName",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the streamName of member 1",
+          "dot": "x = the streamName of member 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "x = member(1).streamName"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the streamName of member 1 to x",
+          "dot": "the streamName of member 1 = x",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "member(1).streamName = x"
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to member(1).streamName",
           "dot": "x = member(1).streamName",
           "versions": {
@@ -11828,7 +11868,7 @@
           "canonical_verbose": "set x to the streamName of member 1"
         },
         {
-          "id": "l1-set-d7",
+          "id": "l2-set-d7",
           "verbose": "set x to 1\nset the streamName of member(1) to x",
           "dot": "x = 1\nmember(1).streamName = x",
           "versions": {
@@ -11838,7 +11878,7 @@
           "canonical_verbose": "set x to 1\nset the streamName of member 1 to x"
         },
         {
-          "id": "l1-set",
+          "id": "l2-set",
           "verbose": "set x to 1\nset member(1).streamName to x",
           "dot": "x = 1\nmember(1).streamName = x",
           "versions": {
@@ -11846,26 +11886,6 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to 1\nset the streamName of member 1 to x"
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the streamName of member 1",
-          "dot": "x = the streamName of member 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "x = member(1).streamName"
-        },
-        {
-          "id": "l2-set",
-          "verbose": "set the streamName of member 1 to x",
-          "dot": "the streamName of member 1 = x",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "member(1).streamName = x"
         }
       ]
     },
@@ -12834,12 +12854,34 @@
       "name": "URL",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the URL of member 1",
+          "dot": "x = the URL of member 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_verbose": "set x to the url of member 1",
+          "canonical_dot": "x = member(1).url"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the URL of member 1 to x",
+          "dot": "the URL of member 1 = x",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_verbose": "set the url of member 1 to x",
+          "canonical_dot": "member(1).url = x"
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to member(1).URL",
           "dot": "x = member(1).URL",
           "versions": {
@@ -12850,7 +12892,7 @@
           "canonical_dot": "x = member(1).url"
         },
         {
-          "id": "l1-set-d7",
+          "id": "l2-set-d7",
           "verbose": "set x to 1\nset the URL of member(1) to x",
           "dot": "x = 1\nmember(1).URL = x",
           "versions": {
@@ -12861,7 +12903,7 @@
           "canonical_dot": "x = 1\nmember(1).url = x"
         },
         {
-          "id": "l1-set",
+          "id": "l2-set",
           "verbose": "set x to 1\nset member(1).URL to x",
           "dot": "x = 1\nmember(1).URL = x",
           "versions": {
@@ -12870,28 +12912,6 @@
           },
           "canonical_verbose": "set x to 1\nset the url of member 1 to x",
           "canonical_dot": "x = 1\nmember(1).url = x"
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the URL of member 1",
-          "dot": "x = the URL of member 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_verbose": "set x to the url of member 1",
-          "canonical_dot": "x = member(1).url"
-        },
-        {
-          "id": "l2-set",
-          "verbose": "set the URL of member 1 to x",
-          "dot": "the URL of member 1 = x",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_verbose": "set the url of member 1 to x",
-          "canonical_dot": "member(1).url = x"
         }
       ]
     },
@@ -13638,12 +13658,32 @@
       "name": "volume",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the volume of member 1",
+          "dot": "x = the volume of member 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "x = member(1).volume"
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the volume of member 1 to x",
+          "dot": "the volume of member 1 = x",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_dot": "member(1).volume = x"
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to member(1).volume",
           "dot": "x = member(1).volume",
           "versions": {
@@ -13653,7 +13693,7 @@
           "canonical_verbose": "set x to the volume of member 1"
         },
         {
-          "id": "l1-set-d7",
+          "id": "l2-set-d7",
           "verbose": "set x to 1\nset the volume of member(1) to x",
           "dot": "x = 1\nmember(1).volume = x",
           "versions": {
@@ -13663,7 +13703,7 @@
           "canonical_verbose": "set x to 1\nset the volume of member 1 to x"
         },
         {
-          "id": "l1-set",
+          "id": "l2-set",
           "verbose": "set x to 1\nset member(1).volume to x",
           "dot": "x = 1\nmember(1).volume = x",
           "versions": {
@@ -13671,26 +13711,6 @@
             "max": "d12"
           },
           "canonical_verbose": "set x to 1\nset the volume of member 1 to x"
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the volume of member 1",
-          "dot": "x = the volume of member 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "x = member(1).volume"
-        },
-        {
-          "id": "l2-set",
-          "verbose": "set the volume of member 1 to x",
-          "dot": "the volume of member 1 = x",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_dot": "member(1).volume = x"
         }
       ]
     },

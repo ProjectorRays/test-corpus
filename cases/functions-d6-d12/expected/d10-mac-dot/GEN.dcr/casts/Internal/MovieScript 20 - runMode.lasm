@@ -1,0 +1,5 @@
+on test20
+  [  0] getmovieprop 42 ......................... <the runMode>
+  [  2] setlocal 0 .............................. x = the runMode
+  [  4] ret
+end

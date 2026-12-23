@@ -1,5 +1,5 @@
 on test106
   [  0] pusharglistnoret 0 ...................... <>
-  [  2] extcall 218 ............................. showLocals()
+  [  2] extcall 212 ............................. showLocals()
   [  4] ret
 end

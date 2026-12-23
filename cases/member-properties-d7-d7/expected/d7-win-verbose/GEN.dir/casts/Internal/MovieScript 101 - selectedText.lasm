@@ -5,6 +5,6 @@ on test101
   [  8] pusharglist 1 ........................... <1>
   [ 10] extcall 1 ............................... <member 1>
   [ 12] getlocal 0 .............................. <x>
-  [ 14] setobjprop 188 .......................... set the selectedText of member 1 to x
+  [ 14] setobjprop 174 .......................... set the selectedText of member 1 to x
   [ 17] ret
 end

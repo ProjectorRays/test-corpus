@@ -2,12 +2,12 @@ on test143
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <member 1>
-  [  6] getobjprop 292 .......................... <the streamSize of member 1>
+  [  6] getobjprop 288 .......................... <the streamSize of member 1>
   [  9] setlocal 0 .............................. set x to the streamSize of member 1
   [ 11] pushint8 1 .............................. <1>
   [ 13] pusharglist 1 ........................... <1>
   [ 15] extcall 1 ............................... <member 1>
-  [ 17] getobjprop 292 .......................... <the streamSize of member 1>
+  [ 17] getobjprop 288 .......................... <the streamSize of member 1>
   [ 20] setlocal 0 .............................. set x to the streamSize of member 1
   [ 22] ret
 end

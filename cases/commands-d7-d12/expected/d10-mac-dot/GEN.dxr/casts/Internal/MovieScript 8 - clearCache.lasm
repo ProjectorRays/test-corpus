@@ -1,5 +1,0 @@
-on test8
-  [  0] pusharglistnoret 0 ...................... <>
-  [  2] extcall 20 .............................. clearCache()
-  [  4] ret
-end

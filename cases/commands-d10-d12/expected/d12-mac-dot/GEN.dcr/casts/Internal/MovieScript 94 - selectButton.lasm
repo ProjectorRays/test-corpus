@@ -4,6 +4,6 @@ on test94
   [  4] extcall 1 ............................... <sprite(1)>
   [  6] pushint8 5 .............................. <5>
   [  8] pusharglistnoret 2 ...................... <sprite(1), 5>
-  [ 10] objcall 195 ............................. sprite(1).selectButton(5)
+  [ 10] objcall 193 ............................. sprite(1).selectButton(5)
   [ 12] ret
 end

@@ -7,13 +7,13 @@ on test14
   [ 13] set 6 ................................... set the scriptNum of sprite 1 to x
   [ 15] pushint8 1 .............................. <1>
   [ 18] pusharglist 1 ........................... <1>
-  [ 20] extcall 5 ............................... <sprite(1)>
-  [ 22] getobjprop 30 ........................... <sprite(1).scriptNum>
+  [ 20] extcall 1 ............................... <sprite(1)>
+  [ 22] getobjprop 27 ........................... <sprite(1).scriptNum>
   [ 24] setlocal 0 .............................. x = sprite(1).scriptNum
   [ 26] pushint8 1 .............................. <1>
   [ 29] pusharglist 1 ........................... <1>
-  [ 31] extcall 5 ............................... <sprite(1)>
+  [ 31] extcall 1 ............................... <sprite(1)>
   [ 33] getlocal 0 .............................. <x>
-  [ 35] setobjprop 30 ........................... sprite(1).scriptNum = x
+  [ 35] setobjprop 27 ........................... sprite(1).scriptNum = x
   [ 37] ret
 end

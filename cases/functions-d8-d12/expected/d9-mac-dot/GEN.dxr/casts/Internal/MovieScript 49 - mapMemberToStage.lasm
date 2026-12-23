@@ -4,7 +4,7 @@ on test49
   [  4] extcall 34 .............................. <sprite(1)>
   [  6] pushint8 1 .............................. <1>
   [  8] pusharglist 2 ........................... <sprite(1), 1>
-  [ 10] objcall 105 ............................. <sprite(1).mapMemberToStage(1)>
+  [ 10] objcall 99 .............................. <sprite(1).mapMemberToStage(1)>
   [ 12] setlocal 0 .............................. x = sprite(1).mapMemberToStage(1)
   [ 14] ret
 end

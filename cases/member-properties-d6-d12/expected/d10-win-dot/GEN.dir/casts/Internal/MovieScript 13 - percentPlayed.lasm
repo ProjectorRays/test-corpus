@@ -1,0 +1,8 @@
+on test13
+  [  0] pushint8 1 .............................. <1>
+  [  2] pusharglist 1 ........................... <1>
+  [  4] extcall 1 ............................... <member(1)>
+  [  6] getobjprop 26 ........................... <member(1).percentPlayed>
+  [  8] setlocal 0 .............................. x = member(1).percentPlayed
+  [ 10] ret
+end

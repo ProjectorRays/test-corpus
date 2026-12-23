@@ -1,0 +1,6 @@
+on test14
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglistnoret 1 ...................... <"abc">
+  [  4] extcall 28 .............................. netStatus("abc")
+  [  6] ret
+end

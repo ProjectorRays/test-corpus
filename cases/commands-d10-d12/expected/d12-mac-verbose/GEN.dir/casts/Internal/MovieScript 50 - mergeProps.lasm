@@ -7,6 +7,6 @@ on test50
   [ 10] pusharglist 2 ........................... <[1, 2]>
   [ 12] pushlist ................................ <[1, 2]>
   [ 13] pusharglistnoret 2 ...................... <window "abc", [1, 2]>
-  [ 15] objcall 110 ............................. (window "abc").mergeProps([1, 2])
+  [ 15] objcall 108 ............................. (window "abc").mergeProps([1, 2])
   [ 17] ret
 end

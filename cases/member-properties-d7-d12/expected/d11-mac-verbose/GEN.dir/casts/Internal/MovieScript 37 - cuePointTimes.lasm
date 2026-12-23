@@ -4,15 +4,5 @@ on test37
   [  4] extcall 1 ............................... <member 1>
   [  6] getobjprop 76 ........................... <the cuePointTimes of member 1>
   [  8] setlocal 0 .............................. set x to the cuePointTimes of member 1
-  [ 10] pushint8 1 .............................. <1>
-  [ 12] pusharglist 1 ........................... <1>
-  [ 14] extcall 1 ............................... <member 1>
-  [ 16] getobjprop 76 ........................... <the cuePointTimes of member 1>
-  [ 18] setlocal 0 .............................. set x to the cuePointTimes of member 1
-  [ 20] pushint8 1 .............................. <1>
-  [ 22] pusharglist 1 ........................... <1>
-  [ 24] extcall 1 ............................... <member 1>
-  [ 26] getlocal 0 .............................. <x>
-  [ 28] setobjprop 76 ........................... set the cuePointTimes of member 1 to x
-  [ 30] ret
+  [ 10] ret
 end

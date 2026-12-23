@@ -1,8 +1,0 @@
-on test36
-  [  0] pushint8 1 .............................. <1>
-  [  2] pusharglist 1 ........................... <1>
-  [  4] extcall 2 ............................... <member 1>
-  [  6] pusharglistnoret 1 ...................... <member 1>
-  [  8] extcall 78 .............................. preloadBuffer(member 1)
-  [ 10] ret
-end

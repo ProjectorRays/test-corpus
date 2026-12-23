@@ -3,9 +3,9 @@ on test24
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 34 .............................. <sprite(1)>
   [  6] pushcons 0 .............................. <"abc">
-  [  8] pushsymb 52 ............................. <#abc>
+  [  8] pushsymb 48 ............................. <#abc>
   [ 10] pusharglist 3 ........................... <sprite(1), "abc", #abc>
-  [ 12] objcall 53 .............................. <sprite(1).getFlashProperty("abc", #abc)>
+  [ 12] objcall 49 .............................. <sprite(1).getFlashProperty("abc", #abc)>
   [ 14] setlocal 0 .............................. x = sprite(1).getFlashProperty("abc", #abc)
   [ 16] ret
 end

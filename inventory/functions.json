@@ -889,7 +889,7 @@
       "name": "externalParamCount",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -898,7 +898,7 @@
           "verbose": "set x to externalParamCount()",
           "dot": "x = externalParamCount()",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -918,7 +918,7 @@
       "name": "externalParamName",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -927,7 +927,7 @@
           "verbose": "set x to externalParamName(5)",
           "dot": "x = externalParamName(5)",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -946,7 +946,7 @@
       "name": "externalParamValue",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -955,7 +955,7 @@
           "verbose": "set x to externalParamValue(5)",
           "dot": "x = externalParamValue(5)",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -1269,7 +1269,7 @@
       "name": "frameReady",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -1278,7 +1278,7 @@
           "verbose": "set x to frameReady(5)",
           "dot": "x = frameReady(5)",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -1287,7 +1287,7 @@
           "verbose": "set x to frameReady(5, 6)",
           "dot": "x = frameReady(5, 6)",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -1296,7 +1296,7 @@
           "verbose": "set x to frameReady()",
           "dot": "x = frameReady()",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -1448,16 +1448,17 @@
       "name": "getError (none)",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
+      "note": "the D6 line has no parentheses and no member; the compiler rejects getError 1 at every version, so the D6 line is the call with a member",
       "forms": [
         {
           "id": "l1",
           "verbose": "set x to getError(member 1)",
           "dot": "x = getError(member 1)",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_dot": "x = getError(member(1))"
@@ -1497,16 +1498,17 @@
       "name": "getErrorString",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
+      "note": "the D6 line has no parentheses and no member; the compiler rejects getErrorString 1 at every version, so the D6 line is the call with a member",
       "forms": [
         {
           "id": "l1",
           "verbose": "set x to getErrorString(member 1)",
           "dot": "x = getErrorString(member 1)",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_dot": "x = getErrorString(member(1))"
@@ -1642,7 +1644,7 @@
       "name": "getLatestNetID",
       "kind": "function",
       "versions": {
-        "min": "d8",
+        "min": "d6",
         "max": "d12"
       },
       "note": "no kind in D8; D8 prints getLastestNetID (book typo), which the name check drops. the typo is corrected. D8 and D9 print the call without parentheses, which D8 compiles as a variable and rejects as used before assigned (compile probe, d8 win), so the form is the call getLatestNetID()",
@@ -1652,7 +1654,7 @@
           "verbose": "set x to getLatestNetID()",
           "dot": "x = getLatestNetID()",
           "versions": {
-            "min": "d8",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -1689,12 +1691,22 @@
       "name": "getNetText",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
+      "note": "the D6 line has no parentheses; the compiler takes getNetText \"abc\" as a variable followed by a string at every version, so the D6 line is the call",
       "forms": [
         {
           "id": "l1",
+          "verbose": "set x to getNetText(\"abc\")",
+          "dot": "x = getNetText(\"abc\")",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
           "verbose": "set x to getNetText(\"abc\", \"abc\", 5)",
           "dot": "x = getNetText(\"abc\", \"abc\", 5)",
           "versions": {
@@ -1703,16 +1715,7 @@
           }
         },
         {
-          "id": "l1-short",
-          "verbose": "set x to getNetText(\"abc\")",
-          "dot": "x = getNetText(\"abc\")",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          }
-        },
-        {
-          "id": "l2",
+          "id": "l3",
           "verbose": "set x to getNetText(\"abc\", [1, 2], \"abc\", 5)",
           "dot": "x = getNetText(\"abc\", [1, 2], \"abc\", 5)",
           "versions": {
@@ -1721,7 +1724,7 @@
           }
         },
         {
-          "id": "l2-short",
+          "id": "l3-short",
           "verbose": "set x to getNetText(\"abc\", [1, 2])",
           "dot": "x = getNetText(\"abc\", [1, 2])",
           "versions": {
@@ -1829,7 +1832,7 @@
       "name": "getPref",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -1838,7 +1841,7 @@
           "verbose": "set x to getPref(\"abc\")",
           "dot": "x = getPref(\"abc\")",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -2435,7 +2438,7 @@
       "name": "isPastCuePoint",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -2444,11 +2447,11 @@
           "verbose": "set x to isPastCuePoint(1, 5)",
           "dot": "x = isPastCuePoint(1, 5)",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_verbose": {
-            "d7": "set x to IsPastCuePoint(1, 5)",
+            "d6": "set x to IsPastCuePoint(1, 5)",
             "d8": "set x to isPastCuePoint(1, 5)"
           },
           "canonical_dot": {
@@ -3167,7 +3170,7 @@
           "verbose": "set x to marker(\"abc\")",
           "dot": "x = marker(\"abc\")",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -3790,7 +3793,7 @@
       "name": "netDone",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -3799,7 +3802,7 @@
           "verbose": "set x to netDone()",
           "dot": "x = netDone()",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -3808,7 +3811,7 @@
           "verbose": "set x to netDone(5)",
           "dot": "x = netDone(5)",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -3818,7 +3821,7 @@
       "name": "netError",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -3827,7 +3830,7 @@
           "verbose": "set x to netError()",
           "dot": "x = netError()",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -3836,7 +3839,7 @@
           "verbose": "set x to netError(5)",
           "dot": "x = netError(5)",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -3846,7 +3849,7 @@
       "name": "netLastModDate",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -3855,7 +3858,7 @@
           "verbose": "set x to netLastModDate()",
           "dot": "x = netLastModDate()",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -3865,7 +3868,7 @@
       "name": "netMIME",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -3874,11 +3877,11 @@
           "verbose": "set x to netMIME()",
           "dot": "x = netMIME()",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_verbose": {
-            "d7": "set x to netMime()",
+            "d6": "set x to netMime()",
             "d8.5": "set x to netMIME()"
           },
           "canonical_dot": {
@@ -3892,33 +3895,16 @@
       "name": "netTextResult",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1",
-          "verbose": "set x to netTextResult(5)",
-          "dot": "x = netTextResult(5)",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          },
-          "canonical_verbose": {
-            "d8.5": "set x to netTextresult(5)",
-            "d10": "set x to netTextResult(5)"
-          },
-          "canonical_dot": {
-            "d8.5": "x = netTextresult(5)",
-            "d10": "x = netTextResult(5)"
-          }
-        },
-        {
-          "id": "l2",
           "verbose": "set x to netTextResult()",
           "dot": "x = netTextResult()",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_verbose": {
@@ -3928,6 +3914,23 @@
           "canonical_dot": {
             "d8.5": "x = netTextresult()",
             "d10": "x = netTextResult()"
+          }
+        },
+        {
+          "id": "l2",
+          "verbose": "set x to netTextResult(5)",
+          "dot": "x = netTextResult(5)",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          },
+          "canonical_verbose": {
+            "d8.5": "set x to netTextresult(5)",
+            "d10": "set x to netTextResult(5)"
+          },
+          "canonical_dot": {
+            "d8.5": "x = netTextresult(5)",
+            "d10": "x = netTextResult(5)"
           }
         }
       ]
@@ -3939,7 +3942,7 @@
         "min": "d5",
         "max": "d12"
       },
-      "note": "D7 and D8 print no comma after parentScript, and D8 prints timout for timeout (book typos)",
+      "note": "D7 and D8 print no comma after parentScript, and D8 prints timout for timeout (book typos). D6 breaks the new(script ...) line after value1, and the two halves are no calls (the compiler rejects the first, a comma missing); the D5 line gives the call whole",
       "forms": [
         {
           "id": "l1",
@@ -3994,7 +3997,7 @@
           "verbose": "set x to new(xtra \"abc\")",
           "dot": "x = new(xtra \"abc\")",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_verbose": "set x to new(xtra(\"abc\"))",
@@ -4752,7 +4755,7 @@
       "name": "preloadNetThing",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -4761,7 +4764,7 @@
           "verbose": "set x to preloadNetThing(\"abc\")",
           "dot": "x = preloadNetThing(\"abc\")",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -5258,11 +5261,11 @@
           "verbose": "set x to the rollover",
           "dot": "x = the rollover",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_verbose": {
-            "d7": "set x to the rollOver",
+            "d6": "set x to the rollOver",
             "d8": "set x to the rollover"
           },
           "canonical_dot": {
@@ -5309,7 +5312,7 @@
       "name": "runMode",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -5318,7 +5321,7 @@
           "verbose": "set x to the runMode",
           "dot": "x = the runMode",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -5999,7 +6002,7 @@
       "name": "symbol",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -6008,7 +6011,7 @@
           "verbose": "set x to symbol(\"abc\")",
           "dot": "x = symbol(\"abc\")",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -6079,12 +6082,21 @@
       "name": "tellStreamStatus",
       "kind": "function",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1",
+          "verbose": "set x to tellStreamStatus()",
+          "dot": "x = tellStreamStatus()",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2",
           "verbose": "set x to tellStreamStatus(5)",
           "dot": "x = tellStreamStatus(5)",
           "versions": {
@@ -6655,7 +6667,7 @@
           "verbose": "set x to xtra \"abc\"",
           "dot": "x = xtra \"abc\"",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_verbose": "set x to xtra(\"abc\")",

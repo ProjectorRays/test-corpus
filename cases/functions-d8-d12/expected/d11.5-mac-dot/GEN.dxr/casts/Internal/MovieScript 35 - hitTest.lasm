@@ -7,7 +7,7 @@ on test35
   [ 10] pusharglist 2 ........................... <1, 2>
   [ 12] extcall 41 .............................. <point(1, 2)>
   [ 14] pusharglist 2 ........................... <sprite(1), point(1, 2)>
-  [ 16] objcall 75 .............................. <sprite(1).hitTest(point(1, 2))>
+  [ 16] objcall 69 .............................. <sprite(1).hitTest(point(1, 2))>
   [ 18] setlocal 0 .............................. x = sprite(1).hitTest(point(1, 2))
   [ 20] ret
 end

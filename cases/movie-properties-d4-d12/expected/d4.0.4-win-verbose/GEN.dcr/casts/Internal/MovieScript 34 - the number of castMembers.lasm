@@ -1,6 +1,0 @@
-on test34
-  [  0] pushint8 2 .............................. <2>
-  [  2] get 8 ................................... <the number of castMembers>
-  [  4] setlocal 0 .............................. set x to the number of castMembers
-  [  6] ret
-end

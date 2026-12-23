@@ -1,5 +1,5 @@
 on test31
-  [  0] getmovieprop 60 ......................... <the shockMachine>
+  [  0] getmovieprop 43 ......................... <the shockMachine>
   [  2] setlocal 0 .............................. x = the shockMachine
   [  4] ret
 end

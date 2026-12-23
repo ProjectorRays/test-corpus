@@ -7,7 +7,7 @@ on test61
   [ 14] pusharglist 2 ........................... <1, 2>
   [ 16] extcall 41 .............................. <point(1, 2)>
   [ 19] pusharglist 2 ........................... <sprite(1), point(1, 2)>
-  [ 21] objcall 130 ............................. <sprite(1).pointToWord(point(1, 2))>
+  [ 21] objcall 121 ............................. <sprite(1).pointToWord(point(1, 2))>
   [ 24] setlocal 0 .............................. x = sprite(1).pointToWord(point(1, 2))
   [ 26] ret
 end

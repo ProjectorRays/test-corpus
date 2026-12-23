@@ -5,6 +5,6 @@ on test6
   [  8] pusharglist 1 ........................... <1>
   [ 10] extcall 1 ............................... <member 1>
   [ 12] getlocal 0 .............................. <x>
-  [ 14] setobjprop 11 ........................... set the antiAlias of member 1 to x
+  [ 14] setobjprop 9 ............................ set the antiAlias of member 1 to x
   [ 16] ret
 end

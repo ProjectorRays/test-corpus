@@ -4,14 +4,14 @@ on test116
   [  4] pusharglist 1 ........................... <1>
   [  6] extcall 7 ............................... <member(1)>
   [  8] pusharglistnoret 2 ...................... <_movie, member(1)>
-  [ 10] objcall 236 ............................. _movie.unloadMember(member(1))
+  [ 10] objcall 230 ............................. _movie.unloadMember(member(1))
   [ 12] gettoplevelprop 18 ...................... <_movie>
   [ 14] pusharglistnoret 1 ...................... <_movie>
-  [ 16] objcall 236 ............................. _movie.unloadMember()
+  [ 16] objcall 230 ............................. _movie.unloadMember()
   [ 18] gettoplevelprop 18 ...................... <_movie>
   [ 20] pushint8 1 .............................. <1>
   [ 22] pushint8 1 .............................. <1>
   [ 24] pusharglistnoret 3 ...................... <_movie, 1, 1>
-  [ 26] objcall 236 ............................. _movie.unloadMember(1, 1)
+  [ 26] objcall 230 ............................. _movie.unloadMember(1, 1)
   [ 28] ret
 end

@@ -5,6 +5,6 @@ on test51
   [  8] pusharglist 1 ........................... <1>
   [ 10] extcall 1 ............................... <member(1)>
   [ 12] getlocal 0 .............................. <x>
-  [ 14] setobjprop 101 .......................... member(1).fixedRate = x
+  [ 14] setobjprop 91 ........................... member(1).fixedRate = x
   [ 17] ret
 end

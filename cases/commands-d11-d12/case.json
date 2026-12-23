@@ -133,16 +133,6 @@
           ]
         },
         {
-          "number": 14,
-          "name": "importFileInto",
-          "type": "movie",
-          "source": "m14.ls",
-          "canonical": "m14.canonical.ls",
-          "covers": [
-            "commands/importFileInto/l5"
-          ]
-        },
-        {
           "number": 15,
           "name": "perlinNoise",
           "type": "movie",
@@ -187,6 +177,16 @@
           "source": "m19.ls",
           "covers": [
             "commands/writeReturn/l2"
+          ]
+        },
+        {
+          "number": 20,
+          "name": "importFileInto",
+          "type": "movie",
+          "source": "m20.ls",
+          "canonical": "m20.canonical.ls",
+          "covers": [
+            "commands/importFileInto/l6"
           ]
         }
       ]

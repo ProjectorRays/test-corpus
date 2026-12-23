@@ -47,9 +47,7 @@
           "source": "m3.ls",
           "canonical": "m3.canonical.ls",
           "covers": [
-            "member-properties/URL/l1-get",
-            "member-properties/URL/l2-get",
-            "member-properties/URL/l2-set"
+            "member-properties/URL/l2-get"
           ]
         },
         {
@@ -72,9 +70,7 @@
           "source": "m5.ls",
           "canonical": "m5.canonical.ls",
           "covers": [
-            "member-properties/alignment/l1-get",
-            "member-properties/alignment/l2-get",
-            "member-properties/alignment/l2-set"
+            "member-properties/alignment/l2-get"
           ]
         },
         {
@@ -168,9 +164,7 @@
           "source": "m13.ls",
           "canonical": "m13.canonical.ls",
           "covers": [
-            "member-properties/bitRate/l1-get",
-            "member-properties/bitRate/l2-get",
-            "member-properties/bitRate/l2-set"
+            "member-properties/bitRate/l2-get"
           ]
         },
         {
@@ -180,7 +174,6 @@
           "source": "m14.ls",
           "canonical": "m14.canonical.ls",
           "covers": [
-            "member-properties/bitsPerSample/l1-get",
             "member-properties/bitsPerSample/l2-get"
           ]
         },
@@ -293,8 +286,6 @@
           "canonical": "m24.canonical.ls",
           "covers": [
             "member-properties/castLibNum/l2-get",
-            "member-properties/castLibNum/l3-get",
-            "member-properties/castLibNum/l3-set",
             "member-properties/castLibNum/l4-get",
             "member-properties/castLibNum/l4-set"
           ]
@@ -412,9 +403,7 @@
           "source": "m34.ls",
           "canonical": "m34.canonical.ls",
           "covers": [
-            "member-properties/copyrightInfo/l1-get",
-            "member-properties/copyrightInfo/l2-get",
-            "member-properties/copyrightInfo/l2-set"
+            "member-properties/copyrightInfo/l2-get"
           ]
         },
         {
@@ -434,9 +423,7 @@
           "source": "m36.ls",
           "canonical": "m36.canonical.ls",
           "covers": [
-            "member-properties/cuePointNames/l1-get",
-            "member-properties/cuePointNames/l2-get",
-            "member-properties/cuePointNames/l2-set"
+            "member-properties/cuePointNames/l2-get"
           ]
         },
         {
@@ -446,9 +433,7 @@
           "source": "m37.ls",
           "canonical": "m37.canonical.ls",
           "covers": [
-            "member-properties/cuePointTimes/l1-get",
-            "member-properties/cuePointTimes/l2-get",
-            "member-properties/cuePointTimes/l2-set"
+            "member-properties/cuePointTimes/l2-get"
           ]
         },
         {
@@ -1098,7 +1083,6 @@
           "source": "m93.ls",
           "canonical": "m93.canonical.ls",
           "covers": [
-            "member-properties/mediaReady/l1-get",
             "member-properties/mediaReady/l2-get",
             "member-properties/mediaReady/l3-get",
             "member-properties/mediaReady/l4-get"
@@ -1131,12 +1115,12 @@
           "source": "m96.ls",
           "canonical": "m96.canonical.ls",
           "covers": [
-            "member-properties/mostRecentCuePoint/l1-get",
-            "member-properties/mostRecentCuePoint/l1-set",
             "member-properties/mostRecentCuePoint/l2-get",
             "member-properties/mostRecentCuePoint/l2-set",
             "member-properties/mostRecentCuePoint/l3-get",
-            "member-properties/mostRecentCuePoint/l3-set"
+            "member-properties/mostRecentCuePoint/l3-set",
+            "member-properties/mostRecentCuePoint/l4-get",
+            "member-properties/mostRecentCuePoint/l4-set"
           ]
         },
         {
@@ -1160,7 +1144,6 @@
             "d8.5": "m98.d8.5.ls"
           },
           "covers": [
-            "member-properties/numChannels/l1-get",
             "member-properties/numChannels/l2-get"
           ]
         },
@@ -1318,9 +1301,7 @@
           "source": "m111.ls",
           "canonical": "m111.canonical.ls",
           "covers": [
-            "member-properties/pausedAtStart (property#member)/l3-get",
             "member-properties/pausedAtStart (property#member)/l4-get",
-            "member-properties/pausedAtStart (property#member)/l4-set",
             "member-properties/pausedAtStart (property#member)/l5-get",
             "member-properties/pausedAtStart (property#member)/l5-set",
             "member-properties/pausedAtStart (property#member)/l6-get",
@@ -1334,7 +1315,6 @@
           "source": "m112.ls",
           "canonical": "m112.canonical.ls",
           "covers": [
-            "member-properties/percentPlayed/l1-get",
             "member-properties/percentPlayed/l2-get"
           ]
         },
@@ -1345,7 +1325,6 @@
           "source": "m113.ls",
           "canonical": "m113.canonical.ls",
           "covers": [
-            "member-properties/percentStreamed (property#member)/l1-get",
             "member-properties/percentStreamed (property#member)/l2-get"
           ]
         },
@@ -1402,21 +1381,6 @@
           },
           "covers": [
             "member-properties/preLoad/l3-get"
-          ]
-        },
-        {
-          "number": 118,
-          "name": "preLoadTime",
-          "type": "movie",
-          "source": "m118.ls",
-          "canonical": {
-            "d7": "m118.d7.ls",
-            "d8.5": "m118.d8.5.ls"
-          },
-          "covers": [
-            "member-properties/preLoadTime/l1-get",
-            "member-properties/preLoadTime/l2-get",
-            "member-properties/preLoadTime/l2-set"
           ]
         },
         {
@@ -1554,17 +1518,6 @@
           ]
         },
         {
-          "number": 130,
-          "name": "scriptType",
-          "type": "movie",
-          "source": "m130.ls",
-          "canonical": "m130.canonical.ls",
-          "covers": [
-            "member-properties/scriptType/l1-get",
-            "member-properties/scriptType/l1-set"
-          ]
-        },
-        {
           "number": 131,
           "name": "scriptsEnabled",
           "type": "movie",
@@ -1649,9 +1602,7 @@
             "d8.5": "m138.d8.5.ls"
           },
           "covers": [
-            "member-properties/soundChannel (property#member)/l1-get",
-            "member-properties/soundChannel (property#member)/l2-get",
-            "member-properties/soundChannel (property#member)/l2-set"
+            "member-properties/soundChannel (property#member)/l2-get"
           ]
         },
         {
@@ -1661,7 +1612,6 @@
           "source": "m139.ls",
           "canonical": "m139.canonical.ls",
           "covers": [
-            "member-properties/state (property#member)/l1-get",
             "member-properties/state (property#member)/l2-get"
           ]
         },
@@ -1700,9 +1650,7 @@
           "source": "m142.ls",
           "canonical": "m142.canonical.ls",
           "covers": [
-            "member-properties/streamName/l1-get",
-            "member-properties/streamName/l2-get",
-            "member-properties/streamName/l2-set"
+            "member-properties/streamName/l2-get"
           ]
         },
         {
@@ -1786,6 +1734,19 @@
           "canonical": "m150.canonical.ls",
           "covers": [
             "member-properties/timeScale/l2-get"
+          ]
+        },
+        {
+          "number": 151,
+          "name": "preLoadTime",
+          "type": "movie",
+          "source": "m151.ls",
+          "canonical": {
+            "d7": "m151.d7.ls",
+            "d8.5": "m151.d8.5.ls"
+          },
+          "covers": [
+            "member-properties/preLoadTime/l1-get"
           ]
         }
       ]

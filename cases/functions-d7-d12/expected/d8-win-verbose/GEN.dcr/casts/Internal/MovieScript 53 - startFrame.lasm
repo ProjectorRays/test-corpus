@@ -2,7 +2,7 @@ on test53
   [  0] pushint8 1 .............................. <1>
   [  3] pusharglist 1 ........................... <1>
   [  5] extcall 17 .............................. <sprite(1)>
-  [  7] getobjprop 112 .......................... <the startFrame of sprite(1)>
+  [  7] getobjprop 78 ........................... <the startFrame of sprite(1)>
   [ 10] setlocal 0 .............................. set x to the startFrame of sprite(1)
   [ 12] ret
 end

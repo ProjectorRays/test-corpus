@@ -7,7 +7,7 @@ on test57
   [ 14] pusharglist 2 ........................... <1, 2>
   [ 16] extcall 41 .............................. <point(1, 2)>
   [ 19] pusharglist 2 ........................... <sprite(1), point(1, 2)>
-  [ 21] objcall 122 ............................. <sprite(1).pointInHyperlink(point(1, 2))>
+  [ 21] objcall 113 ............................. <sprite(1).pointInHyperlink(point(1, 2))>
   [ 24] setlocal 0 .............................. set x to sprite(1).pointInHyperlink(point(1, 2))
   [ 26] ret
 end

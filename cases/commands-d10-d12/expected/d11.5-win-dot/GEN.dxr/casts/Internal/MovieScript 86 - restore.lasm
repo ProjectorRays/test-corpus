@@ -3,6 +3,6 @@ on test86
   [  2] pusharglist 1 ........................... <"abc">
   [  4] extcall 30 .............................. <window("abc")>
   [  6] pusharglistnoret 1 ...................... <window("abc")>
-  [  8] objcall 180 ............................. window("abc").restore()
+  [  8] objcall 178 ............................. window("abc").restore()
   [ 10] ret
 end

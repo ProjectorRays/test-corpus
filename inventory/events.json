@@ -43,7 +43,7 @@
       "name": "beginSprite",
       "kind": "event",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -52,7 +52,7 @@
           "verbose": "on beginSprite\n  nothing\nend",
           "dot": "on beginSprite\n  nothing\nend",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -81,7 +81,7 @@
       "name": "cuePassed",
       "kind": "event",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -90,11 +90,11 @@
           "verbose": "on cuePassed me, a, b, c\n  nothing\nend",
           "dot": "on cuePassed me, a, b, c\n  nothing\nend",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_verbose": {
-            "d7": "on CuePassed me, a, b, c\n  nothing\nend",
+            "d6": "on CuePassed me, a, b, c\n  nothing\nend",
             "d8": "on cuePassed me, a, b, c\n  nothing\nend"
           },
           "canonical_dot": {
@@ -165,7 +165,7 @@
       "name": "endSprite",
       "kind": "event",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -174,7 +174,7 @@
           "verbose": "on endSprite\n  nothing\nend",
           "dot": "on endSprite\n  nothing\nend",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -203,7 +203,7 @@
       "name": "EvalScript",
       "kind": "event",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -212,7 +212,7 @@
           "verbose": "on EvalScript a\n  nothing\nend",
           "dot": "on EvalScript a\n  nothing\nend",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -241,12 +241,21 @@
       "name": "getBehaviorDescription",
       "kind": "event",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
+      "note": "the book's own corrections add me to the D6 handler only (D6.5 has no dictionary, so it follows D6); D7 to D12 print the handler without me, and it compiles, so both forms stay",
       "forms": [
         {
           "id": "l1",
+          "verbose": "on getBehaviorDescription me\n  nothing\nend",
+          "versions": {
+            "min": "d6",
+            "max": "d6.5"
+          }
+        },
+        {
+          "id": "l2",
           "verbose": "on getBehaviorDescription\n  nothing\nend",
           "dot": "on getBehaviorDescription\n  nothing\nend",
           "versions": {
@@ -279,12 +288,21 @@
       "name": "getPropertyDescriptionList",
       "kind": "event",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
+      "note": "the book's own corrections add me to the D6 handler only (D6.5 has no dictionary, so it follows D6); D7 to D12 print the handler without me, and it compiles, so both forms stay",
       "forms": [
         {
           "id": "l1",
+          "verbose": "on getPropertyDescriptionList me\n  nothing\nend",
+          "versions": {
+            "min": "d6",
+            "max": "d6.5"
+          }
+        },
+        {
+          "id": "l2",
           "verbose": "on getPropertyDescriptionList\n  nothing\nend",
           "dot": "on getPropertyDescriptionList\n  nothing\nend",
           "versions": {
@@ -412,7 +430,7 @@
       "name": "mouseEnter",
       "kind": "event",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -421,7 +439,7 @@
           "verbose": "on mouseEnter\n  nothing\nend",
           "dot": "on mouseEnter\n  nothing\nend",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -431,7 +449,7 @@
       "name": "mouseLeave",
       "kind": "event",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -440,7 +458,7 @@
           "verbose": "on mouseLeave\n  nothing\nend",
           "dot": "on mouseLeave\n  nothing\nend",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -469,7 +487,7 @@
       "name": "mouseUpOutside",
       "kind": "event",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -478,7 +496,7 @@
           "verbose": "on mouseUpOutside me\n  nothing\nend",
           "dot": "on mouseUpOutside me\n  nothing\nend",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_verbose": "on mouseUpOutSide me\n  nothing\nend",
@@ -490,7 +508,7 @@
       "name": "mouseWithin",
       "kind": "event",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -499,7 +517,7 @@
           "verbose": "on mouseWithin\n  nothing\nend",
           "dot": "on mouseWithin\n  nothing\nend",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -547,7 +565,7 @@
       "name": "prepareFrame",
       "kind": "event",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -556,7 +574,7 @@
           "verbose": "on prepareFrame\n  nothing\nend",
           "dot": "on prepareFrame\n  nothing\nend",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -566,7 +584,7 @@
       "name": "prepareMovie",
       "kind": "event",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -575,7 +593,7 @@
           "verbose": "on prepareMovie\n  nothing\nend",
           "dot": "on prepareMovie\n  nothing\nend",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -644,16 +662,17 @@
       "name": "runPropertyDialog",
       "kind": "event",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
+      "note": "the book's own corrections say the handler receives me; the later line already has it, so the D6 line without me is dropped and the line with me starts at D6",
       "forms": [
         {
           "id": "l1",
           "verbose": "on runPropertyDialog me, a\n  nothing\nend",
           "dot": "on runPropertyDialog me, a\n  nothing\nend",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -721,7 +740,7 @@
       "name": "stepFrame",
       "kind": "event",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -730,7 +749,7 @@
           "verbose": "on stepFrame\n  nothing\nend",
           "dot": "on stepFrame\n  nothing\nend",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -778,7 +797,7 @@
       "name": "streamStatus",
       "kind": "event",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -787,7 +806,7 @@
           "verbose": "on streamStatus a, b, c, d, e\n  nothing\nend",
           "dot": "on streamStatus a, b, c, d, e\n  nothing\nend",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }

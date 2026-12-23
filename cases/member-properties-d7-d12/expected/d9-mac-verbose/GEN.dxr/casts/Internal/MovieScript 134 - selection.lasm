@@ -2,7 +2,7 @@ on test134
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <member 1>
-  [  6] getobjprop 275 .......................... <the selection of member 1>
+  [  6] getobjprop 271 .......................... <the selection of member 1>
   [  9] setlocal 0 .............................. set x to the selection of member 1
   [ 11] ret
 end

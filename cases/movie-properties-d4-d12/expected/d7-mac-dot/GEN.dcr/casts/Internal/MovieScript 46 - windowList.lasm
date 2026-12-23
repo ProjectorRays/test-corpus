@@ -1,5 +1,5 @@
 on test46
-  [  0] getmovieprop 66 ......................... <the windowList>
+  [  0] getmovieprop 65 ......................... <the windowList>
   [  3] setlocal 0 .............................. x = the windowList
   [  5] ret
 end

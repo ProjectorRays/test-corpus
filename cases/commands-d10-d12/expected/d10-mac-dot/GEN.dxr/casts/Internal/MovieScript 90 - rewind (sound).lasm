@@ -3,6 +3,6 @@ on test90
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 87 .............................. <sound(1)>
   [  6] pusharglistnoret 1 ...................... <sound(1)>
-  [  8] objcall 186 ............................. sound(1).rewind()
+  [  8] objcall 184 ............................. sound(1).rewind()
   [ 10] ret
 end

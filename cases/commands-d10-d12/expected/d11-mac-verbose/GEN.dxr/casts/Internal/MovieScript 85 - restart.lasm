@@ -1,6 +1,6 @@
 on test85
-  [  0] gettoplevelprop 177 ..................... <_system>
+  [  0] gettoplevelprop 175 ..................... <_system>
   [  2] pusharglistnoret 1 ...................... <_system>
-  [  4] objcall 178 ............................. _system.restart()
+  [  4] objcall 176 ............................. _system.restart()
   [  6] ret
 end

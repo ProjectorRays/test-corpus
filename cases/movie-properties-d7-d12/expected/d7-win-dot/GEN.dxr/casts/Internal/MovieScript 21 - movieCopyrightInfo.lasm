@@ -1,5 +1,5 @@
 on test21
-  [  0] getmovieprop 42 ......................... <the movieCopyrightInfo>
-  [  3] setlocal 0 .............................. x = the movieCopyrightInfo
-  [  5] ret
+  [  0] getmovieprop 30 ......................... <the movieCopyrightInfo>
+  [  2] setlocal 0 .............................. x = the movieCopyrightInfo
+  [  4] ret
 end

@@ -5,6 +5,6 @@ on test38
   [  8] pusharglist 1 ........................... <1>
   [ 10] extcall 1 ............................... <member(1)>
   [ 12] getlocal 0 .............................. <x>
-  [ 14] setobjprop 75 ........................... member(1).dropShadow = x
+  [ 14] setobjprop 65 ........................... member(1).dropShadow = x
   [ 17] ret
 end

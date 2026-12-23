@@ -1,7 +1,7 @@
 on test14
-  [  0] getmovieprop 28 ......................... <the globals>
+  [  0] getmovieprop 18 ......................... <the globals>
   [  2] setlocal 0 .............................. set x to the globals
   [  4] getlocal 0 .............................. <x>
-  [  6] setmovieprop 28 ......................... set the globals to x
+  [  6] setmovieprop 18 ......................... set the globals to x
   [  8] ret
 end

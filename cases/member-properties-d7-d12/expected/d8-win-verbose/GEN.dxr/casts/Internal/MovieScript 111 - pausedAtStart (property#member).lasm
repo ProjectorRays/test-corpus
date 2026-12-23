@@ -6,14 +6,14 @@ on test111
   [ 10] setlocal 0 .............................. set x to the pausedAtStart of member 1
   [ 12] pushint8 1 .............................. <1>
   [ 15] pusharglist 1 ........................... <1>
-  [ 17] extcall 1 ............................... <member 1>
-  [ 19] getobjprop 229 .......................... <the pausedAtStart of member 1>
-  [ 22] setlocal 0 .............................. set x to the pausedAtStart of member 1
+  [ 17] extcall 9 ............................... <sprite(1)>
+  [ 19] getobjprop 229 .......................... <the pausedAtStart of sprite(1)>
+  [ 22] setlocal 0 .............................. set x to the pausedAtStart of sprite(1)
   [ 24] pushint8 1 .............................. <1>
   [ 27] pusharglist 1 ........................... <1>
-  [ 29] extcall 1 ............................... <member 1>
+  [ 29] extcall 9 ............................... <sprite(1)>
   [ 31] getlocal 0 .............................. <x>
-  [ 33] setobjprop 229 .......................... set the pausedAtStart of member 1 to x
+  [ 33] setobjprop 229 .......................... set the pausedAtStart of sprite(1) to x
   [ 36] pushint8 1 .............................. <1>
   [ 39] pusharglist 1 ........................... <1>
   [ 41] extcall 9 ............................... <sprite(1)>
@@ -24,15 +24,5 @@ on test111
   [ 53] extcall 9 ............................... <sprite(1)>
   [ 55] getlocal 0 .............................. <x>
   [ 57] setobjprop 229 .......................... set the pausedAtStart of sprite(1) to x
-  [ 60] pushint8 1 .............................. <1>
-  [ 63] pusharglist 1 ........................... <1>
-  [ 65] extcall 9 ............................... <sprite(1)>
-  [ 67] getobjprop 229 .......................... <the pausedAtStart of sprite(1)>
-  [ 70] setlocal 0 .............................. set x to the pausedAtStart of sprite(1)
-  [ 72] pushint8 1 .............................. <1>
-  [ 75] pusharglist 1 ........................... <1>
-  [ 77] extcall 9 ............................... <sprite(1)>
-  [ 79] getlocal 0 .............................. <x>
-  [ 81] setobjprop 229 .......................... set the pausedAtStart of sprite(1) to x
-  [ 84] ret
+  [ 60] ret
 end

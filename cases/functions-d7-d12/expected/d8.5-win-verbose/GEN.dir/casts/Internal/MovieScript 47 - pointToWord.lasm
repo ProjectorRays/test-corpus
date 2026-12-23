@@ -5,9 +5,9 @@ on test47
   [  6] pushint8 1 .............................. <1>
   [  8] pushint8 2 .............................. <2>
   [ 10] pusharglist 2 ........................... <1, 2>
-  [ 12] extcall 29 .............................. <point(1, 2)>
+  [ 12] extcall 23 .............................. <point(1, 2)>
   [ 14] pusharglist 2 ........................... <sprite(1), point(1, 2)>
-  [ 16] extcall 100 ............................. <pointToWord(sprite(1), point(1, 2))>
+  [ 16] extcall 72 .............................. <pointToWord(sprite(1), point(1, 2))>
   [ 18] setlocal 0 .............................. set x to pointToWord(sprite(1), point(1, 2))
   [ 20] ret
 end

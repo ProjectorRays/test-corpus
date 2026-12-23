@@ -5,6 +5,6 @@ on test116
   [  8] pusharglist 1 ........................... <1>
   [ 10] extcall 1 ............................... <member(1)>
   [ 12] getlocal 0 .............................. <x>
-  [ 14] setobjprop 218 .......................... member(1).transitionType = x
+  [ 14] setobjprop 200 .......................... member(1).transitionType = x
   [ 17] ret
 end

@@ -5,6 +5,6 @@ on test40
   [  6] pusharglist 1 ........................... <1>
   [  8] extcall 1 ............................... <member 1>
   [ 10] getlocal 0 .............................. <x>
-  [ 12] setobjprop 81 ........................... set the cursorSize of member 1 to x
+  [ 12] setobjprop 69 ........................... set the cursorSize of member 1 to x
   [ 14] ret
 end

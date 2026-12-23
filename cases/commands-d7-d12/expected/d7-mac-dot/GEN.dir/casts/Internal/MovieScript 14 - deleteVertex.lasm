@@ -4,6 +4,6 @@ on test14
   [  5] extcall 2 ............................... <member(1)>
   [  7] pushint8 5 .............................. <5>
   [ 10] pusharglistnoret 2 ...................... <member(1), 5>
-  [ 12] extcall 33 .............................. deleteVertex(member(1), 5)
-  [ 15] ret
+  [ 12] extcall 19 .............................. deleteVertex(member(1), 5)
+  [ 14] ret
 end

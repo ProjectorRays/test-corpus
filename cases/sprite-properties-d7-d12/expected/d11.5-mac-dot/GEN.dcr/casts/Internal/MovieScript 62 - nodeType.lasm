@@ -2,7 +2,7 @@ on test62
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <sprite(1)>
-  [  6] getobjprop 104 .......................... <sprite(1).nodeType>
+  [  6] getobjprop 101 .......................... <sprite(1).nodeType>
   [  8] setlocal 0 .............................. x = sprite(1).nodeType
   [ 10] ret
 end

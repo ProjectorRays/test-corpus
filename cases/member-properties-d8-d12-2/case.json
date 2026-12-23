@@ -55,16 +55,6 @@
           ]
         },
         {
-          "number": 5,
-          "name": "volume",
-          "type": "movie",
-          "source": "m5.ls",
-          "canonical": "m5.canonical.ls",
-          "covers": [
-            "member-properties/volume/l1-set"
-          ]
-        },
-        {
           "number": 6,
           "name": "width (property#member)",
           "type": "movie",
@@ -124,6 +114,16 @@
           "canonical": "m11.canonical.ls",
           "covers": [
             "member-properties/rect/l3-set"
+          ]
+        },
+        {
+          "number": 12,
+          "name": "volume",
+          "type": "movie",
+          "source": "m12.ls",
+          "canonical": "m12.canonical.ls",
+          "covers": [
+            "member-properties/volume/l2-set"
           ]
         }
       ]

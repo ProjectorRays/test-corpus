@@ -3,6 +3,6 @@ on test103
   [  2] pushcons 0 .............................. <"abc">
   [  4] pushcons 0 .............................. <"abc">
   [  6] pusharglistnoret 3 ...................... <_player, "abc", "abc">
-  [  8] objcall 213 ............................. _player.setPref("abc", "abc")
+  [  8] objcall 207 ............................. _player.setPref("abc", "abc")
   [ 10] ret
 end

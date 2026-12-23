@@ -2,22 +2,22 @@ on test33
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <member 1>
-  [  6] getobjprop 67 ........................... <the comments of member 1>
+  [  6] getobjprop 61 ........................... <the comments of member 1>
   [  8] setlocal 0 .............................. set x to the comments of member 1
   [ 10] pushint8 1 .............................. <1>
   [ 12] pusharglist 1 ........................... <1>
   [ 14] extcall 1 ............................... <member 1>
   [ 16] getlocal 0 .............................. <x>
-  [ 18] setobjprop 67 ........................... set the comments of member 1 to x
+  [ 18] setobjprop 61 ........................... set the comments of member 1 to x
   [ 20] pushint8 1 .............................. <1>
   [ 22] pusharglist 1 ........................... <1>
   [ 24] extcall 1 ............................... <member 1>
-  [ 26] getobjprop 67 ........................... <the comments of member 1>
+  [ 26] getobjprop 61 ........................... <the comments of member 1>
   [ 28] setlocal 0 .............................. set x to the comments of member 1
   [ 30] pushint8 1 .............................. <1>
   [ 32] pusharglist 1 ........................... <1>
   [ 34] extcall 1 ............................... <member 1>
   [ 36] getlocal 0 .............................. <x>
-  [ 38] setobjprop 67 ........................... set the comments of member 1 to x
+  [ 38] setobjprop 61 ........................... set the comments of member 1 to x
   [ 40] ret
 end

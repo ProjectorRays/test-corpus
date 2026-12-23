@@ -5,6 +5,6 @@ on test121
   [  8] pusharglist 1 ........................... <1>
   [ 10] extcall 1 ............................... <member 1>
   [ 12] getlocal 0 .............................. <x>
-  [ 14] setobjprop 228 .......................... set the video of member 1 to x
+  [ 14] setobjprop 210 .......................... set the video of member 1 to x
   [ 17] ret
 end

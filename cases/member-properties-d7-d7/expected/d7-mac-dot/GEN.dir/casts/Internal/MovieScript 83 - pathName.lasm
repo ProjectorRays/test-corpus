@@ -5,6 +5,6 @@ on test83
   [  8] pusharglist 1 ........................... <1>
   [ 10] extcall 1 ............................... <member(1)>
   [ 12] getlocal 0 .............................. <x>
-  [ 14] setobjprop 152 .......................... member(1).pathName = x
+  [ 14] setobjprop 142 .......................... member(1).pathName = x
   [ 17] ret
 end

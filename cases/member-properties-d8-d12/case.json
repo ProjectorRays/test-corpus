@@ -41,25 +41,6 @@
           ]
         },
         {
-          "number": 3,
-          "name": "URL",
-          "type": "movie",
-          "source": "m3.ls",
-          "canonical": "m3.canonical.ls",
-          "covers": [
-            "member-properties/URL/l1-set"
-          ]
-        },
-        {
-          "number": 5,
-          "name": "alignment",
-          "type": "movie",
-          "source": "m5.ls",
-          "covers": [
-            "member-properties/alignment/l1-set"
-          ]
-        },
-        {
           "number": 6,
           "name": "alphaThreshold",
           "type": "movie",
@@ -131,16 +112,6 @@
           "canonical": "m12.canonical.ls",
           "covers": [
             "member-properties/backgroundColor/l1-set"
-          ]
-        },
-        {
-          "number": 13,
-          "name": "bitRate",
-          "type": "movie",
-          "source": "m13.ls",
-          "canonical": "m13.canonical.ls",
-          "covers": [
-            "member-properties/bitRate/l1-set"
           ]
         },
         {
@@ -367,16 +338,6 @@
           ]
         },
         {
-          "number": 35,
-          "name": "copyrightInfo",
-          "type": "movie",
-          "source": "m35.ls",
-          "canonical": "m35.canonical.ls",
-          "covers": [
-            "member-properties/copyrightInfo/l1-set"
-          ]
-        },
-        {
           "number": 36,
           "name": "creationDate",
           "type": "movie",
@@ -397,26 +358,6 @@
           "canonical": "m37.canonical.ls",
           "covers": [
             "member-properties/crop/l3-set"
-          ]
-        },
-        {
-          "number": 38,
-          "name": "cuePointNames",
-          "type": "movie",
-          "source": "m38.ls",
-          "canonical": "m38.canonical.ls",
-          "covers": [
-            "member-properties/cuePointNames/l1-set"
-          ]
-        },
-        {
-          "number": 39,
-          "name": "cuePointTimes",
-          "type": "movie",
-          "source": "m39.ls",
-          "canonical": "m39.canonical.ls",
-          "covers": [
-            "member-properties/cuePointTimes/l1-set"
           ]
         },
         {
@@ -967,10 +908,10 @@
           "source": "m92.ls",
           "canonical": "m92.canonical.ls",
           "covers": [
-            "member-properties/mostRecentCuePoint/l4-get",
-            "member-properties/mostRecentCuePoint/l4-set",
             "member-properties/mostRecentCuePoint/l5-get",
-            "member-properties/mostRecentCuePoint/l5-set"
+            "member-properties/mostRecentCuePoint/l5-set",
+            "member-properties/mostRecentCuePoint/l6-get",
+            "member-properties/mostRecentCuePoint/l6-set"
           ]
         },
         {
@@ -1078,16 +1019,6 @@
           ]
         },
         {
-          "number": 104,
-          "name": "pausedAtStart (property#member)",
-          "type": "movie",
-          "source": "m104.ls",
-          "canonical": "m104.canonical.ls",
-          "covers": [
-            "member-properties/pausedAtStart (property#member)/l3-set"
-          ]
-        },
-        {
           "number": 105,
           "name": "picture",
           "type": "movie",
@@ -1139,21 +1070,6 @@
           "covers": [
             "member-properties/preLoadMode/l2-get",
             "member-properties/preLoadMode/l2-set"
-          ]
-        },
-        {
-          "number": 110,
-          "name": "preLoadTime",
-          "type": "movie",
-          "source": "m110.ls",
-          "canonical": {
-            "d8": "m110.d8.ls",
-            "d8.5": "m110.d8.5.ls"
-          },
-          "covers": [
-            "member-properties/preLoadTime/l1-set",
-            "member-properties/preLoadTime/l3-get",
-            "member-properties/preLoadTime/l3-set"
           ]
         },
         {
@@ -1330,19 +1246,6 @@
           ]
         },
         {
-          "number": 128,
-          "name": "soundChannel (property#member)",
-          "type": "movie",
-          "source": "m128.ls",
-          "canonical": {
-            "d8": "m128.d8.ls",
-            "d8.5": "m128.d8.5.ls"
-          },
-          "covers": [
-            "member-properties/soundChannel (property#member)/l1-set"
-          ]
-        },
-        {
           "number": 129,
           "name": "static",
           "type": "movie",
@@ -1360,16 +1263,6 @@
           "canonical": "m130.canonical.ls",
           "covers": [
             "member-properties/streamMode/l1-set"
-          ]
-        },
-        {
-          "number": 131,
-          "name": "streamName",
-          "type": "movie",
-          "source": "m131.ls",
-          "canonical": "m131.canonical.ls",
-          "covers": [
-            "member-properties/streamName/l1-set"
           ]
         },
         {
@@ -1587,6 +1480,113 @@
           "canonical": "m152.canonical.ls",
           "covers": [
             "member-properties/originPoint/l2-set"
+          ]
+        },
+        {
+          "number": 153,
+          "name": "URL",
+          "type": "movie",
+          "source": "m153.ls",
+          "canonical": "m153.canonical.ls",
+          "covers": [
+            "member-properties/URL/l2-set"
+          ]
+        },
+        {
+          "number": 154,
+          "name": "alignment",
+          "type": "movie",
+          "source": "m154.ls",
+          "covers": [
+            "member-properties/alignment/l2-set"
+          ]
+        },
+        {
+          "number": 155,
+          "name": "bitRate",
+          "type": "movie",
+          "source": "m155.ls",
+          "canonical": "m155.canonical.ls",
+          "covers": [
+            "member-properties/bitRate/l2-set"
+          ]
+        },
+        {
+          "number": 156,
+          "name": "copyrightInfo",
+          "type": "movie",
+          "source": "m156.ls",
+          "canonical": "m156.canonical.ls",
+          "covers": [
+            "member-properties/copyrightInfo/l2-set"
+          ]
+        },
+        {
+          "number": 157,
+          "name": "cuePointNames",
+          "type": "movie",
+          "source": "m157.ls",
+          "canonical": "m157.canonical.ls",
+          "covers": [
+            "member-properties/cuePointNames/l2-set"
+          ]
+        },
+        {
+          "number": 158,
+          "name": "cuePointTimes",
+          "type": "movie",
+          "source": "m158.ls",
+          "canonical": "m158.canonical.ls",
+          "covers": [
+            "member-properties/cuePointTimes/l2-set"
+          ]
+        },
+        {
+          "number": 159,
+          "name": "pausedAtStart (property#member)",
+          "type": "movie",
+          "source": "m159.ls",
+          "canonical": "m159.canonical.ls",
+          "covers": [
+            "member-properties/pausedAtStart (property#member)/l4-set"
+          ]
+        },
+        {
+          "number": 161,
+          "name": "soundChannel (property#member)",
+          "type": "movie",
+          "source": "m161.ls",
+          "canonical": {
+            "d8": "m161.d8.ls",
+            "d8.5": "m161.d8.5.ls"
+          },
+          "covers": [
+            "member-properties/soundChannel (property#member)/l2-set"
+          ]
+        },
+        {
+          "number": 162,
+          "name": "streamName",
+          "type": "movie",
+          "source": "m162.ls",
+          "canonical": "m162.canonical.ls",
+          "covers": [
+            "member-properties/streamName/l2-set"
+          ]
+        },
+        {
+          "number": 163,
+          "name": "preLoadTime",
+          "type": "movie",
+          "source": "m163.ls",
+          "canonical": {
+            "d8": "m163.d8.ls",
+            "d8.5": "m163.d8.5.ls"
+          },
+          "covers": [
+            "member-properties/preLoadTime/l1-set",
+            "member-properties/preLoadTime/l3-get",
+            "member-properties/preLoadTime/l3-set"
           ]
         }
       ]

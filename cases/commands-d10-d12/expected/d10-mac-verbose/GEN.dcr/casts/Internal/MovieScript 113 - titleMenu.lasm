@@ -3,6 +3,6 @@ on test113
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <sprite(1)>
   [  6] pusharglistnoret 1 ...................... <sprite(1)>
-  [  8] objcall 231 ............................. sprite(1).titleMenu()
+  [  8] objcall 225 ............................. sprite(1).titleMenu()
   [ 10] ret
 end

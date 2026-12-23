@@ -2,7 +2,7 @@ on test126
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <member(1)>
-  [  6] getobjprop 259 .......................... <member(1).sampleSize>
+  [  6] getobjprop 257 .......................... <member(1).sampleSize>
   [  9] setlocal 0 .............................. x = member(1).sampleSize
   [ 11] ret
 end

@@ -1,7 +1,7 @@
 on test45
-  [  0] getmovieprop 64 ......................... <the updateMovieEnabled>
+  [  0] getmovieprop 63 ......................... <the updateMovieEnabled>
   [  3] setlocal 0 .............................. x = the updateMovieEnabled
   [  5] getlocal 0 .............................. <x>
-  [  7] setmovieprop 64 ......................... the updateMovieEnabled = x
+  [  7] setmovieprop 63 ......................... the updateMovieEnabled = x
   [ 10] ret
 end

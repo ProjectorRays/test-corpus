@@ -5,6 +5,6 @@ on test9
   [  8] pusharglist 1 ........................... <1>
   [ 10] extcall 1 ............................... <member 1>
   [ 12] getlocal 0 .............................. <x>
-  [ 14] setobjprop 17 ........................... set the autoTab of member 1 to x
+  [ 14] setobjprop 15 ........................... set the autoTab of member 1 to x
   [ 16] ret
 end

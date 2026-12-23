@@ -1,0 +1,4 @@
+on test2
+  set x to the member of sprite 1
+  set the member of sprite 1 to x
+end

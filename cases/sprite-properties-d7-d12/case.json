@@ -97,12 +97,12 @@
           "source": "m7.ls",
           "canonical": "m7.canonical.ls",
           "covers": [
-            "sprite-properties/currentTime (property#sprite)/l1-get",
-            "sprite-properties/currentTime (property#sprite)/l1-set",
             "sprite-properties/currentTime (property#sprite)/l2-get",
             "sprite-properties/currentTime (property#sprite)/l2-set",
             "sprite-properties/currentTime (property#sprite)/l3-get",
-            "sprite-properties/currentTime (property#sprite)/l3-set"
+            "sprite-properties/currentTime (property#sprite)/l3-set",
+            "sprite-properties/currentTime (property#sprite)/l4-get",
+            "sprite-properties/currentTime (property#sprite)/l4-set"
           ]
         },
         {
@@ -233,8 +233,6 @@
           "source": "m22.ls",
           "canonical": "m22.canonical.ls",
           "covers": [
-            "sprite-properties/member/l1-get",
-            "sprite-properties/member/l1-set",
             "sprite-properties/member/l2-get",
             "sprite-properties/member/l2-set"
           ]
@@ -380,8 +378,6 @@
           "source": "m41.ls",
           "canonical": "m41.canonical.ls",
           "covers": [
-            "sprite-properties/scriptInstanceList/l1-get",
-            "sprite-properties/scriptInstanceList/l1-set",
             "sprite-properties/scriptInstanceList/l2-get",
             "sprite-properties/scriptInstanceList/l2-set"
           ]
@@ -395,16 +391,6 @@
           "covers": [
             "sprite-properties/skew/l1-get",
             "sprite-properties/skew/l1-set"
-          ]
-        },
-        {
-          "number": 43,
-          "name": "spriteNum",
-          "type": "behavior",
-          "source": "m43.ls",
-          "canonical": "m43.canonical.ls",
-          "covers": [
-            "sprite-properties/spriteNum/l1-get"
           ]
         },
         {
@@ -458,8 +444,6 @@
           "source": "m51.ls",
           "canonical": "m51.canonical.ls",
           "covers": [
-            "sprite-properties/tweened/l1-get",
-            "sprite-properties/tweened/l1-set",
             "sprite-properties/tweened/l2-get",
             "sprite-properties/tweened/l2-set"
           ]

@@ -5,6 +5,6 @@ on test25
   [  6] pusharglist 1 ........................... <1>
   [  8] extcall 1 ............................... <member(1)>
   [ 10] getlocal 0 .............................. <x>
-  [ 12] setobjprop 50 ........................... member(1).centerRegPoint = x
+  [ 12] setobjprop 44 ........................... member(1).centerRegPoint = x
   [ 14] ret
 end

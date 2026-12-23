@@ -4,10 +4,5 @@ on test14
   [  5] extcall 1 ............................... <member(1)>
   [  7] getobjprop 30 ........................... <member(1).bitsPerSample>
   [  9] setlocal 0 .............................. x = member(1).bitsPerSample
-  [ 11] pushint8 1 .............................. <1>
-  [ 14] pusharglist 1 ........................... <1>
-  [ 16] extcall 1 ............................... <member(1)>
-  [ 18] getobjprop 30 ........................... <member(1).bitsPerSample>
-  [ 20] setlocal 0 .............................. x = member(1).bitsPerSample
-  [ 22] ret
+  [ 11] ret
 end

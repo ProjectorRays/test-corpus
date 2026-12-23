@@ -15,55 +15,6 @@
       "external": false,
       "members": [
         {
-          "number": 1,
-          "name": "EvalScript",
-          "type": "movie",
-          "source": "m1.ls",
-          "covers": [
-            "events/EvalScript/l1"
-          ]
-        },
-        {
-          "number": 2,
-          "name": "beginSprite",
-          "type": "movie",
-          "source": "m2.ls",
-          "covers": [
-            "events/beginSprite/l1"
-          ]
-        },
-        {
-          "number": 3,
-          "name": "cuePassed",
-          "type": "movie",
-          "source": "m3.ls",
-          "canonical": {
-            "d7": "m3.d7.ls",
-            "d8": "m3.d8.ls"
-          },
-          "covers": [
-            "events/cuePassed/l1"
-          ]
-        },
-        {
-          "number": 4,
-          "name": "endSprite",
-          "type": "movie",
-          "source": "m4.ls",
-          "covers": [
-            "events/endSprite/l1"
-          ]
-        },
-        {
-          "number": 5,
-          "name": "getBehaviorDescription",
-          "type": "movie",
-          "source": "m5.ls",
-          "covers": [
-            "events/getBehaviorDescription/l1"
-          ]
-        },
-        {
           "number": 6,
           "name": "getBehaviorTooltip",
           "type": "movie",
@@ -73,85 +24,12 @@
           ]
         },
         {
-          "number": 7,
-          "name": "getPropertyDescriptionList",
-          "type": "movie",
-          "source": "m7.ls",
-          "covers": [
-            "events/getPropertyDescriptionList/l1"
-          ]
-        },
-        {
           "number": 8,
           "name": "hyperlinkClicked",
           "type": "movie",
           "source": "m8.ls",
           "covers": [
             "events/hyperlinkClicked/l1"
-          ]
-        },
-        {
-          "number": 9,
-          "name": "mouseEnter",
-          "type": "movie",
-          "source": "m9.ls",
-          "covers": [
-            "events/mouseEnter/l1"
-          ]
-        },
-        {
-          "number": 10,
-          "name": "mouseLeave",
-          "type": "movie",
-          "source": "m10.ls",
-          "covers": [
-            "events/mouseLeave/l1"
-          ]
-        },
-        {
-          "number": 11,
-          "name": "mouseUpOutside",
-          "type": "movie",
-          "source": "m11.ls",
-          "canonical": "m11.canonical.ls",
-          "covers": [
-            "events/mouseUpOutside/l1"
-          ]
-        },
-        {
-          "number": 12,
-          "name": "mouseWithin",
-          "type": "movie",
-          "source": "m12.ls",
-          "covers": [
-            "events/mouseWithin/l1"
-          ]
-        },
-        {
-          "number": 13,
-          "name": "prepareFrame",
-          "type": "movie",
-          "source": "m13.ls",
-          "covers": [
-            "events/prepareFrame/l1"
-          ]
-        },
-        {
-          "number": 14,
-          "name": "prepareMovie",
-          "type": "movie",
-          "source": "m14.ls",
-          "covers": [
-            "events/prepareMovie/l1"
-          ]
-        },
-        {
-          "number": 15,
-          "name": "runPropertyDialog",
-          "type": "movie",
-          "source": "m15.ls",
-          "covers": [
-            "events/runPropertyDialog/l1"
           ]
         },
         {
@@ -165,20 +43,20 @@
         },
         {
           "number": 17,
-          "name": "stepFrame",
+          "name": "getBehaviorDescription",
           "type": "movie",
           "source": "m17.ls",
           "covers": [
-            "events/stepFrame/l1"
+            "events/getBehaviorDescription/l2"
           ]
         },
         {
           "number": 18,
-          "name": "streamStatus",
+          "name": "getPropertyDescriptionList",
           "type": "movie",
           "source": "m18.ls",
           "covers": [
-            "events/streamStatus/l1"
+            "events/getPropertyDescriptionList/l2"
           ]
         }
       ]

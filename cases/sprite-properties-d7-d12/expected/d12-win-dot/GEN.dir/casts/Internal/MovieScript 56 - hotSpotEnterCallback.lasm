@@ -2,12 +2,12 @@ on test56
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <sprite(1)>
-  [  6] getobjprop 92 ........................... <sprite(1).hotSpotEnterCallback>
+  [  6] getobjprop 89 ........................... <sprite(1).hotSpotEnterCallback>
   [  8] setlocal 0 .............................. x = sprite(1).hotSpotEnterCallback
   [ 10] pushint8 1 .............................. <1>
   [ 12] pusharglist 1 ........................... <1>
   [ 14] extcall 1 ............................... <sprite(1)>
   [ 16] getlocal 0 .............................. <x>
-  [ 18] setobjprop 92 ........................... sprite(1).hotSpotEnterCallback = x
+  [ 18] setobjprop 89 ........................... sprite(1).hotSpotEnterCallback = x
   [ 20] ret
 end

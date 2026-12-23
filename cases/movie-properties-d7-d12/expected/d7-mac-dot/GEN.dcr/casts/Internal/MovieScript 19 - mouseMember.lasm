@@ -1,6 +1,0 @@
-on test19
-  [  0] pusharglist 0 ........................... <>
-  [  2] thebuiltin 38 ........................... <the mouseMember>
-  [  5] setlocal 0 .............................. x = the mouseMember
-  [  7] ret
-end

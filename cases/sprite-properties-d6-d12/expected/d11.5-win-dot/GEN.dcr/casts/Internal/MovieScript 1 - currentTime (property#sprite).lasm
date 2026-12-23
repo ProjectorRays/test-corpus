@@ -1,0 +1,7 @@
+on test1
+  [  0] getmovieprop 1 .......................... <the currentTime>
+  [  2] setlocal 0 .............................. x = the currentTime
+  [  4] getlocal 0 .............................. <x>
+  [  6] setmovieprop 1 .......................... the currentTime = x
+  [  8] ret
+end

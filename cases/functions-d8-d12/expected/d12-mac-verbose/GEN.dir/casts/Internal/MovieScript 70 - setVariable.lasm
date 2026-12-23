@@ -5,7 +5,7 @@ on test70
   [  6] pushcons 0 .............................. <"abc">
   [  8] pushint8 5 .............................. <5>
   [ 10] pusharglist 3 ........................... <sprite(1), "abc", 5>
-  [ 12] extcall 154 ............................. <setVariable(sprite(1), "abc", 5)>
+  [ 12] extcall 145 ............................. <setVariable(sprite(1), "abc", 5)>
   [ 14] setlocal 0 .............................. set x to setVariable(sprite(1), "abc", 5)
   [ 16] ret
 end

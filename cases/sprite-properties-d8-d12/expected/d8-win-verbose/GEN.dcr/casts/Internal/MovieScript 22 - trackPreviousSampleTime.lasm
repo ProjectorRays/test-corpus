@@ -1,10 +1,10 @@
 on test22
   [  0] pushint8 1 .............................. <1>
   [  3] pusharglist 1 ........................... <1>
-  [  5] extcall 5 ............................... <sprite(1)>
+  [  5] extcall 1 ............................... <sprite(1)>
   [  7] pushint8 5 .............................. <5>
   [ 10] pusharglist 2 ........................... <sprite(1), 5>
-  [ 12] objcall 46 .............................. <sprite(1).trackPreviousSampleTime(5)>
+  [ 12] objcall 44 .............................. <sprite(1).trackPreviousSampleTime(5)>
   [ 15] setlocal 0 .............................. set x to sprite(1).trackPreviousSampleTime(5)
   [ 17] ret
 end

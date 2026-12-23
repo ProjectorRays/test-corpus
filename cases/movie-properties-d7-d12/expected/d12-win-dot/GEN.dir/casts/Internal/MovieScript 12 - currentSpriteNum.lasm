@@ -1,5 +1,0 @@
-on test12
-  [  0] getmovieprop 24 ......................... <the currentSpriteNum>
-  [  2] setlocal 0 .............................. x = the currentSpriteNum
-  [  4] ret
-end

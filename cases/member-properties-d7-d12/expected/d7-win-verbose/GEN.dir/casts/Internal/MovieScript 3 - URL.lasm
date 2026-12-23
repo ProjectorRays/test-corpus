@@ -4,15 +4,5 @@ on test3
   [  5] extcall 1 ............................... <member 1>
   [  7] getobjprop 7 ............................ <the url of member 1>
   [  9] setlocal 0 .............................. set x to the url of member 1
-  [ 11] pushint8 1 .............................. <1>
-  [ 14] pusharglist 1 ........................... <1>
-  [ 16] extcall 1 ............................... <member 1>
-  [ 18] getobjprop 7 ............................ <the url of member 1>
-  [ 20] setlocal 0 .............................. set x to the url of member 1
-  [ 22] pushint8 1 .............................. <1>
-  [ 25] pusharglist 1 ........................... <1>
-  [ 27] extcall 1 ............................... <member 1>
-  [ 29] getlocal 0 .............................. <x>
-  [ 31] setobjprop 7 ............................ set the url of member 1 to x
-  [ 33] ret
+  [ 11] ret
 end

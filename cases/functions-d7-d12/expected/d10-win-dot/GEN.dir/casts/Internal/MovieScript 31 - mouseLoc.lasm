@@ -1,5 +1,5 @@
 on test31
-  [  0] getmovieprop 67 ......................... <the mouseLoc>
+  [  0] getmovieprop 50 ......................... <the mouseLoc>
   [  2] setlocal 0 .............................. x = the mouseLoc
   [  4] ret
 end

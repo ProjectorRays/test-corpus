@@ -1,0 +1,7 @@
+on test8
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 17 .............................. <getNetText("abc")>
+  [  6] setlocal 0 .............................. x = getNetText("abc")
+  [  8] ret
+end

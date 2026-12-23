@@ -1,6 +1,6 @@
 on test146
   [  0] getlocal 0 .............................. <x>
-  [  2] getobjprop 298 .......................... <x.tabCount>
+  [  2] getobjprop 294 .......................... <x.tabCount>
   [  5] setlocal 0 .............................. x = x.tabCount
   [  7] ret
 end

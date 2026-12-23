@@ -4,7 +4,7 @@ on test27
   [  4] extcall 17 .............................. <sprite(1)>
   [  6] pushint8 1 .............................. <1>
   [  8] pusharglist 2 ........................... <sprite(1), 1>
-  [ 10] extcall 59 .............................. <mapMemberToStage(sprite(1), 1)>
+  [ 10] extcall 44 .............................. <mapMemberToStage(sprite(1), 1)>
   [ 12] setlocal 0 .............................. set x to mapMemberToStage(sprite(1), 1)
   [ 14] ret
 end

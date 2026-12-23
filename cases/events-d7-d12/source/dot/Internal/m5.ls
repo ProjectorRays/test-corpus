@@ -1,3 +1,0 @@
-on getBehaviorDescription
-  nothing
-end

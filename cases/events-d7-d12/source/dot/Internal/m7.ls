@@ -1,3 +1,0 @@
-on getPropertyDescriptionList
-  nothing
-end

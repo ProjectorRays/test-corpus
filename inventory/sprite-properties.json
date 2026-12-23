@@ -464,12 +464,30 @@
       "name": "currentTime (property#sprite)",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the currentTime",
+          "dot": "x = the currentTime",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the currentTime to x",
+          "dot": "the currentTime = x",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to sprite(1).currentTime",
           "dot": "x = sprite(1).currentTime",
           "versions": {
@@ -479,7 +497,7 @@
           "canonical_verbose": "set x to the currentTime of sprite(1)"
         },
         {
-          "id": "l1-set",
+          "id": "l2-set",
           "verbose": "set the currentTime of sprite(1) to x",
           "dot": "sprite(1).currentTime = x",
           "versions": {
@@ -488,7 +506,7 @@
           }
         },
         {
-          "id": "l2-get",
+          "id": "l3-get",
           "verbose": "set x to the currentTime of sprite 1",
           "dot": "x = the currentTime of sprite 1",
           "versions": {
@@ -499,7 +517,7 @@
           "canonical_dot": "x = sprite(1).currentTime"
         },
         {
-          "id": "l2-set",
+          "id": "l3-set",
           "verbose": "set the currentTime of sprite 1 to x",
           "dot": "the currentTime of sprite 1 = x",
           "versions": {
@@ -510,7 +528,7 @@
           "canonical_dot": "sprite(1).currentTime = x"
         },
         {
-          "id": "l3-get",
+          "id": "l4-get",
           "verbose": "set x to the currentTime of sound 5",
           "dot": "x = the currentTime of sound 5",
           "versions": {
@@ -521,7 +539,7 @@
           "canonical_dot": "x = sound(5).currentTime"
         },
         {
-          "id": "l3-set",
+          "id": "l4-set",
           "verbose": "set the currentTime of sound 5 to x",
           "dot": "the currentTime of sound 5 = x",
           "versions": {
@@ -532,7 +550,7 @@
           "canonical_dot": "sound(5).currentTime = x"
         },
         {
-          "id": "l4-get",
+          "id": "l5-get",
           "verbose": "set x to sound(1).currentTime",
           "dot": "x = sound(1).currentTime",
           "versions": {
@@ -542,7 +560,7 @@
           "canonical_verbose": "set x to the currentTime of sound(1)"
         },
         {
-          "id": "l4-set",
+          "id": "l5-set",
           "verbose": "set the currentTime of sound(1) to x",
           "dot": "sound(1).currentTime = x",
           "versions": {
@@ -1434,12 +1452,30 @@
       "name": "member",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the member of sprite 1",
+          "dot": "x = the member of sprite 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the member of sprite 1 to x",
+          "dot": "the member of sprite 1 = x",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to sprite(1).member",
           "dot": "x = sprite(1).member",
           "versions": {
@@ -1449,7 +1485,7 @@
           "canonical_verbose": "set x to the member of sprite(1)"
         },
         {
-          "id": "l1-set",
+          "id": "l2-set",
           "verbose": "set the member of sprite(1) to x",
           "dot": "sprite(1).member = x",
           "versions": {
@@ -1457,24 +1493,6 @@
             "max": "d12"
           },
           "canonical_verbose": "set the member of sprite 1 to x"
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the member of sprite 1",
-          "dot": "x = the member of sprite 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          }
-        },
-        {
-          "id": "l2-set",
-          "verbose": "set the member of sprite 1 to x",
-          "dot": "the member of sprite 1 = x",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          }
         }
       ]
     },
@@ -2403,12 +2421,30 @@
       "name": "scriptInstanceList",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the scriptInstanceList of sprite 1",
+          "dot": "x = the scriptInstanceList of sprite 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the scriptInstanceList of sprite 1 to x",
+          "dot": "the scriptInstanceList of sprite 1 = x",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to sprite(1).scriptInstanceList",
           "dot": "x = sprite(1).scriptInstanceList",
           "versions": {
@@ -2418,7 +2454,7 @@
           "canonical_verbose": "set x to the scriptInstanceList of sprite(1)"
         },
         {
-          "id": "l1-set",
+          "id": "l2-set",
           "verbose": "set the scriptInstanceList of sprite(1) to x",
           "dot": "sprite(1).scriptInstanceList = x",
           "versions": {
@@ -2426,24 +2462,6 @@
             "max": "d12"
           },
           "canonical_verbose": "set the scriptInstanceList of sprite 1 to x"
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the scriptInstanceList of sprite 1",
-          "dot": "x = the scriptInstanceList of sprite 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          }
-        },
-        {
-          "id": "l2-set",
-          "verbose": "set the scriptInstanceList of sprite 1 to x",
-          "dot": "the scriptInstanceList of sprite 1 = x",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          }
         }
       ]
     },
@@ -2580,7 +2598,7 @@
       "name": "spriteNum",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "note": "D7 prints the bare spriteNum, which D7 rejects as an undeclared variable (Variable used before assigned a value: compile probe, d7 win verbose and dot); the other lines read it",
@@ -2591,7 +2609,7 @@
           "script_type": "behavior",
           "dot": "x = the spriteNum of me",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_dot": "x = me.spriteNum"
@@ -3372,12 +3390,30 @@
       "name": "tweened",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
         {
           "id": "l1-get",
+          "verbose": "set x to the tweened of sprite 1",
+          "dot": "x = the tweened of sprite 1",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l1-set",
+          "verbose": "set the tweened of sprite 1 to x",
+          "dot": "the tweened of sprite 1 = x",
+          "versions": {
+            "min": "d6",
+            "max": "d12"
+          }
+        },
+        {
+          "id": "l2-get",
           "verbose": "set x to sprite(1).tweened",
           "dot": "x = sprite(1).tweened",
           "versions": {
@@ -3387,7 +3423,7 @@
           "canonical_verbose": "set x to the tweened of sprite(1)"
         },
         {
-          "id": "l1-set",
+          "id": "l2-set",
           "verbose": "set the tweened of sprite(1) to x",
           "dot": "sprite(1).tweened = x",
           "versions": {
@@ -3395,24 +3431,6 @@
             "max": "d12"
           },
           "canonical_verbose": "set the tweened of sprite 1 to x"
-        },
-        {
-          "id": "l2-get",
-          "verbose": "set x to the tweened of sprite 1",
-          "dot": "x = the tweened of sprite 1",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          }
-        },
-        {
-          "id": "l2-set",
-          "verbose": "set the tweened of sprite 1 to x",
-          "dot": "the tweened of sprite 1 = x",
-          "versions": {
-            "min": "d7",
-            "max": "d12"
-          }
         }
       ]
     },

@@ -3,6 +3,6 @@ on test68
   [  2] setlocal 0 .............................. set x to 1
   [  4] getlocal 0 .............................. <x>
   [  6] getlocal 0 .............................. <x>
-  [  8] setobjprop 143 .......................... set the hyperlink of x to x
+  [  8] setobjprop 131 .......................... set the hyperlink of x to x
   [ 10] ret
 end

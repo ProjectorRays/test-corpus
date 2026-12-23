@@ -1,0 +1,8 @@
+on test15
+  [  0] pushcons 0 .............................. <"abc">
+  [  2] pusharglist 1 ........................... <"abc">
+  [  4] extcall 24 .............................. <member("abc")>
+  [  6] pusharglistnoret 1 ...................... <member("abc")>
+  [  8] extcall 30 .............................. pause(member("abc"))
+  [ 10] ret
+end

@@ -158,7 +158,7 @@
       "name": "activeCastLib",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -167,7 +167,7 @@
           "verbose": "set x to the activeCastLib",
           "dot": "x = the activeCastLib",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -274,7 +274,7 @@
       "name": "alertHook",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -283,7 +283,7 @@
           "verbose": "set x to the alertHook",
           "dot": "x = the alertHook",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -292,7 +292,7 @@
           "verbose": "set the alertHook to x",
           "dot": "the alertHook = x",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -639,7 +639,7 @@
       "name": "applicationPath",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -648,7 +648,7 @@
           "verbose": "set x to the applicationPath",
           "dot": "x = the applicationPath",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -1001,7 +1001,7 @@
       "name": "cpuHogTicks",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -1010,7 +1010,7 @@
           "verbose": "set x to the cpuHogTicks",
           "dot": "x = the cpuHogTicks",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -1019,7 +1019,7 @@
           "verbose": "set the cpuHogTicks to x",
           "dot": "the cpuHogTicks = x",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -1029,16 +1029,17 @@
       "name": "currentSpriteNum",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
+      "note": "the book's own corrections say currentSpriteNum cannot be set, though D6's text says it can",
       "forms": [
         {
           "id": "l1-get",
           "verbose": "set x to the currentSpriteNum",
           "dot": "x = the currentSpriteNum",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -2846,7 +2847,7 @@
       "name": "mouseMember",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -2855,7 +2856,7 @@
           "verbose": "set x to the mouseMember",
           "dot": "x = the mouseMember",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -3150,7 +3151,7 @@
           "verbose": "set x to the name of xtra 5",
           "dot": "x = the name of xtra 5",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_verbose": "set x to the name of xtra(5)",
@@ -3161,7 +3162,7 @@
           "verbose": "set the name of xtra 5 to x",
           "dot": "the name of xtra 5 = x",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           },
           "canonical_verbose": "set the name of xtra(5) to x",
@@ -3193,7 +3194,7 @@
       "name": "netPresent",
       "kind": "property",
       "versions": {
-        "min": "d7",
+        "min": "d6",
         "max": "d12"
       },
       "forms": [
@@ -3202,7 +3203,7 @@
           "verbose": "set x to netPresent()",
           "dot": "x = netPresent()",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         },
@@ -3294,6 +3295,25 @@
       ]
     },
     {
+      "name": "number of castmembers",
+      "kind": "property",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "forms": [
+        {
+          "id": "l1-get",
+          "verbose": "set x to the number of castMembers",
+          "dot": "x = the number of castMembers",
+          "versions": {
+            "min": "d4",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
       "name": "number of xtras",
       "kind": "property",
       "versions": {
@@ -3317,7 +3337,7 @@
           "verbose": "set x to the number of xtras",
           "dot": "x = the number of xtras",
           "versions": {
-            "min": "d7",
+            "min": "d6",
             "max": "d12"
           }
         }
@@ -4530,25 +4550,6 @@
             "max": "d12"
           },
           "canonical_verbose": "set the systemTrayTooltip of window \"abc\" to x"
-        }
-      ]
-    },
-    {
-      "name": "the number of castMembers",
-      "kind": "property",
-      "versions": {
-        "min": "d4",
-        "max": "d12"
-      },
-      "forms": [
-        {
-          "id": "l1-get",
-          "verbose": "set x to the number of castMembers",
-          "dot": "x = the number of castMembers",
-          "versions": {
-            "min": "d4",
-            "max": "d12"
-          }
         }
       ]
     },

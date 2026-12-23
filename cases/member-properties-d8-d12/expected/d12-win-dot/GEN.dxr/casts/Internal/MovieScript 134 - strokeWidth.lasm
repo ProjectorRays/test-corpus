@@ -5,6 +5,6 @@ on test134
   [  6] pusharglist 1 ........................... <1>
   [  8] extcall 1 ............................... <member(1)>
   [ 10] getlocal 0 .............................. <x>
-  [ 12] setobjprop 272 .......................... member(1).strokeWidth = x
-  [ 15] ret
+  [ 12] setobjprop 252 .......................... member(1).strokeWidth = x
+  [ 14] ret
 end

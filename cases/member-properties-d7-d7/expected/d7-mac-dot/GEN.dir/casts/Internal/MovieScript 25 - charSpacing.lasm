@@ -3,6 +3,6 @@ on test25
   [  3] setlocal 0 .............................. x = 1
   [  5] getlocal 0 .............................. <x>
   [  7] getlocal 0 .............................. <x>
-  [  9] setobjprop 49 ........................... x.charSpacing = x
+  [  9] setobjprop 45 ........................... x.charSpacing = x
   [ 12] ret
 end

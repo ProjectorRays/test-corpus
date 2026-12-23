@@ -2,7 +2,7 @@ on test49
   [  0] pushint8 1 .............................. <1>
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <sprite(1)>
-  [  6] getobjprop 80 ........................... <the trails of sprite(1)>
+  [  6] getobjprop 77 ........................... <the trails of sprite(1)>
   [  8] setlocal 0 .............................. set x to the trails of sprite(1)
   [ 10] pushint8 1 .............................. <1>
   [ 12] getlocal 0 .............................. <x>

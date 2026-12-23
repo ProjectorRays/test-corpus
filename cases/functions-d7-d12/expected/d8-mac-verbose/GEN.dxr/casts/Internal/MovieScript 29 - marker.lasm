@@ -1,7 +1,0 @@
-on test29
-  [  0] pushcons 0 .............................. <"abc">
-  [  2] pusharglist 1 ........................... <"abc">
-  [  4] extcall 63 .............................. <marker("abc")>
-  [  7] setlocal 0 .............................. set x to marker("abc")
-  [  9] ret
-end

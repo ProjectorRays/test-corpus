@@ -3,6 +3,6 @@ on test87
   [  2] pusharglist 1 ........................... <1>
   [  4] extcall 1 ............................... <sprite(1)>
   [  6] pusharglistnoret 1 ...................... <sprite(1)>
-  [  8] objcall 182 ............................. sprite(1).resume()
+  [  8] objcall 180 ............................. sprite(1).resume()
   [ 10] ret
 end

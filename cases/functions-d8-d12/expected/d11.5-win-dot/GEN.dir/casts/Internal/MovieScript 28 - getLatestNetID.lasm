@@ -1,6 +1,0 @@
-on test28
-  [  0] pusharglist 0 ........................... <>
-  [  2] extcall 61 .............................. <getLatestNetID()>
-  [  4] setlocal 0 .............................. x = getLatestNetID()
-  [  6] ret
-end

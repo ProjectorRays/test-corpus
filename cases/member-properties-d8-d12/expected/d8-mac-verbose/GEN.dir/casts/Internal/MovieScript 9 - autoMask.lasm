@@ -5,16 +5,16 @@ on test9
   [  8] pusharglist 1 ........................... <1>
   [ 10] extcall 1 ............................... <member 1>
   [ 12] getlocal 0 .............................. <x>
-  [ 14] setobjprop 18 ........................... set the autoMask of member 1 to x
+  [ 14] setobjprop 14 ........................... set the autoMask of member 1 to x
   [ 16] pushint8 1 .............................. <1>
   [ 19] pusharglist 1 ........................... <1>
   [ 21] extcall 1 ............................... <member 1>
-  [ 23] getobjprop 18 ........................... <the autoMask of member 1>
+  [ 23] getobjprop 14 ........................... <the autoMask of member 1>
   [ 25] setlocal 0 .............................. set x to the autoMask of member 1
   [ 27] pushint8 1 .............................. <1>
   [ 30] pusharglist 1 ........................... <1>
   [ 32] extcall 1 ............................... <member 1>
   [ 34] getlocal 0 .............................. <x>
-  [ 36] setobjprop 18 ........................... set the autoMask of member 1 to x
+  [ 36] setobjprop 14 ........................... set the autoMask of member 1 to x
   [ 38] ret
 end

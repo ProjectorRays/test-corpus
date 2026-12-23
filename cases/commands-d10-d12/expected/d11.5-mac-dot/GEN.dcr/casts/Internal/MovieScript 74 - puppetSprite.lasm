@@ -3,6 +3,6 @@ on test74
   [  2] pushint8 1 .............................. <1>
   [  4] pushint8 5 .............................. <5>
   [  6] pusharglistnoret 3 ...................... <_movie, 1, 5>
-  [  8] objcall 155 ............................. _movie.puppetSprite(1, 5)
+  [  8] objcall 153 ............................. _movie.puppetSprite(1, 5)
   [ 10] ret
 end

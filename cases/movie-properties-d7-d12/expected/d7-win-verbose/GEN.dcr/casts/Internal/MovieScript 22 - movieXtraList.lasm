@@ -1,7 +1,7 @@
 on test22
-  [  0] getmovieprop 44 ......................... <the movieXtraList>
+  [  0] getmovieprop 32 ......................... <the movieXtraList>
   [  3] setlocal 0 .............................. set x to the movieXtraList
   [  5] getlocal 0 .............................. <x>
-  [  7] setmovieprop 44 ......................... set the movieXtraList to x
+  [  7] setmovieprop 32 ......................... set the movieXtraList to x
   [ 10] ret
 end

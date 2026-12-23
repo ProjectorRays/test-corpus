@@ -1,9 +1,9 @@
 on test20
   [  0] getglobal 6 ............................. <gMU>
   [  2] pusharglistnoret 1 ...................... <gMU>
-  [  4] extcall 46 .............................. GetNetMessage(gMU)
-  [  7] getglobal 6 ............................. <gMU>
-  [  9] getobjprop 46 ........................... <gMU.GetNetMessage>
-  [ 12] setlocal 0 .............................. x = gMU.GetNetMessage
-  [ 14] ret
+  [  4] extcall 28 .............................. GetNetMessage(gMU)
+  [  6] getglobal 6 ............................. <gMU>
+  [  8] getobjprop 28 ........................... <gMU.GetNetMessage>
+  [ 10] setlocal 0 .............................. x = gMU.GetNetMessage
+  [ 12] ret
 end

@@ -217,26 +217,6 @@
           ]
         },
         {
-          "number": 22,
-          "name": "getError (none)",
-          "type": "movie",
-          "source": "m22.ls",
-          "canonical": "m22.canonical.ls",
-          "covers": [
-            "functions/getError (none)/l2"
-          ]
-        },
-        {
-          "number": 23,
-          "name": "getErrorString",
-          "type": "movie",
-          "source": "m23.ls",
-          "canonical": "m23.canonical.ls",
-          "covers": [
-            "functions/getErrorString/l2"
-          ]
-        },
-        {
           "number": 24,
           "name": "getFlashProperty",
           "type": "movie",
@@ -270,15 +250,6 @@
           "source": "m27.ls",
           "covers": [
             "functions/getLast/l2"
-          ]
-        },
-        {
-          "number": 28,
-          "name": "getLatestNetID",
-          "type": "movie",
-          "source": "m28.ls",
-          "covers": [
-            "functions/getLatestNetID/l1"
           ]
         },
         {
@@ -527,16 +498,6 @@
           ]
         },
         {
-          "number": 54,
-          "name": "new",
-          "type": "movie",
-          "source": "m54.ls",
-          "covers": [
-            "functions/new/l7",
-            "functions/new/l7-short"
-          ]
-        },
-        {
           "number": 55,
           "name": "newCurve",
           "type": "movie",
@@ -770,6 +731,36 @@
           "source": "m77.ls",
           "covers": [
             "functions/union/l2"
+          ]
+        },
+        {
+          "number": 78,
+          "name": "getError (none)",
+          "type": "movie",
+          "source": "m78.ls",
+          "canonical": "m78.canonical.ls",
+          "covers": [
+            "functions/getError (none)/l2"
+          ]
+        },
+        {
+          "number": 79,
+          "name": "getErrorString",
+          "type": "movie",
+          "source": "m79.ls",
+          "canonical": "m79.canonical.ls",
+          "covers": [
+            "functions/getErrorString/l2"
+          ]
+        },
+        {
+          "number": 80,
+          "name": "new",
+          "type": "movie",
+          "source": "m80.ls",
+          "covers": [
+            "functions/new/l7",
+            "functions/new/l7-short"
           ]
         }
       ]

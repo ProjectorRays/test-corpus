@@ -3,6 +3,6 @@ on test59
   [  2] setlocal 0 .............................. x = 1
   [  4] getlocal 0 .............................. <x>
   [  6] getlocal 0 .............................. <x>
-  [  8] setobjprop 121 .......................... x.fixedLineSpace = x
+  [  8] setobjprop 109 .......................... x.fixedLineSpace = x
   [ 10] ret
 end

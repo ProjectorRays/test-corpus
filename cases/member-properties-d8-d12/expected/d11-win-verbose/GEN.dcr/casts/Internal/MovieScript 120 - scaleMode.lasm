@@ -5,6 +5,6 @@ on test120
   [  6] pusharglist 1 ........................... <1>
   [  8] extcall 1 ............................... <member 1>
   [ 10] getlocal 0 .............................. <x>
-  [ 12] setobjprop 245 .......................... set the scaleMode of member 1 to x
+  [ 12] setobjprop 229 .......................... set the scaleMode of member 1 to x
   [ 14] ret
 end

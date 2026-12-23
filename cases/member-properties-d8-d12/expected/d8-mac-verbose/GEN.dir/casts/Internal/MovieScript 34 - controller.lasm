@@ -2,12 +2,12 @@ on test34
   [  0] pushint8 1 .............................. <1>
   [  3] pusharglist 1 ........................... <1>
   [  5] extcall 1 ............................... <member 1>
-  [  7] getobjprop 69 ........................... <the controller of member 1>
+  [  7] getobjprop 63 ........................... <the controller of member 1>
   [ 10] setlocal 0 .............................. set x to the controller of member 1
   [ 12] pushint8 1 .............................. <1>
   [ 15] pusharglist 1 ........................... <1>
   [ 17] extcall 1 ............................... <member 1>
   [ 19] getlocal 0 .............................. <x>
-  [ 21] setobjprop 69 ........................... set the controller of member 1 to x
+  [ 21] setobjprop 63 ........................... set the controller of member 1 to x
   [ 24] ret
 end

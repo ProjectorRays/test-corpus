@@ -171,9 +171,7 @@
           "source": "m13.ls",
           "canonical": "m13.canonical.ls",
           "covers": [
-            "member-properties/volume/l1-get",
-            "member-properties/volume/l2-get",
-            "member-properties/volume/l2-set"
+            "member-properties/volume/l2-get"
           ]
         },
         {

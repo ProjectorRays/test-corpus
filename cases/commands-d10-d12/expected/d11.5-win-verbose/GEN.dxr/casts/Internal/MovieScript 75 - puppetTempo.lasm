@@ -2,6 +2,6 @@ on test75
   [  0] gettoplevelprop 18 ...................... <_movie>
   [  2] pushint8 5 .............................. <5>
   [  4] pusharglistnoret 2 ...................... <_movie, 5>
-  [  6] objcall 157 ............................. _movie.puppetTempo(5)
+  [  6] objcall 155 ............................. _movie.puppetTempo(5)
   [  8] ret
 end

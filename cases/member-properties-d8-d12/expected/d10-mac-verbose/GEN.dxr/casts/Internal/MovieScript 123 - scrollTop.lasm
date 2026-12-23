@@ -5,6 +5,6 @@ on test123
   [  6] pusharglist 1 ........................... <1>
   [  8] extcall 1 ............................... <member 1>
   [ 10] getlocal 0 .............................. <x>
-  [ 12] setobjprop 251 .......................... set the scrollTop of member 1 to x
+  [ 12] setobjprop 235 .......................... set the scrollTop of member 1 to x
   [ 14] ret
 end
