@@ -1,0 +1,51 @@
+{
+  "description": "repeat loops inside tell, where calls compile to tellcall, and tell inside a loop",
+  "versions": {
+    "min": "d4",
+    "max": "d12"
+  },
+  "syntaxes": [
+    "verbose",
+    "dot"
+  ],
+  "movie": "TLOOP.dir",
+  "casts": [
+    {
+      "name": "Internal",
+      "external": false,
+      "members": [
+        {
+          "number": 1,
+          "name": "intell",
+          "type": "movie",
+          "source": "intell.ls",
+          "covers": [
+            "control-flow/tell loops/in-tell",
+            "control-flow/tell loops/nested-in-tell",
+            "control-flow/tell loops/tell-inside"
+          ]
+        },
+        {
+          "number": 2,
+          "name": "jumps",
+          "type": "movie",
+          "source": "jumps.ls",
+          "covers": [
+            "control-flow/tell loops/next-repeat",
+            "control-flow/tell loops/exit-repeat"
+          ]
+        },
+        {
+          "number": 3,
+          "name": "counted",
+          "type": "movie",
+          "source": "counted.ls",
+          "covers": [
+            "control-flow/tell loops/while-in-tell",
+            "control-flow/tell loops/to-in-tell"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+on inTell w, l, a
+  [  0] getparam 0 .............................. <w>
+  [  2] starttell ............................... tell w
+  [  3] getparam 6 .............................. <l>
+  [  5] peek 0
+  [  7] pusharglist 1
+  [  9] tellcall 3
+  [ 11] pushint8 1
+  [ 13] peek 0
+  [ 15] peek 2
+  [ 17] lteq
+  [ 18] jmpifz [ 43] ............................ repeat with x in l
+  [ 21] peek 2
+  [ 23] peek 1
+  [ 25] pusharglist 2
+  [ 27] tellcall 4
+  [ 29] setlocal 0
+  [ 31] getparam 12 ............................. <a>
+  [ 33] getlocal 0 .............................. <x>
+  [ 35] add ..................................... <a + x>
+  [ 36] setparam 12 ............................. set a to a + x
+  [ 38] pushint8 1
+  [ 40] add
+  [ 41] endrepeat [ 13]
+  [ 43] pop 3
+  [ 45] endtell
+  [ 46] getparam 12 ............................. <a>
+  [ 48] pusharglistnoret 1 ...................... <a>
+  [ 50] extcall 5 ............................... return a
+  [ 52] ret
+end
+
+on nestedIn w, l, a
+  [  0] getparam 0 .............................. <w>
+  [  2] starttell ............................... tell w
+  [  3] getparam 6 .............................. <l>
+  [  5] peek 0
+  [  7] pusharglist 1
+  [  9] tellcall 3
+  [ 11] pushint8 1
+  [ 13] peek 0
+  [ 15] peek 2
+  [ 17] lteq
+  [ 18] jmpifz [ 78] ............................ repeat with x in l
+  [ 21] peek 2
+  [ 23] peek 1
+  [ 25] pusharglist 2
+  [ 27] tellcall 4
+  [ 29] setlocal 0
+  [ 31] getlocal 0 .............................. <x>
+  [ 33] peek 0
+  [ 35] pusharglist 1
+  [ 37] tellcall 3
+  [ 39] pushint8 1
+  [ 41] peek 0
+  [ 43] peek 2
+  [ 45] lteq
+  [ 46] jmpifz [ 71] ............................ repeat with y in x
+  [ 49] peek 2
+  [ 51] peek 1
+  [ 53] pusharglist 2
+  [ 55] tellcall 4
+  [ 57] setlocal 6
+  [ 59] getparam 12 ............................. <a>
+  [ 61] getlocal 6 .............................. <y>
+  [ 63] add ..................................... <a + y>
+  [ 64] setparam 12 ............................. set a to a + y
+  [ 66] pushint8 1
+  [ 68] add
+  [ 69] endrepeat [ 41]
+  [ 71] pop 3
+  [ 73] pushint8 1
+  [ 75] add
+  [ 76] endrepeat [ 13]
+  [ 78] pop 3
+  [ 80] endtell
+  [ 81] getparam 12 ............................. <a>
+  [ 83] pusharglistnoret 1 ...................... <a>
+  [ 85] extcall 5 ............................... return a
+  [ 87] ret
+end
+
+on tellInside w, l
+  [  0] getparam 6 .............................. <l>
+  [  2] peek 0
+  [  4] pusharglist 1
+  [  6] extcall 3
+  [  8] pushint8 1
+  [ 10] peek 0
+  [ 12] peek 2
+  [ 14] lteq
+  [ 15] jmpifz [ 43] ............................ repeat with x in l
+  [ 18] peek 2
+  [ 20] peek 1
+  [ 22] pusharglist 2
+  [ 24] extcall 4
+  [ 26] setlocal 0
+  [ 28] getparam 0 .............................. <w>
+  [ 30] starttell ............................... tell w
+  [ 31] getlocal 0 .............................. <x>
+  [ 33] pusharglistnoret 1 ...................... <x>
+  [ 35] tellcall 11 ............................. redrawAll(x)
+  [ 37] endtell
+  [ 38] pushint8 1
+  [ 40] add
+  [ 41] endrepeat [ 10]
+  [ 43] pop 3
+  [ 45] ret
+end

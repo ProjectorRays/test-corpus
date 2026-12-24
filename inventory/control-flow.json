@@ -238,6 +238,61 @@
       ]
     },
     {
+      "name": "tell loops",
+      "kind": "construct",
+      "versions": {
+        "min": "d4",
+        "max": "d12"
+      },
+      "note": "calls in a tell block compile to tellcall, including the count and getAt calls of repeat with in",
+      "forms": [
+        {
+          "id": "in-tell",
+          "verbose": "tell w\n  repeat with x in l\n    set a to a + x\n  end repeat\nend tell",
+          "dot": "tell w\n  repeat with x in l\n    a = a + x\n  end repeat\nend tell"
+        },
+        {
+          "id": "nested-in-tell",
+          "verbose": "tell w\n  repeat with x in l\n    repeat with y in x\n      set a to a + y\n    end repeat\n  end repeat\nend tell",
+          "dot": "tell w\n  repeat with x in l\n    repeat with y in x\n      a = a + y\n    end repeat\n  end repeat\nend tell"
+        },
+        {
+          "id": "tell-inside",
+          "verbose": "repeat with x in l\n  tell w\n    redrawAll(x)\n  end tell\nend repeat",
+          "dot": "repeat with x in l\n  tell w\n    redrawAll(x)\n  end tell\nend repeat"
+        },
+        {
+          "id": "next-repeat",
+          "verbose": "tell w\n  repeat with x in l\n    if x = 1 then\n      next repeat\n    end if\n    set a to a + x\n  end repeat\nend tell",
+          "dot": "tell w\n  repeat with x in l\n    if x = 1 then\n      next repeat\n    end if\n    a = a + x\n  end repeat\nend tell"
+        },
+        {
+          "id": "exit-repeat",
+          "verbose": "tell w\n  repeat with x in l\n    if x = 1 then\n      exit repeat\n    end if\n    set a to a + x\n  end repeat\nend tell",
+          "dot": "tell w\n  repeat with x in l\n    if x = 1 then\n      exit repeat\n    end if\n    a = a + x\n  end repeat\nend tell"
+        },
+        {
+          "id": "while-in-tell",
+          "verbose": "tell w\n  repeat while busy(a)\n    set a to a - 1\n  end repeat\nend tell",
+          "dot": "tell w\n  repeat while busy(a)\n    a = a - 1\n  end repeat\nend tell"
+        },
+        {
+          "id": "to-in-tell",
+          "verbose": "tell w\n  repeat with i = 1 to count(l)\n    set a to a + getAt(l, i)\n  end repeat\nend tell",
+          "dot": "tell w\n  repeat with i = 1 to count(l)\n    a = a + getAt(l, i)\n  end repeat\nend tell"
+        },
+        {
+          "id": "case-in-loop",
+          "verbose": "tell w\n  repeat with x in l\n    case x of\n      1:\n        next repeat\n      2:\n        exit repeat\n      otherwise:\n        set a to a + x\n    end case\n  end repeat\nend tell",
+          "dot": "tell w\n  repeat with x in l\n    case x of\n      1:\n        next repeat\n      2:\n        exit repeat\n      otherwise:\n        a = a + x\n    end case\n  end repeat\nend tell",
+          "versions": {
+            "min": "d5",
+            "max": "d12"
+          }
+        }
+      ]
+    },
+    {
       "name": "pass",
       "kind": "command",
       "versions": {
